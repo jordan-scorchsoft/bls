@@ -1,0 +1,65 @@
+/* Hide unnecessary elements when printing */
+@media print {
+    /* Hide the navigation header */
+    .md-header,
+    .md-tabs,
+    .md-sidebar,
+    .md-footer,
+    .md-top {
+        display: none !important;
+    }
+    
+    /* Hide the page title that shows "Print/PDF" */
+    .print-site h1:first-child {
+        display: none !important;
+    }
+    
+    /* Remove the default cover page text */
+    .print-site-cover-page p:first-child {
+        display: none !important;
+    }
+    
+    /* Better page breaks */
+    h1, h2, h3 {
+        page-break-after: avoid;
+    }
+    
+    /* Ensure content uses full page width */
+    .md-content {
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .md-content__inner {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}
+
+/* Also hide elements on the screen view of print page */
+.print-site {
+    /* Hide the first h1 that contains "Print/PDF" */
+    h1:first-child {
+        display: none !important;
+    }
+}
+
+/* Better styling for the cover page */
+.print-site-cover-page {
+    margin-bottom: 2rem;
+    padding: 2rem 0;
+}
+
+/* Fix for blank page after cover */
+@media print {
+    .print-site-cover-page {
+        page-break-after: always;
+        /* Remove min-height to prevent blank page */
+    }
+    
+    /* Ensure TOC starts on new page */
+    .print-site-toc {
+        page-break-before: always;
+    }
+}

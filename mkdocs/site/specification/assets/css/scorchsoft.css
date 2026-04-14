@@ -1,0 +1,352 @@
+/* Scorchsoft Branding for MkDocs */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+/* Typography - Headings use Poppins Semibold */
+h1, h2, h3, h4, h5, h6,
+.md-header__title,
+.md-nav__title,
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 600 !important; /* Semibold */
+}
+
+/* Body text uses Open Sans (already set in mkdocs.yml but reinforcing here) */
+body,
+.md-typeset,
+.md-typeset p,
+.md-typeset li,
+.md-typeset td,
+.md-typeset th {
+    font-family: 'Open Sans', sans-serif !important;
+}
+
+/* Scorchsoft Brand Colors */
+:root {
+    --scorchsoft-orange: #FF6600; 
+    --scorchsoft-dark-orange: #E55100;
+    --scorchsoft-light-orange: #FF8A50;
+    --scorchsoft-red: #C62828;
+    --scorchsoft-dark-red: #8E0000;
+}
+
+/* Custom styling for Scorchsoft branding */
+.md-header {
+    background-color: var(--scorchsoft-red) !important;
+    color: white !important;
+}
+
+.md-header__title,
+.md-header__button,
+.md-search__icon {
+    color: white !important;
+}
+
+/* Dual Logo Display - Scorchsoft x SFW Collaboration */
+.md-header__button.md-logo {
+    position: relative;
+}
+
+.md-header__button.md-logo::after {
+    content: "";
+    position: absolute;
+    right: -245px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 200px;
+    height: 100px;
+    background-image: url('../images/sfw-logo.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Add "x" separator between logos */
+.md-header__button.md-logo::before {
+    content: "×";
+    position: absolute;
+    right: -25px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 32px;
+}
+
+/* Hide the Home breadcrumb text to prevent overlap with SFW logo */
+.md-header__topic {
+    display: none !important;
+}
+
+/* Search bar specific styling */
+.md-search__input {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.md-search__input::placeholder {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.md-search__input:focus {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.md-tabs {
+    background-color: var(--scorchsoft-dark-red) !important;
+}
+
+.md-tabs__item {
+    color: white !important;
+}
+
+.md-tabs__link {
+    color: white !important;
+    opacity: 0.8;
+}
+
+.md-tabs__link:hover,
+.md-tabs__link--active {
+    color: white !important;
+    opacity: 1;
+}
+
+/* Primary color overrides */
+[data-md-color-scheme="default"] {
+    --md-primary-fg-color: var(--scorchsoft-orange);
+    --md-primary-fg-color--light: var(--scorchsoft-light-orange);
+    --md-primary-fg-color--dark: var(--scorchsoft-dark-orange);
+}
+
+/* Accent color tweaks */
+.md-typeset a {
+    color: var(--scorchsoft-orange);
+}
+
+.md-typeset a:hover {
+    color: var(--scorchsoft-dark-orange);
+}
+
+/* Button styling */
+.md-button {
+    color: var(--scorchsoft-orange) !important;
+    border-color: var(--scorchsoft-orange) !important;
+}
+
+.md-button:hover {
+    background-color: var(--scorchsoft-orange) !important;
+    color: white !important;
+}
+
+.md-button--primary {
+    background-color: var(--scorchsoft-orange) !important;
+    border-color: var(--scorchsoft-orange) !important;
+    color: white !important;
+}
+
+.md-button--primary:hover {
+    background-color: var(--scorchsoft-dark-orange) !important;
+    border-color: var(--scorchsoft-dark-orange) !important;
+}
+
+/* Code blocks and inline code styling */
+.md-typeset code {
+    font-family: 'Fira Code', monospace !important;
+}
+
+/* Navigation styling */
+.md-nav__title {
+    font-weight: 600 !important;
+    color: var(--scorchsoft-orange);
+}
+
+/* Table of contents styling */
+.md-nav--secondary .md-nav__title {
+    font-weight: 600 !important;
+}
+
+/* Search highlighting */
+.md-search-result__teaser mark {
+    background-color: var(--scorchsoft-light-orange);
+    color: white;
+}
+
+/* Admonition styling */
+.md-typeset .admonition.note {
+    border-color: var(--scorchsoft-orange);
+}
+
+.md-typeset .admonition.note > .admonition-title {
+    background-color: var(--scorchsoft-light-orange);
+}
+
+/* Footer styling */
+.md-footer {
+    background-color: var(--scorchsoft-red) !important;
+}
+
+.md-footer-meta {
+    background-color: var(--scorchsoft-dark-red) !important;
+}
+
+/* Responsive typography adjustments */
+@media screen and (max-width: 768px) {
+    h1, .md-typeset h1 {
+        font-size: 1.8rem !important;
+    }
+    
+    h2, .md-typeset h2 {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* Custom classes for enhanced branding */
+.scorchsoft-highlight {
+    background: linear-gradient(120deg, var(--scorchsoft-light-orange) 0%, var(--scorchsoft-orange) 100%);
+    color: white;
+    padding: 0.2em 0.4em;
+    border-radius: 0.2em;
+    font-weight: 600;
+}
+
+.scorchsoft-callout {
+    border-left: 4px solid var(--scorchsoft-orange);
+    background-color: rgba(255, 102, 0, 0.05);
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 0 0.2em 0.2em 0;
+}
+
+/* Mermaid Diagram Enhancements */
+.mermaid-wrapper {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.mermaid-wrapper:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.mermaid-controls {
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 4px;
+}
+
+.mermaid-control-btn {
+    transition: all 0.2s ease !important;
+    font-family: 'Open Sans', sans-serif !important;
+    font-weight: 600 !important;
+}
+
+.mermaid-control-btn:hover {
+    background: var(--scorchsoft-orange) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.mermaid-control-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Fullscreen mode styling */
+.mermaid-wrapper:fullscreen {
+    background: white !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.mermaid-wrapper:fullscreen .mermaid {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: auto;
+    justify-content: center;
+}
+
+.mermaid-wrapper:fullscreen .mermaid svg {
+    max-width: none !important;
+    max-height: none !important;
+    width: auto !important;
+    height: auto !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+.mermaid-wrapper:fullscreen .mermaid-controls {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(12px);
+}
+
+/* Mermaid diagram styling with Scorchsoft colors */
+.mermaid svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Custom scrollbars for Mermaid containers */
+.mermaid-wrapper::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.mermaid-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.mermaid-wrapper::-webkit-scrollbar-thumb {
+    background: var(--scorchsoft-orange);
+    border-radius: 4px;
+}
+
+.mermaid-wrapper::-webkit-scrollbar-thumb:hover {
+    background: var(--scorchsoft-dark-orange);
+}
+
+/* Loading state for Mermaid diagrams */
+.mermaid[data-processed="false"] {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    min-height: 200px;
+    border-radius: 4px;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+    .mermaid-controls {
+        padding: 2px;
+        gap: 2px;
+        flex-wrap: wrap;
+    }
+    
+    .mermaid-control-btn {
+        width: 24px !important;
+        height: 24px !important;
+        font-size: 12px !important;
+    }
+    
+    .mermaid-wrapper {
+        margin: 0.5rem 0;
+    }
+}

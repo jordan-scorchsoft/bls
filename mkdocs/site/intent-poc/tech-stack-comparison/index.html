@@ -1,0 +1,1785 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for your project">
+      
+      
+      
+        <link rel="canonical" href="https://your-domain.com/intent-poc/tech-stack-comparison/">
+      
+      
+        <link rel="prev" href="../summary/index.html">
+      
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>Tech Stack Comparison - Blue Spectrum</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/print-site.css">
+    
+      <link rel="stylesheet" href="../../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../../assets/css/scorchsoft.css">
+    
+      <link rel="stylesheet" href="../../assets/css/print-site-custom.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#backend-mobile-stack-comparison-for-spectrum-mvp-1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../index.html" title="Blue Spectrum" class="md-header__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Blue Spectrum
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tech Stack Comparison
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_1">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../summary/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Intent POC
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tech Stack Comparison
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../index.html" title="Blue Spectrum" class="md-nav__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    Blue Spectrum
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../summary/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intent POC
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Tech Stack Comparison
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./index.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tech Stack Comparison
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary Comparison
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Summary Comparison">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#backend-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend Options
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mobile-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mobile Options
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#executive-recommendation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Executive Recommendation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Executive Recommendation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recommended-mvp-1-backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommended MVP-1 backend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recommended-mvp-1-mobile-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommended MVP-1 mobile approach
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decision-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decision Criteria
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#option-1-php-laravel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option 1: PHP + Laravel
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Option 1: PHP + Laravel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      Framework
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strengths" class="md-nav__link">
+    <span class="md-ellipsis">
+      Strengths
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weaknesses" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weaknesses
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suitability-for-spectrum" class="md-nav__link">
+    <span class="md-ellipsis">
+      Suitability for Spectrum
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-on-scalability" class="md-nav__link">
+    <span class="md-ellipsis">
+      View on scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure cost
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mvp-verdict" class="md-nav__link">
+    <span class="md-ellipsis">
+      MVP verdict
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#option-2-nodejs-nestjs-typescript" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option 2: Node.js + NestJS (TypeScript)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Option 2: Node.js + NestJS (TypeScript)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#framework_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Framework
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strengths_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Strengths
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weaknesses_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weaknesses
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suitability-for-spectrum_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Suitability for Spectrum
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-on-scalability_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      View on scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure-cost_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure cost
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mvp-verdict_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      MVP verdict
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#option-3-elixir-phoenix" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option 3: Elixir + Phoenix
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Option 3: Elixir + Phoenix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#framework_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Framework
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strengths_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Strengths
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weaknesses_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weaknesses
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suitability-for-spectrum_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Suitability for Spectrum
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-on-scalability_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      View on scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure-cost_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure cost
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mvp-verdict_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      MVP verdict
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#backend-comparison-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend Comparison Summary
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Backend Comparison Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#speed-to-mvp" class="md-nav__link">
+    <span class="md-ellipsis">
+      Speed to MVP
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#long-term-scalability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Long-term scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api-heavy-business-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      API-heavy business workflows
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ai-llm-integration-for-mvp-use-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      AI / LLM integration for MVP use cases
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#best-balance-for-spectrum-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Best balance for Spectrum MVP-1
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recommended-backend-for-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommended Backend for MVP-1
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Recommended Backend for MVP-1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recommendation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommendation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reasoning" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reasoning
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sprint-impact-estimate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sprint Impact Estimate
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary Comparison
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Summary Comparison">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#backend-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend Options
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mobile-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mobile Options
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#executive-recommendation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Executive Recommendation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Executive Recommendation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recommended-mvp-1-backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommended MVP-1 backend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recommended-mvp-1-mobile-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommended MVP-1 mobile approach
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decision-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decision Criteria
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#option-1-php-laravel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option 1: PHP + Laravel
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Option 1: PHP + Laravel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      Framework
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strengths" class="md-nav__link">
+    <span class="md-ellipsis">
+      Strengths
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weaknesses" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weaknesses
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suitability-for-spectrum" class="md-nav__link">
+    <span class="md-ellipsis">
+      Suitability for Spectrum
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-on-scalability" class="md-nav__link">
+    <span class="md-ellipsis">
+      View on scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure cost
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mvp-verdict" class="md-nav__link">
+    <span class="md-ellipsis">
+      MVP verdict
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#option-2-nodejs-nestjs-typescript" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option 2: Node.js + NestJS (TypeScript)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Option 2: Node.js + NestJS (TypeScript)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#framework_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Framework
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strengths_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Strengths
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weaknesses_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weaknesses
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suitability-for-spectrum_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Suitability for Spectrum
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-on-scalability_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      View on scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure-cost_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure cost
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mvp-verdict_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      MVP verdict
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#option-3-elixir-phoenix" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option 3: Elixir + Phoenix
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Option 3: Elixir + Phoenix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#framework_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Framework
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strengths_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Strengths
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weaknesses_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weaknesses
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suitability-for-spectrum_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Suitability for Spectrum
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-on-scalability_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      View on scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure-cost_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure cost
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mvp-verdict_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      MVP verdict
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#backend-comparison-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend Comparison Summary
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Backend Comparison Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#speed-to-mvp" class="md-nav__link">
+    <span class="md-ellipsis">
+      Speed to MVP
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#long-term-scalability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Long-term scalability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api-heavy-business-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      API-heavy business workflows
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ai-llm-integration-for-mvp-use-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      AI / LLM integration for MVP use cases
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#best-balance-for-spectrum-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Best balance for Spectrum MVP-1
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recommended-backend-for-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommended Backend for MVP-1
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Recommended Backend for MVP-1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recommendation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommendation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reasoning" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reasoning
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sprint-impact-estimate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sprint Impact Estimate
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 data-md-line="1" id="backend-mobile-stack-comparison-for-spectrum-mvp-1">Backend &amp; Mobile Stack Comparison for Spectrum MVP-1<a class="headerlink" href="#backend-mobile-stack-comparison-for-spectrum-mvp-1" title="Permanent link">&para;</a></h1>
+<h2 data-md-line="3" id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h2>
+<p data-md-line="5">This document compares the main backend options under consideration for Spectrum MVP-1 and explains the recommended mobile approach.</p>
+<p data-md-line="7">The goal is not to identify the theoretically best stack at global scale, but to recommend the option that best balances:</p>
+<ul>
+<li data-md-line="9">MVP-1 speed of execution</li>
+<li data-md-line="265">architectural clarity</li>
+<li data-md-line="11">API-heavy backend development</li>
+<li data-md-line="12">explainability / future AI readiness</li>
+<li data-md-line="13">ability to evolve later without major rework</li>
+</ul>
+<p data-md-line="15">The backend options compared are:</p>
+<ul>
+<li data-md-line="259"><strong>PHP + Laravel</strong></li>
+<li data-md-line="18"><strong>Node.js + NestJS (TypeScript)</strong></li>
+<li data-md-line="19"><strong>Elixir + Phoenix</strong></li>
+</ul>
+<p data-md-line="21">For mobile, this document also reviews:</p>
+<ul>
+<li data-md-line="23"><strong>Native iOS (Swift)</strong></li>
+<li data-md-line="354"><strong>React Native</strong></li>
+</ul>
+<hr />
+<h2 data-md-line="28" id="summary-comparison">Summary Comparison<a class="headerlink" href="#summary-comparison" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="30" id="backend-options">Backend Options<a class="headerlink" href="#backend-options" title="Permanent link">&para;</a></h3>
+<table data-md-line="42">
+<thead>
+<tr>
+<th>Option</th>
+<th>Common Use Cases</th>
+<th>Key Strengths</th>
+<th>Key Trade-offs</th>
+<th>AI / Future Readiness</th>
+<th>MVP-1 Suitability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Laravel (PHP)</td>
+<td>Business systems, APIs, admin platforms</td>
+<td>Fast development, strong ecosystem, batteries-included, excellent for structured logic</td>
+<td>Less strict typing, relies on discipline for architecture</td>
+<td>Strong ecosystem support, improving native tooling, well suited to integration-based AI</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td>Node (NestJS / TypeScript)</td>
+<td>APIs, scalable services, JS ecosystems</td>
+<td>Strong typing, structured architecture, shared JS ecosystem</td>
+<td>Slightly more setup overhead</td>
+<td>Strong ecosystem, widely used for AI service integration</td>
+<td>⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td>Elixir (Phoenix)</td>
+<td>Real-time systems, high concurrency apps</td>
+<td>Excellent concurrency, fault tolerance</td>
+<td>Smaller ecosystem, higher learning curve</td>
+<td>Less common for AI, but capable via external services</td>
+<td>⭐⭐⭐</td>
+</tr>
+</tbody>
+</table>
+<p data-md-line="47">--</p>
+<h3 data-md-line="40" id="mobile-options">Mobile Options<a class="headerlink" href="#mobile-options" title="Permanent link">&para;</a></h3>
+<table data-md-line="42">
+<thead>
+<tr>
+<th>Option</th>
+<th>Common Use Cases</th>
+<th>Key Strengths</th>
+<th>Key Trade-offs</th>
+<th>MVP-1 Suitability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>React Native</td>
+<td>Cross-platform apps, MVP products</td>
+<td>Fast iteration, single codebase, strong team familiarity</td>
+<td>Some edge-case native limitations</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td>Native iOS (Swift)</td>
+<td>High-performance, hardware-heavy apps</td>
+<td>Maximum control, best native performance</td>
+<td>Slower development, separate Android effort later</td>
+<td>⭐⭐⭐</td>
+</tr>
+</tbody>
+</table>
+<p data-md-line="47">--</p>
+<h2 data-md-line="49" id="executive-recommendation">Executive Recommendation<a class="headerlink" href="#executive-recommendation" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="51" id="recommended-mvp-1-backend">Recommended MVP-1 backend<a class="headerlink" href="#recommended-mvp-1-backend" title="Permanent link">&para;</a></h3>
+<p data-md-line="259"><strong>PHP + Laravel</strong></p>
+<h3 data-md-line="54" id="recommended-mvp-1-mobile-approach">Recommended MVP-1 mobile approach<a class="headerlink" href="#recommended-mvp-1-mobile-approach" title="Permanent link">&para;</a></h3>
+<p data-md-line="55"><strong>React Native</strong>, while designing the app in a way that preserves the option to introduce native modules later if needed.</p>
+<h3 data-md-line="57" id="why">Why<a class="headerlink" href="#why" title="Permanent link">&para;</a></h3>
+<p data-md-line="58">For Spectrum MVP-1, the main delivery risks are not theoretical scale limits, but:</p>
+<ul>
+<li data-md-line="60">getting the pricing engine working quickly</li>
+<li data-md-line="61">integrating and normalising multiple external APIs</li>
+<li data-md-line="62">iterating on quote UX</li>
+<li data-md-line="63">shipping a polished proof of concept in the fewest sprints</li>
+</ul>
+<p data-md-line="65">Laravel is the strongest all-rounder for this phase because it provides a mature, batteries-included framework with strong support for APIs, queues, caching, auth, scheduled jobs, and a rapidly improving first-party AI integration story. Laravel 13 also introduced a first-party AI SDK covering text generation, tool-calling agents, embeddings, audio, images, and vector-store integrations.  <a href="https://laravel.com/ai">Laravel AI SDK</a></p>
+<p data-md-line="67">React Native is the best fit for MVP-1 mobile because it allows one mobile codebase while still targeting native apps, and React Native’s official docs position it as a framework for building native apps for Android and iOS. Its performance guidance explicitly targets a native look and feel and at least 60 FPS, and the New Architecture has been enabled by default since React Native 0.76.  <a href="https://reactnative.dev/">React Native</a></p>
+<hr />
+<h2 data-md-line="71" id="decision-criteria">Decision Criteria<a class="headerlink" href="#decision-criteria" title="Permanent link">&para;</a></h2>
+<p data-md-line="73">The comparison below focuses on five practical criteria:</p>
+<ol>
+<li data-md-line="228"><strong>Speed to MVP</strong></li>
+<li data-md-line="76"><strong>Scalability for future phases</strong></li>
+<li data-md-line="77"><strong>Infrastructure efficiency / cost</strong></li>
+<li data-md-line="78"><strong>API and integration complexity</strong></li>
+<li data-md-line="79"><strong>AI / LLM readiness</strong></li>
+</ol>
+<hr />
+<h2 data-md-line="83" id="option-1-php-laravel">Option 1: PHP + Laravel<a class="headerlink" href="#option-1-php-laravel" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="191" id="framework">Framework<a class="headerlink" href="#framework" title="Permanent link">&para;</a></h3>
+<p data-md-line="252"><strong>Laravel</strong></p>
+<p data-md-line="88">Laravel describes itself as a PHP web framework with “expressive, elegant syntax,” and its release notes show a strong batteries-included ecosystem. Laravel 13 includes a first-party AI SDK and supports modern PHP versions.  <a href="https://laravel.com/">Laravel</a></p>
+<h3 data-md-line="328" id="strengths">Strengths<a class="headerlink" href="#strengths" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="91">Excellent <strong>MVP delivery speed</strong></li>
+<li data-md-line="92">Strong built-in support for:<ul>
+<li data-md-line="93">routing</li>
+<li data-md-line="94">auth</li>
+<li data-md-line="95">queues</li>
+<li data-md-line="96">caching</li>
+<li data-md-line="97">database access</li>
+<li data-md-line="98">jobs / scheduling</li>
+<li data-md-line="99">notifications</li>
+</ul>
+</li>
+<li data-md-line="100">Well suited to <strong>API-heavy business applications</strong></li>
+<li data-md-line="101">Good fit for:<ul>
+<li data-md-line="102">pricing engines</li>
+<li data-md-line="103">orchestration layers</li>
+<li data-md-line="104">admin tools</li>
+<li data-md-line="105">audit trails</li>
+<li data-md-line="106">data capture workflows</li>
+</ul>
+</li>
+<li data-md-line="107">Laravel’s first-party AI SDK makes AI integration materially easier than it would have been in earlier Laravel generations.  <a href="https://laravel.com/ai">Laravel</a></li>
+</ul>
+<h3 data-md-line="335" id="weaknesses">Weaknesses<a class="headerlink" href="#weaknesses" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="110">Not the most fashionable choice in AI-native startup circles</li>
+<li data-md-line="111">If the product later needs extreme real-time concurrency patterns, Laravel may eventually benefit from selective supporting services rather than trying to solve every problem inside one app</li>
+</ul>
+<h3 data-md-line="210" id="suitability-for-spectrum">Suitability for Spectrum<a class="headerlink" href="#suitability-for-spectrum" title="Permanent link">&para;</a></h3>
+<p data-md-line="114">Very strong for MVP-1 because Spectrum’s immediate needs are:</p>
+<ul>
+<li data-md-line="116">structured business logic</li>
+<li data-md-line="117">external API integration</li>
+<li data-md-line="118">pricing calculation orchestration</li>
+<li data-md-line="119">queues / retries / fallbacks</li>
+<li data-md-line="120">admin and oversight tooling</li>
+<li data-md-line="121">rapid iteration</li>
+</ul>
+<p data-md-line="123">Laravel matches these needs directly.</p>
+<h3 data-md-line="215" id="view-on-scalability">View on scalability<a class="headerlink" href="#view-on-scalability" title="Permanent link">&para;</a></h3>
+<p data-md-line="126">Laravel is not the limiting factor for MVP-1 scale. For a system like Spectrum, long-term scalability will depend more on:</p>
+<ul>
+<li data-md-line="128">how stateless the application is</li>
+<li data-md-line="129">queue design</li>
+<li data-md-line="140">caching strategy</li>
+<li data-md-line="131">database design</li>
+<li data-md-line="132">data pipeline architecture</li>
+<li data-md-line="133">whether heavy processing is separated appropriately</li>
+</ul>
+<h3 data-md-line="218" id="infrastructure-cost">Infrastructure cost<a class="headerlink" href="#infrastructure-cost" title="Permanent link">&para;</a></h3>
+<p data-md-line="136">Infrastructure cost differences between Laravel and other mainstream backend stacks are unlikely to be decisive during MVP-1. Cost will be driven more by:</p>
+<ul>
+<li data-md-line="138">database usage</li>
+<li data-md-line="139">queue volume</li>
+<li data-md-line="140">caching strategy</li>
+<li data-md-line="141">external API usage</li>
+<li data-md-line="142">AI model calls</li>
+</ul>
+<p data-md-line="144">than by the runtime language itself.</p>
+<h3 data-md-line="221" id="mvp-verdict">MVP verdict<a class="headerlink" href="#mvp-verdict" title="Permanent link">&para;</a></h3>
+<p data-md-line="147"><strong>Best overall choice for MVP-1</strong></p>
+<hr />
+<h2 data-md-line="151" id="option-2-nodejs-nestjs-typescript">Option 2: Node.js + NestJS (TypeScript)<a class="headerlink" href="#option-2-nodejs-nestjs-typescript" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="191" id="framework_1">Framework<a class="headerlink" href="#framework_1" title="Permanent link">&para;</a></h3>
+<p data-md-line="246"><strong>NestJS</strong></p>
+<p data-md-line="156">NestJS describes itself as a framework for building “efficient, reliable and scalable server-side applications,” and its docs emphasize TypeScript-first development and modular architecture.  <a href="https://docs.nestjs.com/">NestJS Documentation</a></p>
+<h3 data-md-line="328" id="strengths_1">Strengths<a class="headerlink" href="#strengths_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="159">Strong <strong>TypeScript developer experience</strong></li>
+<li data-md-line="160">Good fit for teams that want one broad JavaScript / TypeScript ecosystem across frontend and backend</li>
+<li data-md-line="161">Clean architectural patterns</li>
+<li data-md-line="162">Good support for APIs and modular application design</li>
+<li data-md-line="163">Attractive option if there is a strategic preference for shared language across backend and React Native mobile</li>
+</ul>
+<h3 data-md-line="335" id="weaknesses_1">Weaknesses<a class="headerlink" href="#weaknesses_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="166">Usually requires more deliberate framework assembly than Laravel for a typical business app</li>
+<li data-md-line="167">Often less “batteries included” in practice for the sort of admin / workflow / business-process-heavy product Spectrum is building</li>
+<li data-md-line="168">Shared language with React Native is helpful, but it does <strong>not</strong> eliminate the need for strong backend architecture and backend-specific implementation work</li>
+</ul>
+<h3 data-md-line="210" id="suitability-for-spectrum_1">Suitability for Spectrum<a class="headerlink" href="#suitability-for-spectrum_1" title="Permanent link">&para;</a></h3>
+<p data-md-line="171">Strong option, especially if the main strategic goal is:</p>
+<ul>
+<li data-md-line="173">shared TypeScript ecosystem</li>
+<li data-md-line="174">consistent language across frontend and backend</li>
+</ul>
+<p data-md-line="176">However, for an MVP centered on a pricing engine, integrations, explainability, and admin workflows, NestJS is likely to be slightly slower to deliver than Laravel unless the team’s strongest backend experience is already in NestJS.</p>
+<h3 data-md-line="215" id="view-on-scalability_1">View on scalability<a class="headerlink" href="#view-on-scalability_1" title="Permanent link">&para;</a></h3>
+<p data-md-line="179">Very good. Node/Nest is a mainstream, scalable choice for API products when architected well.</p>
+<h3 data-md-line="218" id="infrastructure-cost_1">Infrastructure cost<a class="headerlink" href="#infrastructure-cost_1" title="Permanent link">&para;</a></h3>
+<p data-md-line="182">Likely similar to Laravel at MVP-1 scale.</p>
+<h3 data-md-line="221" id="mvp-verdict_1">MVP verdict<a class="headerlink" href="#mvp-verdict_1" title="Permanent link">&para;</a></h3>
+<p data-md-line="185"><strong>Good alternative, but probably second choice unless TypeScript ecosystem alignment is the overriding priority</strong></p>
+<hr />
+<h2 data-md-line="189" id="option-3-elixir-phoenix">Option 3: Elixir + Phoenix<a class="headerlink" href="#option-3-elixir-phoenix" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="191" id="framework_2">Framework<a class="headerlink" href="#framework_2" title="Permanent link">&para;</a></h3>
+<p data-md-line="247"><strong>Phoenix</strong></p>
+<p data-md-line="194">Phoenix positions itself as a framework that helps teams build rich interactive web applications quickly, with less code and fewer moving parts, and emphasizes peace of mind from prototype to production. The official Phoenix docs and release tooling also show a strong production story. Phoenix 1.8 was released in 2025 with further quality-of-life improvements.  <a href="https://www.phoenixframework.org/">phoenixframework.org</a></p>
+<h3 data-md-line="328" id="strengths_2">Strengths<a class="headerlink" href="#strengths_2" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="197">Excellent model for <strong>concurrency</strong></li>
+<li data-md-line="198">Strong reputation for <strong>reliability and efficiency</strong></li>
+<li data-md-line="199">Attractive for systems that may later become:</li>
+<li data-md-line="200">highly real-time</li>
+<li data-md-line="201">event-driven</li>
+<li data-md-line="202">operationally dense</li>
+<li data-md-line="203">collaboration-heavy</li>
+</ul>
+<h3 data-md-line="335" id="weaknesses_2">Weaknesses<a class="headerlink" href="#weaknesses_2" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="206">Higher delivery risk if the implementation team has less production experience with Elixir/Phoenix</li>
+<li data-md-line="207">Smaller hiring pool than PHP or TypeScript in many markets</li>
+<li data-md-line="208">Benefits are strongest when the product actually needs the concurrency model now, not only someday</li>
+</ul>
+<h3 data-md-line="210" id="suitability-for-spectrum_2">Suitability for Spectrum<a class="headerlink" href="#suitability-for-spectrum_2" title="Permanent link">&para;</a></h3>
+<p data-md-line="211">Architecturally attractive for later phases if Spectrum evolves into a heavier real-time operations platform with alerts, live updates, messaging, and high-concurrency workflows.</p>
+<p data-md-line="213">For MVP-1, though, its advantages are more <strong>future-oriented</strong> than <strong>delivery-oriented</strong>.</p>
+<h3 data-md-line="215" id="view-on-scalability_2">View on scalability<a class="headerlink" href="#view-on-scalability_2" title="Permanent link">&para;</a></h3>
+<p data-md-line="216">Excellent long-term option.</p>
+<h3 data-md-line="218" id="infrastructure-cost_2">Infrastructure cost<a class="headerlink" href="#infrastructure-cost_2" title="Permanent link">&para;</a></h3>
+<p data-md-line="219">Could become efficient in the right workload profile, but this is unlikely to offset the increased delivery risk for MVP-1 if the team is not already strongest in Elixir.</p>
+<h3 data-md-line="221" id="mvp-verdict_2">MVP verdict<a class="headerlink" href="#mvp-verdict_2" title="Permanent link">&para;</a></h3>
+<p data-md-line="222"><strong>Interesting long-term option, but not the best MVP-1 choice unless the delivery team is already highly fluent in Elixir/Phoenix</strong></p>
+<hr />
+<h2 data-md-line="226" id="backend-comparison-summary">Backend Comparison Summary<a class="headerlink" href="#backend-comparison-summary" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="228" id="speed-to-mvp">Speed to MVP<a class="headerlink" href="#speed-to-mvp" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="252"><strong>Laravel</strong></li>
+<li data-md-line="246"><strong>NestJS</strong></li>
+<li data-md-line="231"><strong>Phoenix</strong><br />
+(order assumes strongest team experience is in Laravel / React Native, as discussed)</li>
+</ol>
+<h3 data-md-line="234" id="long-term-scalability">Long-term scalability<a class="headerlink" href="#long-term-scalability" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="247"><strong>Phoenix</strong></li>
+<li data-md-line="246"><strong>NestJS</strong></li>
+<li data-md-line="252"><strong>Laravel</strong></li>
+</ol>
+<h3 data-md-line="239" id="api-heavy-business-workflows">API-heavy business workflows<a class="headerlink" href="#api-heavy-business-workflows" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="252"><strong>Laravel</strong></li>
+<li data-md-line="246"><strong>NestJS</strong></li>
+<li data-md-line="247"><strong>Phoenix</strong></li>
+</ol>
+<h3 data-md-line="244" id="ai-llm-integration-for-mvp-use-cases">AI / LLM integration for MVP use cases<a class="headerlink" href="#ai-llm-integration-for-mvp-use-cases" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="252"><strong>Laravel</strong>  </li>
+<li data-md-line="246"><strong>NestJS</strong></li>
+<li data-md-line="247"><strong>Phoenix</strong></li>
+</ol>
+<p data-md-line="249">Laravel’s first-party AI SDK is a meaningful advantage here for MVP-oriented integration work.  <a href="https://laravel.com/docs/13.x/releases">Laravel</a></p>
+<h3 data-md-line="251" id="best-balance-for-spectrum-mvp-1">Best balance for Spectrum MVP-1<a class="headerlink" href="#best-balance-for-spectrum-mvp-1" title="Permanent link">&para;</a></h3>
+<p data-md-line="252"><strong>Laravel</strong></p>
+<hr />
+<h2 data-md-line="256" id="recommended-backend-for-mvp-1">Recommended Backend for MVP-1<a class="headerlink" href="#recommended-backend-for-mvp-1" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="353" id="recommendation">Recommendation<a class="headerlink" href="#recommendation" title="Permanent link">&para;</a></h3>
+<p data-md-line="259"><strong>PHP + Laravel</strong></p>
+<h3 data-md-line="356" id="reasoning">Reasoning<a class="headerlink" href="#reasoning" title="Permanent link">&para;</a></h3>
+<p data-md-line="262">Laravel gives the best balance of:</p>
+<ul>
+<li data-md-line="264">fast delivery</li>
+<li data-md-line="265">architectural clarity</li>
+<li data-md-line="266">mature tooling</li>
+<li data-md-line="267">low ceremony for business workflows</li>
+<li data-md-line="268">strong API integration capability</li>
+<li data-md-line="269">good queue / cache / retry support</li>
+<li data-md-line="270">credible AI-readiness for current needs</li>
+</ul>
+<p data-md-line="272">For Spectrum, that means the team can focus effort on the actual hard problems:</p>
+<ul>
+<li data-md-line="274">pricing logic</li>
+<li data-md-line="275">data normalisation</li>
+<li data-md-line="276">explainability</li>
+<li data-md-line="277">fallback behaviour</li>
+<li data-md-line="278">quote UX</li>
+<li data-md-line="279">retained data strategy</li>
+</ul>
+<p data-md-line="281">instead of spending unnecessary time assembling the platform around them.</p>
+<hr />
+<h2 data-md-line="285" id="sprint-impact-estimate">Sprint Impact Estimate<a class="headerlink" href="#sprint-impact-estimate" title="Permanent link">&para;</a></h2>
+<p data-md-line="287">These are directional estimates, not guarantees.</p>
+<p data-md-line="289">Assuming the same scope and a team strongest in Laravel + React Native:</p>
+<ul>
+<li data-md-line="291"><strong>Laravel vs NestJS:</strong> likely <strong>0.5 to 1.5 sprints saved</strong></li>
+<li data-md-line="292"><strong>Laravel vs Elixir/Phoenix:</strong> likely <strong>1.5 to 3+ sprints saved</strong></li>
+</ul>
+<p data-md-line="294">These savings would come mainly from:</p>
+<ul>
+<li data-md-line="296">faster setup of core app foundations</li>
+<li data-md-line="297">faster implementation of auth / admin / queues / notifications</li>
+<li data-md-line="298">lower integration friction</li>
+<li data-md-line="299">less framework-learning or ecosystem-learning overhead</li>
+</ul>
+<p data-md-line="301">If the delivery team’s experience profile changes, these ranges would also change.</p>
+<hr />
+<h1 data-md-line="305" id="mobile-strategy-for-mvp-1">Mobile Strategy for MVP-1<a class="headerlink" href="#mobile-strategy-for-mvp-1" title="Permanent link">&para;</a></h1>
+<h2 data-md-line="307" id="option-a-native-ios-swift">Option A: Native iOS (Swift)<a class="headerlink" href="#option-a-native-ios-swift" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="328" id="strengths_3">Strengths<a class="headerlink" href="#strengths_3" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="310">Best-case access to native platform APIs</li>
+<li data-md-line="311">Strongest path if the app depends heavily on iOS-specific hardware or highly custom native interactions</li>
+<li data-md-line="312">Can feel “closest to the metal” for platform-specific polishing</li>
+</ul>
+<h3 data-md-line="335" id="weaknesses_3">Weaknesses<a class="headerlink" href="#weaknesses_3" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="315">Higher development overhead</li>
+<li data-md-line="316">Separate effort later if Android becomes a requirement</li>
+<li data-md-line="317">Slower iteration for an early-stage product compared with a single cross-platform codebase</li>
+</ul>
+<h3 data-md-line="339" id="fit-for-spectrum-mvp-1">Fit for Spectrum MVP-1<a class="headerlink" href="#fit-for-spectrum-mvp-1" title="Permanent link">&para;</a></h3>
+<p data-md-line="320">Native iOS is defensible if the product absolutely depends on platform-specific capabilities that React Native cannot support cleanly.</p>
+<p data-md-line="322">Based on the current Spectrum requirements, that does <strong>not</strong> appear to be the main driver.</p>
+<hr />
+<h2 data-md-line="326" id="option-b-react-native">Option B: React Native<a class="headerlink" href="#option-b-react-native" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="328" id="strengths_4">Strengths<a class="headerlink" href="#strengths_4" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="329">One codebase for iOS today and Android later</li>
+<li data-md-line="330">Faster iteration for early-stage UX refinement</li>
+<li data-md-line="331">Officially positioned as a framework for native apps across iOS and Android using React.  <a href="https://reactnative.dev/">React Native</a></li>
+<li data-md-line="332">Official performance guidance explicitly targets a native feel and 60 FPS.  <a href="https://reactnative.dev/docs/performance">React Native</a></li>
+<li data-md-line="333">React Native’s New Architecture is now the default and is intended to support higher-quality native experiences.  <a href="https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here">React Native</a></li>
+</ul>
+<h3 data-md-line="335" id="weaknesses_4">Weaknesses<a class="headerlink" href="#weaknesses_4" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="336">Some niche interactions or device-specific capabilities may still be better served by native modules</li>
+<li data-md-line="337">The most demanding edge-case animation or platform-specialized behaviour can still favor native</li>
+</ul>
+<h3 data-md-line="339" id="fit-for-spectrum-mvp-1_1">Fit for Spectrum MVP-1<a class="headerlink" href="#fit-for-spectrum-mvp-1_1" title="Permanent link">&para;</a></h3>
+<p>Very strong fit for:
+- quote workflows
+- pricing state transitions
+- interaction feedback
+- rapid UX iteration
+- future Android option value</p>
+<p data-md-line="347">There is nothing in the current MVP-1 scope that strongly suggests React Native would prevent a polished quote experience.</p>
+<hr />
+<h2 data-md-line="351" id="recommended-mobile-approach-for-mvp-1">Recommended Mobile Approach for MVP-1<a class="headerlink" href="#recommended-mobile-approach-for-mvp-1" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="353" id="recommendation_1">Recommendation<a class="headerlink" href="#recommendation_1" title="Permanent link">&para;</a></h3>
+<p data-md-line="354"><strong>React Native</strong></p>
+<h3 data-md-line="356" id="reasoning_1">Reasoning<a class="headerlink" href="#reasoning_1" title="Permanent link">&para;</a></h3>
+<p data-md-line="357">React Native is the best fit because it supports:</p>
+<ul>
+<li data-md-line="359">fastest route to a polished proof of concept</li>
+<li data-md-line="360">tight sprint count</li>
+<li data-md-line="361">easy future Android path</li>
+<li data-md-line="362">strong team productivity if the team is already experienced in React Native</li>
+<li data-md-line="363">sufficient performance for the kinds of workflows currently in scope</li>
+</ul>
+<p data-md-line="365">A sensible approach is:</p>
+<ul>
+<li data-md-line="367">build MVP-1 in React Native</li>
+<li data-md-line="368">keep native module escape hatches available</li>
+<li data-md-line="369">reserve pure native iOS only for specific future cases if proven necessary</li>
+</ul>
+<hr />
+<h2 data-md-line="373" id="final-recommendation">Final Recommendation<a class="headerlink" href="#final-recommendation" title="Permanent link">&para;</a></h2>
+<p data-md-line="375">For Spectrum MVP-1, the recommended delivery stack is:</p>
+<ul>
+<li data-md-line="377"><strong>Backend:</strong> PHP + Laravel</li>
+<li data-md-line="378"><strong>Mobile:</strong> React Native</li>
+</ul>
+<p data-md-line="380">This combination is the best fit for the actual problem being solved today:</p>
+<ul>
+<li data-md-line="382">fast execution</li>
+<li data-md-line="383">reliable API integration</li>
+<li data-md-line="384">pricing engine delivery</li>
+<li data-md-line="385">explainable outputs</li>
+<li data-md-line="386">clean mobile UX</li>
+<li data-md-line="387">strong future flexibility without overengineering</li>
+</ul>
+<p data-md-line="389">It is not the most theoretically specialized stack for every future phase, but it is the stack most likely to deliver the MVP <strong>fastest, cleanly, and with the fewest unnecessary delivery risks</strong>.</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="March 24, 2026 15:26:53 UTC">March 24, 2026</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.instant", "navigation.expand", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+        <script src="../../js/print-site.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+      
+        <script src="../../assets/js/mermaid-enhancements.js"></script>
+      
+        <script src="../../assets/js/comment-engine.js"></script>
+      
+        <script src="../../assets/js/print-site-export.js"></script>
+      
+    
+  </body>
+</html>

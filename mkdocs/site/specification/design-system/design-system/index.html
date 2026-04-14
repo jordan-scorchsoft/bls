@@ -1,0 +1,1566 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for your project">
+      
+      
+      
+        <link rel="canonical" href="https://your-domain.com/specification/design-system/design-system/">
+      
+      
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>Design System - Blue Spectrum</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/print-site.css">
+    
+      <link rel="stylesheet" href="../../../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../../../assets/css/scorchsoft.css">
+    
+      <link rel="stylesheet" href="../../../assets/css/print-site-custom.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#design-system" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../index.html" title="Blue Spectrum" class="md-header__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Blue Spectrum
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Design System
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_1">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../intent-poc/summary/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Intent POC
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../intent-poc/tech-stack-comparison/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tech Stack Comparison
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../index.html" title="Blue Spectrum" class="md-nav__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    Blue Spectrum
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../intent-poc/summary/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intent POC
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../intent-poc/tech-stack-comparison/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tech Stack Comparison
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-use-this-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      How to Use This Template
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#design-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design Principles
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Design Principles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#principle-1-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      [Principle 1]: [Name]
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#principle-2-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      [Principle 2]: [Name]
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#principle-3-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      [Principle 3]: [Name]
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#principle-4-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      [Principle 4]: [Name]
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#color-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Color System
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Color System">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#primary-colors" class="md-nav__link">
+    <span class="md-ellipsis">
+      Primary Colors
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secondary-colors" class="md-nav__link">
+    <span class="md-ellipsis">
+      Secondary Colors
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#semantic-colors" class="md-nav__link">
+    <span class="md-ellipsis">
+      Semantic Colors
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#color-usage-guidelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      Color Usage Guidelines
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#typography" class="md-nav__link">
+    <span class="md-ellipsis">
+      Typography
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Typography">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#font-stack" class="md-nav__link">
+    <span class="md-ellipsis">
+      Font Stack
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#type-scale" class="md-nav__link">
+    <span class="md-ellipsis">
+      Type Scale
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#typography-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Typography Usage
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spacing-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spacing System
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Spacing System">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#spacing-guidelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spacing Guidelines
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#component-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      Component Library
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Component Library">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buttons
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Buttons">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#primary-button" class="md-nav__link">
+    <span class="md-ellipsis">
+      Primary Button
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secondary-button" class="md-nav__link">
+    <span class="md-ellipsis">
+      Secondary Button
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#form-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Form Elements
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Form Elements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#input-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      Input Fields
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      Labels
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cards" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cards
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#navigation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Navigation
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Layout System
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Layout System">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#grid-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Grid System
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#responsive-breakpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      Responsive Breakpoints
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessibility-guidelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      Accessibility Guidelines
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Accessibility Guidelines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wcag-compliance-level" class="md-nav__link">
+    <span class="md-ellipsis">
+      WCAG Compliance Level
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#color-contrast-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Color Contrast Requirements
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#keyboard-navigation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Keyboard Navigation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#screen-reader-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Screen Reader Support
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#focus-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      Focus Management
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#animation-motion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Animation &amp; Motion
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Animation &amp; Motion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#animation-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Animation Principles
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#easing-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Easing Functions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-transitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common Transitions
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#icons-imagery" class="md-nav__link">
+    <span class="md-ellipsis">
+      Icons &amp; Imagery
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Icons &amp; Imagery">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#icon-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Icon System
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#image-guidelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      Image Guidelines
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dark-mode-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dark Mode Support
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#implementation-guidelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      Implementation Guidelines
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Implementation Guidelines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#css-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      CSS Architecture
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#development-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      Development Workflow
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quality-assurance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quality Assurance
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tools-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tools &amp; Resources
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tools &amp; Resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#design-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design Tools
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#development-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      Development Tools
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      References
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instructions-for-completion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instructions for Completion
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Instructions for Completion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting Started
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-sections-to-focus-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Sections to Focus On
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#maintaining-your-design-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Maintaining Your Design System
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tips-for-success" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tips for Success
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 data-md-line="1" id="design-system">Design System<a class="headerlink" href="#design-system" title="Permanent link">&para;</a></h1>
+<h2 data-md-line="3" id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h2>
+<p data-md-line="5">This document defines the complete design system for your project platform. Use this template to establish consistent visual and interaction patterns across all user interfaces.</p>
+<p data-md-line="7"><strong>What to Include</strong>: Design principles, color palettes, typography, component specifications, and accessibility guidelines.</p>
+<p data-md-line="9"><strong>For Your Team</strong>: Designers, developers, product managers, and stakeholders involved in UI/UX implementation.</p>
+<hr />
+<h2 data-md-line="13" id="how-to-use-this-template">How to Use This Template<a class="headerlink" href="#how-to-use-this-template" title="Permanent link">&para;</a></h2>
+<ol>
+<li data-md-line="15"><strong>Replace placeholder values</strong> with your actual design tokens</li>
+<li data-md-line="507"><strong>Define your brand colors</strong> and color system</li>
+<li data-md-line="17"><strong>Choose your typography</strong> and create a type scale</li>
+<li data-md-line="510"><strong>Document your components</strong> with specifications</li>
+<li data-md-line="19"><strong>Set accessibility standards</strong> for your project</li>
+</ol>
+<hr />
+<h2 data-md-line="23" id="design-principles">Design Principles<a class="headerlink" href="#design-principles" title="Permanent link">&para;</a></h2>
+<p data-md-line="25"><em>Define the core principles that guide your design decisions</em></p>
+<h3 data-md-line="27" id="principle-1-name">[Principle 1]: [Name]<a class="headerlink" href="#principle-1-name" title="Permanent link">&para;</a></h3>
+<p data-md-line="37">[Description of this principle and why it's important for your project]</p>
+<h3 data-md-line="30" id="principle-2-name">[Principle 2]: [Name]<a class="headerlink" href="#principle-2-name" title="Permanent link">&para;</a></h3>
+<p data-md-line="37">[Description of this principle and why it's important for your project]</p>
+<h3 data-md-line="33" id="principle-3-name">[Principle 3]: [Name]<a class="headerlink" href="#principle-3-name" title="Permanent link">&para;</a></h3>
+<p data-md-line="37">[Description of this principle and why it's important for your project]</p>
+<h3 data-md-line="36" id="principle-4-name">[Principle 4]: [Name]<a class="headerlink" href="#principle-4-name" title="Permanent link">&para;</a></h3>
+<p data-md-line="37">[Description of this principle and why it's important for your project]</p>
+<h2 data-md-line="39" id="color-system">Color System<a class="headerlink" href="#color-system" title="Permanent link">&para;</a></h2>
+<p data-md-line="41"><em>Define your project's color palette</em></p>
+<h3 data-md-line="43" id="primary-colors">Primary Colors<a class="headerlink" href="#primary-colors" title="Permanent link">&para;</a></h3>
+<div data-md-line="45" class="highlight"><pre data-md-line="45"><span></span><code><span class="c">/* Replace with your primary color palette */</span>
+<span class="nt">--primary-50</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-100</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-200</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-300</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-400</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-500</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span><span class="w">  </span><span class="c">/* Main brand color */</span>
+<span class="nt">--primary-600</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-700</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-800</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--primary-900</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+</code></pre></div>
+<h3 data-md-line="59" id="secondary-colors">Secondary Colors<a class="headerlink" href="#secondary-colors" title="Permanent link">&para;</a></h3>
+<div data-md-line="61" class="highlight"><pre data-md-line="61"><span></span><code><span class="c">/* Replace with your secondary color palette */</span>
+<span class="nt">--secondary-50</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-100</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-200</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-300</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-400</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-500</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-600</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-700</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-800</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--secondary-900</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+</code></pre></div>
+<h3 data-md-line="75" id="semantic-colors">Semantic Colors<a class="headerlink" href="#semantic-colors" title="Permanent link">&para;</a></h3>
+<div data-md-line="77" class="highlight"><pre data-md-line="77"><span></span><code><span class="c">/* Status and feedback colors */</span>
+<span class="nt">--success</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--warning</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--error</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--info</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+
+<span class="c">/* Background colors */</span>
+<span class="nt">--bg-primary</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--bg-secondary</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--bg-tertiary</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+
+<span class="c">/* Text colors */</span>
+<span class="nt">--text-primary</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--text-secondary</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+<span class="nt">--text-tertiary</span><span class="o">:</span><span class="w"> </span><span class="err">#</span><span class="o">[</span><span class="nt">HEX_VALUE</span><span class="o">];</span>
+</code></pre></div>
+<h3 data-md-line="95" id="color-usage-guidelines">Color Usage Guidelines<a class="headerlink" href="#color-usage-guidelines" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="97"><strong>Primary Colors</strong>: [When and how to use primary colors]</li>
+<li data-md-line="98"><strong>Secondary Colors</strong>: [When and how to use secondary colors]</li>
+<li data-md-line="99"><strong>Semantic Colors</strong>: [When and how to use status colors]</li>
+<li data-md-line="100"><strong>Accessibility</strong>: [Color contrast requirements and considerations]</li>
+</ul>
+<h2 data-md-line="102" id="typography">Typography<a class="headerlink" href="#typography" title="Permanent link">&para;</a></h2>
+<p data-md-line="104"><em>Define your typography system</em></p>
+<h3 data-md-line="106" id="font-stack">Font Stack<a class="headerlink" href="#font-stack" title="Permanent link">&para;</a></h3>
+<div data-md-line="108" class="highlight"><pre data-md-line="108"><span></span><code><span class="c">/* Primary font for UI */</span>
+<span class="nt">--font-family-primary</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;[Your Font]&#39;</span><span class="o">,</span><span class="w"> </span><span class="nt">-apple-system</span><span class="o">,</span><span class="w"> </span><span class="nt">BlinkMacSystemFont</span><span class="o">,</span><span class="w"> </span><span class="s1">&#39;Segoe UI&#39;</span><span class="o">,</span><span class="w"> </span><span class="nt">sans-serif</span><span class="o">;</span>
+
+<span class="c">/* Monospace font for code */</span>
+<span class="nt">--font-family-mono</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;[Your Mono Font]&#39;</span><span class="o">,</span><span class="w"> </span><span class="nt">Consolas</span><span class="o">,</span><span class="w"> </span><span class="s1">&#39;Liberation Mono&#39;</span><span class="o">,</span><span class="w"> </span><span class="nt">monospace</span><span class="o">;</span>
+
+<span class="c">/* Display font (optional) */</span>
+<span class="nt">--font-family-display</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;[Your Display Font]&#39;</span><span class="o">,</span><span class="w"> </span><span class="nt">serif</span><span class="o">;</span>
+</code></pre></div>
+<h3 data-md-line="119" id="type-scale">Type Scale<a class="headerlink" href="#type-scale" title="Permanent link">&para;</a></h3>
+<div data-md-line="121" class="highlight"><pre data-md-line="121"><span></span><code><span class="c">/* Font sizes - adjust to your needs */</span>
+<span class="nt">--text-xs</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--text-sm</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--text-base</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">   </span><span class="c">/* [PX]px */</span>
+<span class="nt">--text-lg</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--text-xl</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--text-2xl</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+<span class="nt">--text-3xl</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+<span class="nt">--text-4xl</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+
+<span class="c">/* Font weights */</span>
+<span class="nt">--font-light</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">WEIGHT</span><span class="o">];</span>
+<span class="nt">--font-normal</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">WEIGHT</span><span class="o">];</span>
+<span class="nt">--font-medium</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">WEIGHT</span><span class="o">];</span>
+<span class="nt">--font-semibold</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">WEIGHT</span><span class="o">];</span>
+<span class="nt">--font-bold</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">WEIGHT</span><span class="o">];</span>
+
+<span class="c">/* Line heights */</span>
+<span class="nt">--leading-tight</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">VALUE</span><span class="o">];</span>
+<span class="nt">--leading-normal</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">VALUE</span><span class="o">];</span>
+<span class="nt">--leading-relaxed</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">VALUE</span><span class="o">];</span>
+</code></pre></div>
+<h3 data-md-line="145" id="typography-usage">Typography Usage<a class="headerlink" href="#typography-usage" title="Permanent link">&para;</a></h3>
+<p data-md-line="147"><em>Document how different text styles should be used</em></p>
+<table data-md-line="149">
+<thead>
+<tr>
+<th>Style</th>
+<th>Size</th>
+<th>Weight</th>
+<th>Line Height</th>
+<th>Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Heading 1</strong></td>
+<td>[SIZE]</td>
+<td>[WEIGHT]</td>
+<td>[LINE_HEIGHT]</td>
+<td>[When to use]</td>
+</tr>
+<tr>
+<td><strong>Heading 2</strong></td>
+<td>[SIZE]</td>
+<td>[WEIGHT]</td>
+<td>[LINE_HEIGHT]</td>
+<td>[When to use]</td>
+</tr>
+<tr>
+<td><strong>Heading 3</strong></td>
+<td>[SIZE]</td>
+<td>[WEIGHT]</td>
+<td>[LINE_HEIGHT]</td>
+<td>[When to use]</td>
+</tr>
+<tr>
+<td><strong>Body Large</strong></td>
+<td>[SIZE]</td>
+<td>[WEIGHT]</td>
+<td>[LINE_HEIGHT]</td>
+<td>[When to use]</td>
+</tr>
+<tr>
+<td><strong>Body</strong></td>
+<td>[SIZE]</td>
+<td>[WEIGHT]</td>
+<td>[LINE_HEIGHT]</td>
+<td>[When to use]</td>
+</tr>
+<tr>
+<td><strong>Body Small</strong></td>
+<td>[SIZE]</td>
+<td>[WEIGHT]</td>
+<td>[LINE_HEIGHT]</td>
+<td>[When to use]</td>
+</tr>
+<tr>
+<td><strong>Caption</strong></td>
+<td>[SIZE]</td>
+<td>[WEIGHT]</td>
+<td>[LINE_HEIGHT]</td>
+<td>[When to use]</td>
+</tr>
+</tbody>
+</table>
+<h2 data-md-line="159" id="spacing-system">Spacing System<a class="headerlink" href="#spacing-system" title="Permanent link">&para;</a></h2>
+<p data-md-line="161"><em>Define your spacing scale</em></p>
+<div data-md-line="163" class="highlight"><pre data-md-line="163"><span></span><code><span class="c">/* Spacing scale - adjust values to your needs */</span>
+<span class="nt">--space-0</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="o">;</span>
+<span class="nt">--space-1</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-2</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-3</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-4</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-5</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-6</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-8</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">     </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-10</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-12</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-16</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-20</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+<span class="nt">--space-24</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">rem</span><span class="o">;</span><span class="w">    </span><span class="c">/* [PX]px */</span>
+</code></pre></div>
+<h3 data-md-line="180" id="spacing-guidelines">Spacing Guidelines<a class="headerlink" href="#spacing-guidelines" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="182"><strong>Base Unit</strong>: [X]px - The fundamental spacing unit</li>
+<li data-md-line="183"><strong>Component Spacing</strong>: [Guidelines for spacing within components]</li>
+<li data-md-line="184"><strong>Layout Spacing</strong>: [Guidelines for spacing between sections]</li>
+<li data-md-line="185"><strong>Micro Spacing</strong>: [Guidelines for fine-tuned spacing]</li>
+</ul>
+<h2 data-md-line="187" id="component-library">Component Library<a class="headerlink" href="#component-library" title="Permanent link">&para;</a></h2>
+<p data-md-line="189"><em>Document your UI components and their specifications</em></p>
+<h3 data-md-line="191" id="buttons">Buttons<a class="headerlink" href="#buttons" title="Permanent link">&para;</a></h3>
+<h4 data-md-line="193" id="primary-button">Primary Button<a class="headerlink" href="#primary-button" title="Permanent link">&para;</a></h4>
+<div data-md-line="195" class="highlight"><pre data-md-line="195"><span></span><code><span class="p">.</span><span class="nc">btn-primary</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Add your button styles */</span>
+<span class="w">  </span><span class="k">background</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--primary-</span><span class="mi">600</span><span class="p">);</span>
+<span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">white</span><span class="p">;</span>
+<span class="w">  </span><span class="k">border</span><span class="p">:</span><span class="w"> </span><span class="kc">none</span><span class="p">;</span>
+<span class="w">  </span><span class="k">border-radius</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">VALUE</span><span class="p">];</span>
+<span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">VERTICAL</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="n">HORIZONTAL</span><span class="p">];</span>
+<span class="w">  </span><span class="k">font-size</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--text-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">font-weight</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--font-</span><span class="err">[</span><span class="n">WEIGHT</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="c">/* Add transitions, hover states, etc. */</span>
+<span class="p">}</span>
+</code></pre></div>
+<p data-md-line="209"><strong>Usage:</strong> [When to use primary buttons]</p>
+<p data-md-line="211"><strong>States:</strong> [Document hover, active, disabled states]</p>
+<h4 data-md-line="213" id="secondary-button">Secondary Button<a class="headerlink" href="#secondary-button" title="Permanent link">&para;</a></h4>
+<div data-md-line="215" class="highlight"><pre data-md-line="215"><span></span><code><span class="p">.</span><span class="nc">btn-secondary</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Add your secondary button styles */</span>
+<span class="w">  </span><span class="k">background</span><span class="p">:</span><span class="w"> </span><span class="kc">white</span><span class="p">;</span>
+<span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--primary-</span><span class="mi">600</span><span class="p">);</span>
+<span class="w">  </span><span class="k">border</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="kt">px</span><span class="w"> </span><span class="kc">solid</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--primary-</span><span class="mi">600</span><span class="p">);</span>
+<span class="w">  </span><span class="c">/* Other styles... */</span>
+<span class="p">}</span>
+</code></pre></div>
+<p data-md-line="225"><strong>Usage:</strong> [When to use secondary buttons]</p>
+<h3 data-md-line="227" id="form-elements">Form Elements<a class="headerlink" href="#form-elements" title="Permanent link">&para;</a></h3>
+<h4 data-md-line="229" id="input-fields">Input Fields<a class="headerlink" href="#input-fields" title="Permanent link">&para;</a></h4>
+<div data-md-line="231" class="highlight"><pre data-md-line="231"><span></span><code><span class="p">.</span><span class="nc">input-field</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Add your input field styles */</span>
+<span class="w">  </span><span class="k">width</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="kt">%</span><span class="p">;</span>
+<span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">VERTICAL</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="n">HORIZONTAL</span><span class="p">];</span>
+<span class="w">  </span><span class="k">border</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="kt">px</span><span class="w"> </span><span class="kc">solid</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="o">--</span><span class="err">[</span><span class="n">COLOR</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">border-radius</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">VALUE</span><span class="p">];</span>
+<span class="w">  </span><span class="k">font-size</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--text-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="c">/* Other styles... */</span>
+<span class="p">}</span>
+</code></pre></div>
+<p data-md-line="243"><strong>States:</strong> [Document focus, error, disabled states]</p>
+<h4 data-md-line="245" id="labels">Labels<a class="headerlink" href="#labels" title="Permanent link">&para;</a></h4>
+<div data-md-line="247" class="highlight"><pre data-md-line="247"><span></span><code><span class="p">.</span><span class="nc">input-label</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Add your label styles */</span>
+<span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="kc">block</span><span class="p">;</span>
+<span class="w">  </span><span class="k">font-size</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--text-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">font-weight</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--font-</span><span class="err">[</span><span class="n">WEIGHT</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">margin-bottom</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--space-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="c">/* Other styles... */</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 data-md-line="258" id="cards">Cards<a class="headerlink" href="#cards" title="Permanent link">&para;</a></h3>
+<div data-md-line="260" class="highlight"><pre data-md-line="260"><span></span><code><span class="p">.</span><span class="nc">card</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Add your card styles */</span>
+<span class="w">  </span><span class="k">background</span><span class="p">:</span><span class="w"> </span><span class="kc">white</span><span class="p">;</span>
+<span class="w">  </span><span class="k">border</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="kt">px</span><span class="w"> </span><span class="kc">solid</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="o">--</span><span class="err">[</span><span class="n">COLOR</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">border-radius</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">VALUE</span><span class="p">];</span>
+<span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--space-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="c">/* Shadow, transitions, etc. */</span>
+<span class="p">}</span>
+</code></pre></div>
+<p data-md-line="271"><strong>Usage:</strong> [When and how to use cards]</p>
+<h3 data-md-line="273" id="navigation">Navigation<a class="headerlink" href="#navigation" title="Permanent link">&para;</a></h3>
+<div data-md-line="275" class="highlight"><pre data-md-line="275"><span></span><code><span class="p">.</span><span class="nc">nav-primary</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Add your navigation styles */</span>
+<span class="w">  </span><span class="k">background</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="o">--</span><span class="err">[</span><span class="n">COLOR</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">border-bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="kt">px</span><span class="w"> </span><span class="kc">solid</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="o">--</span><span class="err">[</span><span class="n">COLOR</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="c">/* Other styles... */</span>
+<span class="p">}</span>
+
+<span class="p">.</span><span class="nc">nav-link</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Add your navigation link styles */</span>
+<span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="o">--</span><span class="err">[</span><span class="n">COLOR</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">text-decoration</span><span class="p">:</span><span class="w"> </span><span class="kc">none</span><span class="p">;</span>
+<span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--space-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="c">/* Hover states, active states, etc. */</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 data-md-line="292" id="layout-system">Layout System<a class="headerlink" href="#layout-system" title="Permanent link">&para;</a></h2>
+<p data-md-line="294"><em>Define your layout approach</em></p>
+<h3 data-md-line="296" id="grid-system">Grid System<a class="headerlink" href="#grid-system" title="Permanent link">&para;</a></h3>
+<div data-md-line="298" class="highlight"><pre data-md-line="298"><span></span><code><span class="p">.</span><span class="nc">container</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">width</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="kt">%</span><span class="p">;</span>
+<span class="w">  </span><span class="k">max-width</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">MAX_WIDTH</span><span class="p">]</span><span class="n">px</span><span class="p">;</span>
+<span class="w">  </span><span class="k">margin</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="kc">auto</span><span class="p">;</span>
+<span class="w">  </span><span class="k">padding</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--space-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="p">.</span><span class="nc">grid</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">display</span><span class="p">:</span><span class="w"> </span><span class="k">grid</span><span class="p">;</span>
+<span class="w">  </span><span class="k">gap</span><span class="p">:</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--space-</span><span class="err">[</span><span class="n">SIZE</span><span class="err">]</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c">/* Define your grid classes */</span>
+<span class="p">.</span><span class="nc">grid-cols-1</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">grid-template-columns</span><span class="p">:</span><span class="w"> </span><span class="nf">repeat</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="n">fr</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
+<span class="p">.</span><span class="nc">grid-cols-2</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">grid-template-columns</span><span class="p">:</span><span class="w"> </span><span class="nf">repeat</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="n">fr</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
+<span class="c">/* Add more as needed */</span>
+</code></pre></div>
+<h3 data-md-line="317" id="responsive-breakpoints">Responsive Breakpoints<a class="headerlink" href="#responsive-breakpoints" title="Permanent link">&para;</a></h3>
+<div data-md-line="319" class="highlight"><pre data-md-line="319"><span></span><code><span class="c">/* Define your breakpoints */</span>
+<span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">min-width</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">px</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Tablet styles */</span>
+<span class="p">}</span>
+
+<span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">min-width</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">px</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Desktop styles */</span>
+<span class="p">}</span>
+
+<span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">min-width</span><span class="o">:</span><span class="w"> </span><span class="o">[</span><span class="nt">SIZE</span><span class="o">]</span><span class="nt">px</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c">/* Large desktop styles */</span>
+<span class="p">}</span>
+</code></pre></div>
+<p data-md-line="334"><strong>Breakpoint Strategy:</strong> [Describe your approach to responsive design]</p>
+<h2 data-md-line="336" id="accessibility-guidelines">Accessibility Guidelines<a class="headerlink" href="#accessibility-guidelines" title="Permanent link">&para;</a></h2>
+<p data-md-line="338"><em>Define your accessibility standards</em></p>
+<h3 data-md-line="340" id="wcag-compliance-level">WCAG Compliance Level<a class="headerlink" href="#wcag-compliance-level" title="Permanent link">&para;</a></h3>
+<p data-md-line="342"><strong>Target Level:</strong> [AA / AAA]</p>
+<h3 data-md-line="344" id="color-contrast-requirements">Color Contrast Requirements<a class="headerlink" href="#color-contrast-requirements" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="346"><strong>Normal Text</strong>: Minimum [RATIO]:1 contrast ratio</li>
+<li data-md-line="347"><strong>Large Text</strong>: Minimum [RATIO]:1 contrast ratio</li>
+<li data-md-line="348"><strong>Interactive Elements</strong>: [Your contrast requirements]</li>
+</ul>
+<h3 data-md-line="350" id="keyboard-navigation">Keyboard Navigation<a class="headerlink" href="#keyboard-navigation" title="Permanent link">&para;</a></h3>
+<ul>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+<h3 data-md-line="356" id="screen-reader-support">Screen Reader Support<a class="headerlink" href="#screen-reader-support" title="Permanent link">&para;</a></h3>
+<div data-md-line="358" class="highlight"><pre data-md-line="358"><span></span><code><span class="cm">&lt;!-- Example of accessible markup patterns --&gt;</span>
+<span class="p">&lt;</span><span class="nt">button</span> <span class="na">aria-label</span><span class="o">=</span><span class="s">&quot;[Descriptive label]&quot;</span><span class="p">&gt;</span>
+  [Button content]
+<span class="p">&lt;/</span><span class="nt">button</span><span class="p">&gt;</span>
+
+<span class="p">&lt;</span><span class="nt">input</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;text&quot;</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;[id]&quot;</span> <span class="na">aria-describedby</span><span class="o">=</span><span class="s">&quot;[description_id]&quot;</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;[description_id]&quot;</span><span class="p">&gt;</span>[Help text]<span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+</code></pre></div>
+<h3 data-md-line="368" id="focus-management">Focus Management<a class="headerlink" href="#focus-management" title="Permanent link">&para;</a></h3>
+<div data-md-line="370" class="highlight"><pre data-md-line="370"><span></span><code><span class="p">.</span><span class="nc">focus-visible</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">outline</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">WIDTH</span><span class="p">]</span><span class="n">px</span><span class="w"> </span><span class="kc">solid</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="o">--</span><span class="err">[</span><span class="n">COLOR</span><span class="err">]</span><span class="p">);</span>
+<span class="w">  </span><span class="k">outline-offset</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">OFFSET</span><span class="p">]</span><span class="n">px</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 data-md-line="377" id="animation-motion">Animation &amp; Motion<a class="headerlink" href="#animation-motion" title="Permanent link">&para;</a></h2>
+<p data-md-line="379"><em>Define your animation approach</em></p>
+<h3 data-md-line="381" id="animation-principles">Animation Principles<a class="headerlink" href="#animation-principles" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="383"><strong>[Principle 1]</strong>: [Description]</li>
+<li data-md-line="384"><strong>[Principle 2]</strong>: [Description]</li>
+<li data-md-line="385"><strong>[Principle 3]</strong>: [Description]</li>
+</ul>
+<h3 data-md-line="387" id="easing-functions">Easing Functions<a class="headerlink" href="#easing-functions" title="Permanent link">&para;</a></h3>
+<div data-md-line="389" class="highlight"><pre data-md-line="389"><span></span><code><span class="p">:</span><span class="nd">root</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nv">--ease-in</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">CUBIC_BEZIER_VALUES</span><span class="p">];</span>
+<span class="w">  </span><span class="nv">--ease-out</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">CUBIC_BEZIER_VALUES</span><span class="p">];</span>
+<span class="w">  </span><span class="nv">--ease-in-out</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="n">CUBIC_BEZIER_VALUES</span><span class="p">];</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 data-md-line="397" id="common-transitions">Common Transitions<a class="headerlink" href="#common-transitions" title="Permanent link">&para;</a></h3>
+<div data-md-line="399" class="highlight"><pre data-md-line="399"><span></span><code><span class="p">.</span><span class="nc">transition-all</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">transition</span><span class="p">:</span><span class="w"> </span><span class="kc">all</span><span class="w"> </span><span class="p">[</span><span class="n">DURATION</span><span class="p">]</span><span class="n">s</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--ease-</span><span class="err">[</span><span class="n">TYPE</span><span class="err">]</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="p">.</span><span class="nc">transition-colors</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">transition</span><span class="p">:</span><span class="w"> </span><span class="kc">color</span><span class="w"> </span><span class="p">[</span><span class="n">DURATION</span><span class="p">]</span><span class="n">s</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--ease-</span><span class="err">[</span><span class="n">TYPE</span><span class="err">]</span><span class="p">),</span>
+<span class="w">              </span><span class="k">background-color</span><span class="w"> </span><span class="p">[</span><span class="n">DURATION</span><span class="p">]</span><span class="n">s</span><span class="w"> </span><span class="nf">var</span><span class="p">(</span><span class="nv">--ease-</span><span class="err">[</span><span class="n">TYPE</span><span class="err">]</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<p><strong>Animation Guidelines:</strong>
+- <strong>Duration</strong>: [Guidelines for animation timing]
+- <strong>Easing</strong>: [When to use different easing functions]
+- <strong>Reduced Motion</strong>: [How to handle prefers-reduced-motion]</p>
+<h2 data-md-line="415" id="icons-imagery">Icons &amp; Imagery<a class="headerlink" href="#icons-imagery" title="Permanent link">&para;</a></h2>
+<p data-md-line="417"><em>Define your approach to icons and images</em></p>
+<h3 data-md-line="419" id="icon-system">Icon System<a class="headerlink" href="#icon-system" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="421"><strong>Icon Library</strong>: [Which icon library you use]</li>
+<li data-md-line="422"><strong>Icon Sizes</strong>: [Standard sizes: 16px, 24px, etc.]</li>
+<li data-md-line="423"><strong>Icon Style</strong>: [Outline, filled, etc.]</li>
+<li data-md-line="424"><strong>Icon Colors</strong>: [How icons inherit or use colors]</li>
+</ul>
+<h3 data-md-line="426" id="image-guidelines">Image Guidelines<a class="headerlink" href="#image-guidelines" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="428"><strong>Aspect Ratios</strong>: [Standard ratios you use]</li>
+<li data-md-line="429"><strong>Image Formats</strong>: [JPG, PNG, WebP, SVG guidelines]</li>
+<li data-md-line="430"><strong>Alt Text</strong>: [Standards for alt text]</li>
+<li data-md-line="431"><strong>Performance</strong>: [Image optimization guidelines]</li>
+</ul>
+<h2 data-md-line="433" id="dark-mode-support">Dark Mode Support<a class="headerlink" href="#dark-mode-support" title="Permanent link">&para;</a></h2>
+<p data-md-line="435"><em>If your design supports dark mode</em></p>
+<div data-md-line="437" class="highlight"><pre data-md-line="437"><span></span><code><span class="c">/* Dark mode color overrides */</span>
+<span class="o">[</span><span class="nt">data-theme</span><span class="o">=</span><span class="s2">&quot;dark&quot;</span><span class="o">]</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nv">--bg-primary</span><span class="p">:</span><span class="w"> </span><span class="err">#</span><span class="p">[</span><span class="n">HEX_VALUE</span><span class="p">];</span>
+<span class="w">  </span><span class="nv">--bg-secondary</span><span class="p">:</span><span class="w"> </span><span class="err">#</span><span class="p">[</span><span class="n">HEX_VALUE</span><span class="p">];</span>
+<span class="w">  </span><span class="nv">--text-primary</span><span class="p">:</span><span class="w"> </span><span class="err">#</span><span class="p">[</span><span class="n">HEX_VALUE</span><span class="p">];</span>
+<span class="w">  </span><span class="nv">--text-secondary</span><span class="p">:</span><span class="w"> </span><span class="err">#</span><span class="p">[</span><span class="n">HEX_VALUE</span><span class="p">];</span>
+<span class="w">  </span><span class="c">/* Other dark mode colors */</span>
+<span class="p">}</span>
+
+<span class="c">/* System preference support */</span>
+<span class="p">@</span><span class="k">media</span><span class="w"> </span><span class="o">(</span><span class="nt">prefers-color-scheme</span><span class="o">:</span><span class="w"> </span><span class="nt">dark</span><span class="o">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="p">:</span><span class="nd">root</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="c">/* Dark mode variables */</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 data-md-line="455" id="implementation-guidelines">Implementation Guidelines<a class="headerlink" href="#implementation-guidelines" title="Permanent link">&para;</a></h2>
+<p data-md-line="457"><em>Provide guidance for implementing the design system</em></p>
+<h3 data-md-line="459" id="css-architecture">CSS Architecture<a class="headerlink" href="#css-architecture" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="461"><strong>Methodology</strong>: [BEM, Atomic CSS, CSS-in-JS, etc.]</li>
+<li data-md-line="462"><strong>CSS Variables</strong>: [How to use design tokens]</li>
+<li data-md-line="463"><strong>Component Organization</strong>: [File structure and naming]</li>
+<li data-md-line="464"><strong>Build Process</strong>: [PostCSS, Sass, etc.]</li>
+</ul>
+<h3 data-md-line="466" id="development-workflow">Development Workflow<a class="headerlink" href="#development-workflow" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="468"><strong>Design Review</strong>: [Process for reviewing designs]</li>
+<li data-md-line="469"><strong>Component Creation</strong>: [Steps for creating new components]</li>
+<li data-md-line="470"><strong>Testing</strong>: [How to test components]</li>
+<li data-md-line="471"><strong>Documentation</strong>: [How to document components]</li>
+</ol>
+<h3 data-md-line="473" id="quality-assurance">Quality Assurance<a class="headerlink" href="#quality-assurance" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="475"><strong>Cross-browser Testing</strong>: [Which browsers to support]</li>
+<li data-md-line="476"><strong>Device Testing</strong>: [Device and screen size requirements]</li>
+<li data-md-line="477"><strong>Accessibility Testing</strong>: [Testing tools and processes]</li>
+<li data-md-line="478"><strong>Performance</strong>: [Performance standards and monitoring]</li>
+</ul>
+<h2 data-md-line="480" id="tools-resources">Tools &amp; Resources<a class="headerlink" href="#tools-resources" title="Permanent link">&para;</a></h2>
+<p data-md-line="482"><em>List tools and resources for your design system</em></p>
+<h3 data-md-line="484" id="design-tools">Design Tools<a class="headerlink" href="#design-tools" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="494"><strong>[Tool Name]</strong>: [Purpose and link]</li>
+<li data-md-line="494"><strong>[Tool Name]</strong>: [Purpose and link]</li>
+<li data-md-line="494"><strong>[Tool Name]</strong>: [Purpose and link]</li>
+</ul>
+<h3 data-md-line="490" id="development-tools">Development Tools<a class="headerlink" href="#development-tools" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="494"><strong>[Tool Name]</strong>: [Purpose and link]</li>
+<li data-md-line="494"><strong>[Tool Name]</strong>: [Purpose and link]</li>
+<li data-md-line="494"><strong>[Tool Name]</strong>: [Purpose and link]</li>
+</ul>
+<h3 data-md-line="496" id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="500"><strong>[Resource Name]</strong>: [Description and link]</li>
+<li data-md-line="500"><strong>[Resource Name]</strong>: [Description and link]</li>
+<li data-md-line="500"><strong>[Resource Name]</strong>: [Description and link]</li>
+</ul>
+<hr />
+<h2 data-md-line="504" id="instructions-for-completion">Instructions for Completion<a class="headerlink" href="#instructions-for-completion" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="506" id="getting-started">Getting Started<a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="507"><strong>Define your brand colors</strong> and create a systematic color palette</li>
+<li data-md-line="508"><strong>Choose your typography</strong> and establish a clear type scale</li>
+<li data-md-line="509"><strong>Set up your spacing system</strong> with consistent units</li>
+<li data-md-line="510"><strong>Document your components</strong> with clear specifications</li>
+</ol>
+<h3 data-md-line="512" id="key-sections-to-focus-on">Key Sections to Focus On<a class="headerlink" href="#key-sections-to-focus-on" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="513"><strong>Color System</strong> - Ensure proper contrast ratios and accessibility</li>
+<li data-md-line="514"><strong>Typography</strong> - Create a clear hierarchy and readable text</li>
+<li data-md-line="515"><strong>Component Library</strong> - Document all reusable UI components</li>
+<li data-md-line="516"><strong>Accessibility</strong> - Set clear standards for inclusive design</li>
+</ol>
+<h3 data-md-line="518" id="maintaining-your-design-system">Maintaining Your Design System<a class="headerlink" href="#maintaining-your-design-system" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="519">Review and update regularly as your product evolves</li>
+<li data-md-line="520">Test with real users to ensure usability</li>
+<li data-md-line="521">Keep documentation current with actual implementation</li>
+<li data-md-line="522">Gather feedback from designers and developers</li>
+</ul>
+<h3 data-md-line="524" id="tips-for-success">Tips for Success<a class="headerlink" href="#tips-for-success" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="525">Start small and grow your system organically</li>
+<li data-md-line="526">Focus on consistency over perfection</li>
+<li data-md-line="527">Make it easy for your team to use and contribute</li>
+<li data-md-line="528">Document not just what to do, but why decisions were made</li>
+</ul>
+<hr />
+<p><a class="md-button" href="../../../index.html">← Back to Documentation</a>
+<a class="md-button md-button--primary" href="../../sprint-planning/sprint-planning/index.html">View Sprint Planning →</a> </p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="August 13, 2025 09:46:00 UTC">August 13, 2025</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.instant", "navigation.expand", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+        <script src="../../../js/print-site.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+      
+        <script src="../../../assets/js/mermaid-enhancements.js"></script>
+      
+        <script src="../../../assets/js/comment-engine.js"></script>
+      
+        <script src="../../../assets/js/print-site-export.js"></script>
+      
+    
+  </body>
+</html>

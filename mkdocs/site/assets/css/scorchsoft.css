@@ -1,0 +1,1792 @@
+/* Scorchsoft Branding for MkDocs */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+/* Typography - Headings use Poppins Semibold */
+h1, h2, h3, h4, h5, h6,
+.md-header__title,
+.md-nav__title,
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 600 !important; /* Semibold */
+}
+
+/* Body text uses Open Sans (already set in mkdocs.yml but reinforcing here) */
+body,
+.md-typeset,
+.md-typeset p,
+.md-typeset li,
+.md-typeset td,
+.md-typeset th {
+    font-family: 'Open Sans', sans-serif !important;
+}
+
+/* Scorchsoft Brand Colors */
+:root {
+    --scorchsoft-orange: #FF6600;
+    --scorchsoft-dark-orange: #E55100;
+    --scorchsoft-light-orange: #FF8A50;
+    --scorchsoft-red: #C62828;
+    --scorchsoft-dark-red: #8E0000;
+}
+
+/* Custom styling for Scorchsoft branding */
+.md-header {
+    background-color: var(--scorchsoft-red) !important;
+    color: white !important;
+    z-index: 100;
+}
+
+.md-header__title,
+.md-header__button,
+.md-search__icon {
+    color: white !important;
+}
+
+/* Search bar specific styling */
+.md-search__input {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    color: #333 !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.md-search__input.focus-visible {
+    color: #000 !important;
+}
+
+.md-search__input::placeholder {
+    color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.md-search__input:focus {
+    background-color: white !important;
+    color: #000 !important;
+    border-color: var(--scorchsoft-orange) !important;
+    box-shadow: 0 0 0 2px rgba(255, 102, 0, 0.2) !important;
+}
+
+.md-tabs {
+    background-color: var(--scorchsoft-dark-red) !important;
+}
+
+.md-tabs__item {
+    color: white !important;
+}
+
+.md-tabs__link {
+    color: white !important;
+    opacity: 0.8;
+}
+
+.md-tabs__link:hover,
+.md-tabs__link--active {
+    color: white !important;
+    opacity: 1;
+}
+
+/* Primary color overrides */
+[data-md-color-scheme="default"] {
+    --md-primary-fg-color: var(--scorchsoft-orange);
+    --md-primary-fg-color--light: var(--scorchsoft-light-orange);
+    --md-primary-fg-color--dark: var(--scorchsoft-dark-orange);
+}
+
+/* Accent color tweaks */
+.md-typeset a {
+    color: var(--scorchsoft-orange);
+}
+
+.md-typeset a:hover {
+    color: var(--scorchsoft-dark-orange);
+}
+
+/* Button styling */
+.md-button {
+    color: var(--scorchsoft-orange) !important;
+    border-color: var(--scorchsoft-orange) !important;
+}
+
+.md-button:hover {
+    background-color: var(--scorchsoft-orange) !important;
+    color: white !important;
+}
+
+.md-button--primary {
+    background-color: var(--scorchsoft-orange) !important;
+    border-color: var(--scorchsoft-orange) !important;
+    color: white !important;
+}
+
+.md-button--primary:hover {
+    background-color: var(--scorchsoft-dark-orange) !important;
+    border-color: var(--scorchsoft-dark-orange) !important;
+}
+
+/* Code blocks and inline code styling */
+.md-typeset code {
+    font-family: 'Fira Code', monospace !important;
+}
+
+/* Navigation styling */
+.md-nav__title {
+    font-weight: 600 !important;
+    color: var(--scorchsoft-orange);
+}
+
+/* Table of contents styling */
+.md-nav--secondary .md-nav__title {
+    font-weight: 600 !important;
+}
+
+/* Search highlighting */
+.md-search-result__teaser mark {
+    background-color: var(--scorchsoft-light-orange);
+    color: white;
+}
+
+/* Admonition styling */
+.md-typeset .admonition.note {
+    border-color: var(--scorchsoft-orange);
+}
+
+.md-typeset .admonition.note > .admonition-title {
+    background-color: var(--scorchsoft-light-orange);
+}
+
+/* Footer styling */
+.md-footer {
+    background-color: var(--scorchsoft-red) !important;
+}
+
+.md-footer-meta {
+    background-color: var(--scorchsoft-dark-red) !important;
+}
+
+/* Responsive typography adjustments */
+@media screen and (max-width: 768px) {
+    h1, .md-typeset h1 {
+        font-size: 1.8rem !important;
+    }
+    
+    h2, .md-typeset h2 {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* Custom classes for enhanced branding */
+.scorchsoft-highlight {
+    background: linear-gradient(120deg, var(--scorchsoft-light-orange) 0%, var(--scorchsoft-orange) 100%);
+    color: white;
+    padding: 0.2em 0.4em;
+    border-radius: 0.2em;
+    font-weight: 600;
+}
+
+.scorchsoft-callout {
+    border-left: 4px solid var(--scorchsoft-orange);
+    background-color: rgba(255, 102, 0, 0.05);
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 0 0.2em 0.2em 0;
+}
+
+/* Mermaid Diagram Enhancements */
+.mermaid-wrapper {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.mermaid-wrapper:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.mermaid-controls {
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 4px;
+}
+
+.mermaid-control-btn {
+    transition: all 0.2s ease !important;
+    font-family: 'Open Sans', sans-serif !important;
+    font-weight: 600 !important;
+}
+
+.mermaid-control-btn:hover {
+    background: var(--scorchsoft-orange) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.mermaid-control-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Fullscreen mode styling */
+.mermaid-wrapper:fullscreen {
+    background: white !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.mermaid-wrapper:fullscreen .mermaid {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: auto;
+    justify-content: center;
+}
+
+.mermaid-wrapper:fullscreen .mermaid svg {
+    max-width: none !important;
+    max-height: none !important;
+    width: auto !important;
+    height: auto !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+.mermaid-wrapper:fullscreen .mermaid-controls {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(12px);
+}
+
+/* Mermaid diagram styling with Scorchsoft colors */
+.mermaid {
+    display: flex;
+    padding: 1rem;
+    min-height: 100px;
+    align-items: center;
+    justify-content: center; /* center the diagram within the container */
+}
+
+.mermaid svg {
+    display: block;
+    margin: auto;            /* center the SVG inside container */
+    width: auto;             /* use intrinsic width so it doesn't stretch full width */
+    max-width: 100%;         /* remain responsive */
+    height: auto;
+}
+
+/* Custom scrollbars for Mermaid containers */
+.mermaid-wrapper::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.mermaid-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.mermaid-wrapper::-webkit-scrollbar-thumb {
+    background: var(--scorchsoft-orange);
+    border-radius: 4px;
+}
+
+.mermaid-wrapper::-webkit-scrollbar-thumb:hover {
+    background: var(--scorchsoft-dark-orange);
+}
+
+/* Loading state for Mermaid diagrams */
+.mermaid[data-processed="false"] {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    min-height: 200px;
+    border-radius: 4px;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+    .mermaid-controls {
+        padding: 2px;
+        gap: 2px;
+        flex-wrap: wrap;
+    }
+    
+    .mermaid-control-btn {
+        width: 24px !important;
+        height: 24px !important;
+        font-size: 12px !important;
+    }
+    
+    .mermaid-wrapper {
+        margin: 0.5rem 0;
+    }
+}
+
+/* ===== COMMENT SYSTEM STYLES ===== */
+
+/* Comment Mode State */
+.comment-mode {
+    cursor: crosshair;
+}
+
+.comment-mode .md-typeset * {
+    cursor: crosshair;
+}
+
+/* Comment Toggle Button */
+.comment-toggle-btn {
+    background: transparent !important;
+    border: none !important;
+    color: white !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 8px 12px !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    font-family: 'Open Sans', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    margin-left: 10px !important;
+}
+
+.comment-toggle-btn:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.comment-toggle-btn.active {
+    background: white !important;
+    color: var(--scorchsoft-dark-red) !important;
+}
+
+.comment-toggle-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Comment Panel */
+.comment-panel {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 380px;
+    height: 100vh;
+    background: white;
+    border-left: 1px solid #e0e0e0;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+    transition: right 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.comment-panel.open {
+    right: 0;
+}
+
+.comment-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    background: #f8f9fa;
+}
+
+.comment-panel-header h3 {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--scorchsoft-red);
+    font-size: 18px;
+}
+
+.comment-panel-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.comment-meatball-menu {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+    padding: 4px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    position: relative;
+}
+
+.comment-meatball-menu:hover {
+    color: var(--scorchsoft-red);
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.comment-meatball-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    min-width: 180px;
+    overflow: hidden;
+}
+
+.comment-menu-item {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    transition: background-color 0.2s;
+}
+
+.comment-menu-item:hover {
+    background: #f8f9fa;
+}
+
+.comment-menu-item:active {
+    background: #e9ecef;
+}
+
+.comment-panel-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.comment-panel-close:hover {
+    color: var(--scorchsoft-red);
+}
+
+.comment-panel-tabs {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.comment-panel-settings {
+    padding: 12px 16px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.comment-setting-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.comment-setting-toggle input[type="checkbox"] {
+    margin: 0;
+    accent-color: var(--scorchsoft-orange);
+}
+
+.comment-setting-label {
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Settings Row Layout */
+.comment-settings-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+/* View Toggle Styles */
+.comment-view-toggle {
+    display: flex;
+    align-items: center;
+}
+
+.comment-view-switch {
+    position: relative;
+    display: flex;
+    background: #e0e0e0;
+    border-radius: 16px;
+    padding: 2px;
+    width: 120px;
+    height: 28px;
+}
+
+.comment-view-switch input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.comment-view-switch label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    z-index: 2;
+    position: relative;
+}
+
+.comment-view-switch input[type="radio"]:checked + label {
+    color: white;
+}
+
+.comment-view-slider {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: calc(50% - 2px);
+    height: calc(100% - 4px);
+    background: var(--scorchsoft-orange);
+    border-radius: 18px;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.comment-view-switch input[name="comment-view"]:nth-of-type(2):checked ~ .comment-view-slider {
+    transform: translateX(100%);
+}
+
+.comment-tab {
+    flex: 1;
+    padding: 12px 16px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.comment-tab:hover {
+    background: #f0f0f0;
+}
+
+.comment-tab.active {
+    color: var(--scorchsoft-orange);
+    border-bottom: 2px solid var(--scorchsoft-orange);
+    background: white;
+}
+
+.comment-panel-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0;
+    background:#f8f9fa;
+}
+
+.comment-list {
+    padding: 16px;
+}
+
+.no-comments {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 40px 20px;
+}
+
+/* Comment Items */
+.comment-item {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.comment-item:hover {
+    border-color: var(--scorchsoft-orange);
+    box-shadow: 0 2px 8px rgba(255, 102, 0, 0.1);
+    transform: translateY(-1px);
+}
+
+.comment-item:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 4px rgba(255, 102, 0, 0.2);
+}
+
+.comment-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.comment-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.comment-line {
+    font-size: 12px;
+    color: var(--scorchsoft-orange);
+    font-weight: 600;
+}
+
+.comment-date {
+    font-size: 11px;
+    color: #999;
+}
+
+.comment-selection {
+    background: #f0f8ff;
+    border-left: 3px solid var(--scorchsoft-orange);
+    padding: 6px 8px;
+    margin: 8px 0;
+    font-size: 12px;
+    color: #555;
+    font-style: italic;
+    border-radius: 0 4px 4px 0;
+}
+
+.comment-text {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* Condensed View Styles */
+.comment-list-condensed .comment-text {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-height: 1.4em;
+    line-height: 1.4;
+}
+
+.comment-list-condensed .comment-text p {
+    margin: 0;
+    display: inline;
+}
+
+.comment-list-condensed .comment-text h1,
+.comment-list-condensed .comment-text h2,
+.comment-list-condensed .comment-text h3,
+.comment-list-condensed .comment-text h4,
+.comment-list-condensed .comment-text h5,
+.comment-list-condensed .comment-text h6 {
+    display: inline;
+    font-size: inherit;
+    font-weight: inherit;
+    margin: 0;
+}
+
+.comment-list-condensed .comment-text ul,
+.comment-list-condensed .comment-text ol {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.comment-list-condensed .comment-text li {
+    display: inline;
+    margin: 0;
+}
+
+.comment-list-condensed .comment-text li:not(:last-child):after {
+    content: ", ";
+}
+
+.comment-list-condensed .comment-text pre,
+.comment-list-condensed .comment-text code {
+    display: inline;
+    background: none;
+    padding: 0;
+    border: none;
+    font-size: inherit;
+    font-family: inherit;
+}
+
+/* Full View Styles */
+.comment-list-full .comment-text {
+    display: block;
+    -webkit-line-clamp: none;
+    -webkit-box-orient: initial;
+    overflow: visible;
+    text-overflow: initial;
+    max-height: none;
+}
+
+/* Comment Groups */
+.comment-group {
+    margin-bottom: 24px;
+}
+
+.comment-group-header {
+    font-weight: 600;
+    color: var(--scorchsoft-red);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+/* Comment Form */
+.comment-form {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    padding: 0;
+    width: 400px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.comment-form-header {
+    padding: 12px 16px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+    border-radius: 8px 8px 0 0;
+}
+
+.selected-text {
+    font-size: 12px;
+    color: #555;
+    font-style: italic;
+    background: #e8f4fd;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border-left: 3px solid var(--scorchsoft-orange);
+}
+
+.comment-location {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--scorchsoft-red);
+}
+
+.comment-form textarea {
+    width: 100%;
+    border: none;
+    padding: 12px 16px;
+    resize: vertical;
+    min-height: 120px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    outline: none;
+}
+
+.comment-form-help {
+    padding: 8px 16px 8px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.comment-form-help small {
+    color: #666;
+    font-size: 11px;
+    line-height: 1.3;
+    display: block;
+}
+
+.comment-form-help a {
+    color: var(--scorchsoft-orange);
+    text-decoration: underline;
+}
+
+.comment-form-help a:hover {
+    text-decoration: underline;
+}
+
+.comment-form-help code {
+    background-color: rgba(0, 0, 0, 0.08);
+    padding: 1px 3px;
+    border-radius: 2px;
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 10px;
+}
+
+.comment-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 12px 16px;
+    background: #f8f9fa;
+    border-radius: 0 0 8px 8px;
+}
+
+.comment-btn-cancel,
+.comment-btn-save {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.comment-btn-cancel {
+    background: white;
+    color: #666;
+}
+
+.comment-btn-cancel:hover {
+    background: #f0f0f0;
+}
+
+.comment-btn-save {
+    background: var(--scorchsoft-orange);
+    color: white;
+    border-color: var(--scorchsoft-orange);
+}
+
+.comment-btn-save:hover {
+    background: var(--scorchsoft-dark-orange);
+    border-color: var(--scorchsoft-dark-orange);
+}
+
+/* Comment Markers - New Inline Approach */
+.comment-marker-inline {
+    position: absolute;
+    right: -35px;
+    top: 0;
+    z-index: 99;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: flex-start;
+    pointer-events: auto;
+}
+
+.comment-marker-inline:hover {
+    transform: scale(1.05);
+}
+
+.comment-marker-inline .comment-marker-icon {
+    background: var(--scorchsoft-orange);
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid white;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.comment-marker-inline:hover .comment-marker-icon {
+    background: var(--scorchsoft-dark-orange);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.comment-marker-inline .comment-marker-preview {
+    position: absolute;
+    left: 30px;
+    top: 0;
+    background: #333;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 1001;
+}
+
+.comment-marker-inline:hover .comment-marker-preview {
+    opacity: 1;
+}
+
+.comment-marker-inline .comment-marker-preview::before {
+    content: '';
+    position: absolute;
+    left: -4px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 4px solid transparent;
+    border-right-color: #333;
+}
+
+/* Responsive adjustments for inline markers */
+@media (max-width: 1200px) {
+    .comment-marker-inline {
+        right: -30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .comment-marker-inline {
+        right: -25px;
+    }
+    
+    .comment-marker-inline .comment-marker-icon {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .comment-marker-inline .comment-marker-icon svg {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .comment-marker-inline .comment-marker-preview {
+        display: none;
+    }
+}
+
+/* Ensure parent elements can contain the positioned markers */
+[data-md-line] {
+    position: relative;
+}
+
+/* Legacy support for old absolute positioned markers */
+.comment-marker {
+    position: absolute;
+    z-index: 1000;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.comment-marker:hover {
+    transform: scale(1.1);
+}
+
+.comment-marker-icon {
+    background: var(--scorchsoft-orange);
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid white;
+    transition: all 0.2s ease;
+}
+
+.comment-marker-icon:hover {
+    background: var(--scorchsoft-dark-orange);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.comment-marker-icon svg {
+    width: 14px;
+    height: 14px;
+    color: white;
+}
+
+.comment-marker-preview {
+    position: absolute;
+    left: 30px;
+    top: 0;
+    background: #333;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 1001;
+}
+
+.comment-marker:hover .comment-marker-preview {
+    opacity: 1;
+}
+
+.comment-marker-preview::before {
+    content: '';
+    position: absolute;
+    left: -4px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 4px solid transparent;
+    border-right-color: #333;
+}
+
+/* Comment Highlights - Hidden by default, only shown when always-on is enabled */
+.comment-highlight {
+    background: transparent;
+    border-bottom: none;
+    cursor: pointer;
+    padding: 1px 0;
+    transition: all 0.2s ease;
+}
+
+.comment-highlight:hover {
+    background: rgba(255, 102, 0, 0.1);
+}
+
+/* Persistent highlighting styles */
+.comment-persistent-highlight {
+    background: rgba(255, 102, 0, 0.15) !important;
+    border-left: 3px solid var(--scorchsoft-orange) !important;
+    padding-left: 8px !important;
+    transition: all 0.3s ease !important;
+}
+
+.comment-highlight-persistent {
+    background: rgba(255, 102, 0, 0.25) !important;
+    border-bottom: 2px solid var(--scorchsoft-dark-orange) !important;
+}
+
+/* Global highlight visibility control - ONLY show highlights when enabled */
+.comments-highlights-always-on .comment-highlight {
+    background: rgba(255, 102, 0, 0.2) !important;
+    border-bottom: 2px solid var(--scorchsoft-orange) !important;
+}
+
+.comments-highlights-always-on .comment-highlight:hover {
+    background: rgba(255, 102, 0, 0.3) !important;
+}
+
+.comments-highlights-always-on .comment-marker {
+    opacity: 1 !important;
+}
+
+/* Comment Detail Popup */
+.comment-detail-popup {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    min-width: 300px;
+    max-width: 500px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.comment-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    background: #f8f9fa;
+    border-radius: 8px 8px 0 0;
+}
+
+.comment-meta {
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+.comment-detail-close {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.comment-detail-close:hover {
+    color: var(--scorchsoft-red);
+}
+
+.comment-selected-text {
+    background: #e8f4fd;
+    border-left: 4px solid var(--scorchsoft-orange);
+    padding: 12px 16px;
+    margin: 16px 20px;
+    font-style: italic;
+    color: #555;
+    border-radius: 0 4px 4px 0;
+}
+
+.comment-detail-text {
+    padding: 16px 20px;
+    line-height: 1.5;
+    color: #333;
+    font-size: 15px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Custom scrollbar for comment detail text */
+.comment-detail-text::-webkit-scrollbar {
+    width: 8px;
+}
+
+.comment-detail-text::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.comment-detail-text::-webkit-scrollbar-thumb {
+    background: var(--scorchsoft-orange);
+    border-radius: 4px;
+}
+
+.comment-detail-text::-webkit-scrollbar-thumb:hover {
+    background: var(--scorchsoft-dark-orange);
+}
+
+.comment-detail-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 20px;
+    background: #f8f9fa;
+    border-radius: 0 0 8px 8px;
+}
+
+.comment-btn-delete,
+.comment-btn-goto {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.comment-btn-delete {
+    background: white;
+    color: var(--scorchsoft-red);
+    border-color: var(--scorchsoft-red);
+}
+
+.comment-btn-delete:hover {
+    background: var(--scorchsoft-red);
+    color: white;
+}
+
+.comment-btn-goto {
+    background: var(--scorchsoft-orange);
+    color: white;
+    border-color: var(--scorchsoft-orange);
+}
+
+.comment-btn-goto:hover {
+    background: var(--scorchsoft-dark-orange);
+    border-color: var(--scorchsoft-dark-orange);
+}
+
+/* Comment Edit Styles */
+.comment-edit-form {
+    margin: 16px 0;
+}
+
+.comment-edit-textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 1.4;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.comment-edit-textarea:focus {
+    border-color: var(--scorchsoft-orange);
+    box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.1);
+}
+
+.comment-edit-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.comment-btn-edit,
+.comment-btn-save-edit {
+    background: var(--scorchsoft-orange);
+    color: white;
+    border: 2px solid var(--scorchsoft-orange);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.comment-btn-edit:hover,
+.comment-btn-save-edit:hover {
+    background: var(--scorchsoft-dark-orange);
+    border-color: var(--scorchsoft-dark-orange);
+    transform: translateY(-1px);
+}
+
+/* Comment Info Button and Popup */
+.comment-info-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 2px;
+    border-radius: 3px;
+    color: #999;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.comment-info-btn:hover {
+    background: #f0f0f0;
+    color: var(--scorchsoft-orange);
+}
+
+.comment-info-btn svg {
+    width: 14px;
+    height: 14px;
+}
+
+.comment-info-popup {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    min-width: 280px;
+    max-width: 400px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 12px;
+}
+
+.comment-info-header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 8px 12px 0;
+}
+
+.comment-info-close {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #999;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.comment-info-close:hover {
+    background: #f0f0f0;
+    color: var(--scorchsoft-red);
+}
+
+.comment-info-content {
+    padding: 0 12px 12px;
+}
+
+.comment-info-row {
+    margin-bottom: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.comment-info-row:last-child {
+    margin-bottom: 0;
+}
+
+.comment-info-row strong {
+    color: var(--scorchsoft-red);
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.comment-info-selected {
+    background: #f8f9fa;
+    padding: 4px 6px;
+    border-radius: 3px;
+    border-left: 2px solid var(--scorchsoft-orange);
+    font-style: italic;
+    color: #555;
+    font-size: 11px;
+    line-height: 1.3;
+    max-height: 60px;
+    overflow-y: auto;
+}
+
+.comment-info-selector {
+    background: #f8f9fa;
+    padding: 4px 6px;
+    border-radius: 3px;
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    color: #666;
+    word-break: break-all;
+    max-height: 40px;
+    overflow-y: auto;
+}
+
+/* Mobile Responsive for Comments */
+@media (max-width: 768px) {
+    .comment-panel {
+        width: 100vw;
+        right: -100vw;
+    }
+    
+    .comment-toggle-btn span {
+        display: none;
+    }
+    
+    .comment-form {
+        width: 280px;
+        max-width: calc(100vw - 40px);
+    }
+    
+    .comment-detail-popup {
+        width: calc(100vw - 40px);
+        max-width: none;
+        min-width: 0;
+    }
+    
+    .comment-detail-text {
+        max-height: 300px; /* Smaller max height on mobile */
+    }
+    
+    .comment-marker-preview {
+        display: none;
+    }
+    
+    .comment-info-popup {
+        width: calc(100vw - 40px);
+        max-width: none;
+        min-width: 0;
+        left: 20px !important;
+    }
+}
+
+/* Overlay-based Comment Highlighting */
+.comment-highlight-container {
+    pointer-events: none;
+    z-index: 10;
+    display: none; /* Default: hidden */
+}
+
+.comment-highlight-overlay {
+    box-sizing: border-box;
+    border-radius: 2px;
+    pointer-events: auto;
+    user-select: none;
+    transition: all 0.2s ease;
+}
+
+/* Show highlights when always-on is enabled */
+.comments-highlights-always-on .comment-highlight-container {
+    display: block !important;
+}
+
+/* Show highlights when in comment mode */
+.comment-mode .comment-highlight-container {
+    display: block !important;
+}
+
+/* Better visual distinction for overlay highlights */
+.comment-highlight-overlay:hover {
+    box-shadow: 0 0 0 2px rgba(255, 193, 7, 0.8);
+    z-index: 15;
+}
+
+/* Special styling for code block highlights to be less intrusive */
+.highlight .comment-highlight-overlay,
+pre .comment-highlight-overlay {
+    background-color: rgba(255, 235, 59, 0.15);
+    border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.highlight .comment-highlight-overlay:hover,
+pre .comment-highlight-overlay:hover {
+    background-color: rgba(255, 235, 59, 0.25);
+    border-color: rgba(255, 193, 7, 0.5);
+}
+
+/* Help Modal Styles */
+.comment-help-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size:1.4em;
+}
+
+.comment-help-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.comment-help-content {
+    position: relative;
+    background: white;
+    border-radius: 12px;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin: 20px;
+    z-index: 10001;
+}
+
+.comment-help-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #e0e0e0;
+    background: #f8f9fa;
+}
+
+.comment-help-header h3 {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--scorchsoft-red);
+    font-size: 20px;
+}
+
+.comment-help-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.comment-help-close:hover {
+    color: var(--scorchsoft-red);
+    background: rgba(227, 52, 47, 0.1);
+}
+
+.comment-help-body {
+    padding: 24px;
+    overflow-y: auto;
+    max-height: calc(80vh - 100px);
+    line-height: 1.6;
+}
+
+.comment-help-body h4 {
+    color: var(--scorchsoft-red);
+    margin-top: 20px;
+    margin-bottom: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.comment-help-body h4:first-child {
+    margin-top: 0;
+}
+
+.comment-help-body ol,
+.comment-help-body ul {
+    padding-left: 20px;
+    margin-bottom: 16px;
+}
+
+.comment-help-body li {
+    margin-bottom: 8px;
+}
+
+.comment-help-body strong {
+    color: #333;
+    font-weight: 600;
+}
+
+.comment-help-body em {
+    color: #666;
+    font-style: italic;
+}
+
+.comment-help-body p {
+    margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+    .comment-help-content {
+        margin: 10px;
+        max-height: 90vh;
+    }
+    
+    .comment-help-header {
+        padding: 16px 20px;
+    }
+    
+    .comment-help-body {
+        padding: 20px;
+        max-height: calc(90vh - 80px);
+    }
+    
+    .comment-help-header h3 {
+        font-size: 18px;
+    }
+}
+
+/* Markdown styling for comments */
+.comment-text code,
+.comment-detail-text code {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 0.9em;
+}
+
+.comment-text pre,
+.comment-detail-text pre {
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 8px 12px;
+    border-radius: 4px;
+    overflow-x: auto;
+    margin: 0.5em 0;
+    border-left: 3px solid #e74c3c;
+}
+
+.comment-text pre code,
+.comment-detail-text pre code {
+    background-color: transparent;
+    padding: 0;
+    font-size: 0.85em;
+}
+
+.comment-text a,
+.comment-detail-text a {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+.comment-text a:hover,
+.comment-detail-text a:hover {
+    color: #c0392b;
+}
+
+.comment-text strong,
+.comment-detail-text strong {
+    font-weight: 600;
+}
+
+.comment-text h1,
+.comment-text h2,
+.comment-text h3,
+.comment-text h4,
+.comment-detail-text h1,
+.comment-detail-text h2,
+.comment-detail-text h3,
+.comment-detail-text h4 {
+    color: inherit;
+    line-height: 1.3;
+}
+
+.comment-text ul,
+.comment-text ol,
+.comment-detail-text ul,
+.comment-detail-text ol {
+    margin: 0.5em 0;
+    padding-left: 1.5em;
+}
+
+.comment-text li,
+.comment-detail-text li {
+    margin: 0.2em 0;
+}
+
+.comment-text p,
+.comment-detail-text p {
+    margin: 0.5em 0;
+    line-height: 1.4;
+}
+
+.comment-text p:first-child,
+.comment-detail-text p:first-child {
+    margin-top: 0;
+}
+
+.comment-text p:last-child,
+.comment-detail-text p:last-child {
+    margin-bottom: 0;
+} 
+
+/* ===== SPECIFICATION SECTION HELPERS ===== */
+/* Shared helpers for spec pages so individual section CSS files are not needed. */
+
+/* Center hero images within page content */
+.md-typeset img.graphics-center {
+  display: block;
+  margin: 1rem auto;
+  height: auto;
+}
+
+/* Side-by-side screen images */
+.md-typeset .graphics-row {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin: 0.5rem 0 1rem;
+}
+
+.md-typeset img.screen {
+  display: block;
+  width: 320px;
+  max-width: 44vw; /* shrink on narrow viewports */
+  height: auto;
+  margin: 0;
+}
+
+/* Acceptance criteria multi-level numbering: 1.i.a and deeper */
+.md-typeset .acceptance-criteria ol {
+  list-style: none;
+  padding-left: 2.8ch;
+  counter-reset: num;
+}
+.md-typeset .acceptance-criteria ol > li {
+  position: relative;
+  counter-increment: num;
+  margin-left: 0;
+}
+.md-typeset .acceptance-criteria ol > li::before {
+  content: counter(num, decimal) ". ";
+  position: absolute;
+  left: -2.8ch;
+  width: 2.8ch;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Level 2: roman numerals */
+.md-typeset .acceptance-criteria ol > li > ol {
+  list-style: none;
+  padding-left: 6ch;
+  counter-reset: roman;
+}
+.md-typeset .acceptance-criteria ol > li > ol > li {
+  counter-increment: roman;
+  position: relative;
+}
+.md-typeset .acceptance-criteria ol > li > ol > li::before {
+  content: counter(num, decimal) "." counter(roman, lower-roman) ". ";
+  position: absolute;
+  left: -6ch;
+  width: 6ch;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Level 3: alpha */
+.md-typeset .acceptance-criteria ol > li > ol > li > ol {
+  list-style: none;
+  padding-left: 7.5ch;
+  counter-reset: alpha;
+}
+.md-typeset .acceptance-criteria ol > li > ol > li > ol > li {
+  counter-increment: alpha;
+  position: relative;
+}
+.md-typeset .acceptance-criteria ol > li > ol > li > ol > li::before {
+  content: counter(num, decimal) "." counter(roman, lower-roman) "." counter(alpha, lower-alpha) ". ";
+  position: absolute;
+  left: -7.5ch;
+  width: 7.5ch;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Level 4: additional decimal depth */
+.md-typeset .acceptance-criteria ol > li > ol > li > ol > li > ol {
+  list-style: none;
+  padding-left: 9ch;
+  counter-reset: opt;
+}
+.md-typeset .acceptance-criteria ol > li > ol > li > ol > li > ol > li {
+  counter-increment: opt;
+  position: relative;
+}
+.md-typeset .acceptance-criteria ol > li > ol > li > ol > li > ol > li::before {
+  content: counter(num, decimal) "." counter(roman, lower-roman) "." counter(alpha, lower-alpha) "." counter(opt, decimal) ". ";
+  position: absolute;
+  left: -9ch;
+  width: 9ch;
+  text-align: right;
+  white-space: nowrap;
+}

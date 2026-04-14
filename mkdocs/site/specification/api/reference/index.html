@@ -1,0 +1,1421 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for your project">
+      
+      
+      
+        <link rel="canonical" href="https://your-domain.com/specification/api/reference/">
+      
+      
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>API Reference - Blue Spectrum</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/print-site.css">
+    
+      <link rel="stylesheet" href="../../../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../../../assets/css/scorchsoft.css">
+    
+      <link rel="stylesheet" href="../../../assets/css/print-site-custom.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#api-reference" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../index.html" title="Blue Spectrum" class="md-header__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Blue Spectrum
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              API Reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_1">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../intent-poc/summary/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Intent POC
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../intent-poc/tech-stack-comparison/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tech Stack Comparison
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../index.html" title="Blue Spectrum" class="md-nav__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    Blue Spectrum
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../intent-poc/summary/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intent POC
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../intent-poc/tech-stack-comparison/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tech Stack Comparison
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-use-this-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      How to Use This Template
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      API Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      Authentication
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#getting-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting Access
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authentication-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      Authentication Method
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getting-a-token" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting a Token
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#core-endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      Core Endpoints
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Core Endpoints">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#endpoint-group-1-purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      [Endpoint Group 1]: [Purpose]
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="[Endpoint Group 1]: [Purpose]">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get-endpoint" class="md-nav__link">
+    <span class="md-ellipsis">
+      GET /[endpoint]
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-endpoint" class="md-nav__link">
+    <span class="md-ellipsis">
+      POST /[endpoint]
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#endpoint-group-2-purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      [Endpoint Group 2]: [Purpose]
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="[Endpoint Group 2]: [Purpose]">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get-endpointid" class="md-nav__link">
+    <span class="md-ellipsis">
+      GET /[endpoint]/{id}
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#put-endpointid" class="md-nav__link">
+    <span class="md-ellipsis">
+      PUT /[endpoint]/{id}
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete-endpointid" class="md-nav__link">
+    <span class="md-ellipsis">
+      DELETE /[endpoint]/{id}
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#admin-endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      Admin Endpoints
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Admin Endpoints">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#admin-endpoint-group-purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      [Admin Endpoint Group]: [Purpose]
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="[Admin Endpoint Group]: [Purpose]">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get-adminendpoint" class="md-nav__link">
+    <span class="md-ellipsis">
+      GET /admin/[endpoint]
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#error-handling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Error Handling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Error Handling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#standard-error-response" class="md-nav__link">
+    <span class="md-ellipsis">
+      Standard Error Response
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#http-status-codes" class="md-nav__link">
+    <span class="md-ellipsis">
+      HTTP Status Codes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-error-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common Error Examples
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rate-limiting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rate Limiting
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pagination" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pagination
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#filtering-and-sorting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Filtering and Sorting
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Filtering and Sorting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#filtering" class="md-nav__link">
+    <span class="md-ellipsis">
+      Filtering
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sorting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sorting
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#webhooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      Webhooks
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Webhooks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#webhook-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      Webhook Events
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#webhook-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Webhook Configuration
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sdks-and-libraries" class="md-nav__link">
+    <span class="md-ellipsis">
+      SDKs and Libraries
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SDKs and Libraries">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#javascriptnodejs" class="md-nav__link">
+    <span class="md-ellipsis">
+      JavaScript/Node.js
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#python" class="md-nav__link">
+    <span class="md-ellipsis">
+      Python
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#php" class="md-nav__link">
+    <span class="md-ellipsis">
+      PHP
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Testing
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Testing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#postman-collection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Postman Collection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#example-curl-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      Example cURL Commands
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api-testing-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      API Testing Tools
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changelog" class="md-nav__link">
+    <span class="md-ellipsis">
+      Changelog
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Changelog">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#version-xxx-date" class="md-nav__link">
+    <span class="md-ellipsis">
+      Version [X.X.X] - [Date]
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#version-xxx-date_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Version [X.X.X] - [Date]
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Support
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Support">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#getting-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting Help
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#response-times" class="md-nav__link">
+    <span class="md-ellipsis">
+      Response Times
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instructions-for-completion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instructions for Completion
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Instructions for Completion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting Started
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-sections-to-complete" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Sections to Complete
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#maintaining-this-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      Maintaining This Document
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tips-for-good-api-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tips for Good API Documentation
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 data-md-line="1" id="api-reference">API Reference<a class="headerlink" href="#api-reference" title="Permanent link">&para;</a></h1>
+<h2 data-md-line="3" id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h2>
+<p data-md-line="5">This document provides comprehensive API documentation for your project platform. Use this template to document your RESTful API endpoints and integration guidelines.</p>
+<p data-md-line="7"><strong>What to Include</strong>: Authentication methods, endpoint documentation, request/response formats, error handling, and integration examples.</p>
+<p data-md-line="9"><strong>For Your Team</strong>: Frontend developers, mobile app developers, third-party integrators, and QA engineers.</p>
+<hr />
+<h2 data-md-line="13" id="how-to-use-this-template">How to Use This Template<a class="headerlink" href="#how-to-use-this-template" title="Permanent link">&para;</a></h2>
+<ol>
+<li data-md-line="15"><strong>Replace placeholder URLs</strong> with your actual API endpoints</li>
+<li data-md-line="16"><strong>Document your authentication method</strong> (JWT, API keys, etc.)</li>
+<li data-md-line="189"><strong>Define your error response format</strong> and status codes</li>
+<li data-md-line="18"><strong>Add your actual endpoints</strong> with request/response examples</li>
+<li data-md-line="19"><strong>Include SDKs and testing tools</strong> if available</li>
+</ol>
+<hr />
+<h2 data-md-line="23" id="api-overview">API Overview<a class="headerlink" href="#api-overview" title="Permanent link">&para;</a></h2>
+<p data-md-line="25"><strong>Base URL</strong>: <code>https://api.yourproject.com/v1</code></p>
+<p data-md-line="27"><strong>Authentication</strong>: [Your Authentication Method]</p>
+<p data-md-line="29"><strong>Content Type</strong>: <code>application/json</code></p>
+<p data-md-line="31"><strong>API Version</strong>: [Version Number]</p>
+<h2 data-md-line="33" id="authentication">Authentication<a class="headerlink" href="#authentication" title="Permanent link">&para;</a></h2>
+<p data-md-line="35"><em>Document your API authentication method</em></p>
+<h3 data-md-line="37" id="getting-access">Getting Access<a class="headerlink" href="#getting-access" title="Permanent link">&para;</a></h3>
+<p data-md-line="39">[Describe how developers get API access - API keys, OAuth, etc.]</p>
+<h3 data-md-line="41" id="authentication-method">Authentication Method<a class="headerlink" href="#authentication-method" title="Permanent link">&para;</a></h3>
+<div data-md-line="43" class="highlight"><pre data-md-line="43"><span></span><code><span class="c1"># Example request with authentication</span>
+curl<span class="w"> </span>-H<span class="w"> </span><span class="s2">&quot;Authorization: [Auth Type] YOUR_TOKEN&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">     </span>-H<span class="w"> </span><span class="s2">&quot;Content-Type: application/json&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">     </span>https://api.yourproject.com/v1/endpoint
+</code></pre></div>
+<h3 data-md-line="50" id="getting-a-token">Getting a Token<a class="headerlink" href="#getting-a-token" title="Permanent link">&para;</a></h3>
+<p data-md-line="52"><em>If you use token-based authentication, show how to get tokens</em></p>
+<div data-md-line="395" class="highlight"><pre data-md-line="395"><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>https://api.yourproject.com/v1/auth/login<span class="w"> </span><span class="se">\</span>
+<span class="w">     </span>-H<span class="w"> </span><span class="s2">&quot;Content-Type: application/json&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">     </span>-d<span class="w"> </span><span class="s1">&#39;{</span>
+<span class="s1">       &quot;email&quot;: &quot;user@example.com&quot;,</span>
+<span class="s1">       &quot;password&quot;: &quot;password&quot;</span>
+<span class="s1">     }&#39;</span>
+</code></pre></div>
+<p><strong>Response:</strong>
+<div data-md-line="64" class="highlight"><pre data-md-line="64"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;token&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[ACCESS_TOKEN]&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;token_type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[TOKEN_TYPE]&quot;</span><span class="p">,</span><span class="w"> </span>
+<span class="w">  </span><span class="nt">&quot;expires_in&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="err">EXPIRY_TIME</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">&quot;user&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[USER_ID]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;email&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[USER_EMAIL]&quot;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h2 data-md-line="76" id="core-endpoints">Core Endpoints<a class="headerlink" href="#core-endpoints" title="Permanent link">&para;</a></h2>
+<p data-md-line="78"><em>Replace these with your actual API endpoints</em></p>
+<h3 data-md-line="80" id="endpoint-group-1-purpose">[Endpoint Group 1]: [Purpose]<a class="headerlink" href="#endpoint-group-1-purpose" title="Permanent link">&para;</a></h3>
+<h4 data-md-line="82" id="get-endpoint">GET /[endpoint]<a class="headerlink" href="#get-endpoint" title="Permanent link">&para;</a></h4>
+<p data-md-line="159">[Description of what this endpoint does]</p>
+<p><strong>Parameters:</strong>
+- <code>param1</code> (type): Description
+- <code>param2</code> (type): Description</p>
+<p><strong>Response:</strong>
+<div data-md-line="176" class="highlight"><pre data-md-line="176"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;data&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[ID]&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[NAME]&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;description&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[DESCRIPTION]&quot;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">&quot;meta&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;total&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[TOTAL_COUNT]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;page&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[CURRENT_PAGE]&quot;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h4 data-md-line="107" id="post-endpoint">POST /[endpoint]<a class="headerlink" href="#post-endpoint" title="Permanent link">&para;</a></h4>
+<p data-md-line="159">[Description of what this endpoint does]</p>
+<p><strong>Request Body:</strong>
+<div data-md-line="112" class="highlight"><pre data-md-line="112"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;field1&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value1&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;field2&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value2&quot;</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<p><strong>Response:</strong>
+<div data-md-line="120" class="highlight"><pre data-md-line="120"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[CREATED_ID]&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;field1&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value1&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;field2&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value2&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;created_at&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[TIMESTAMP]&quot;</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h3 data-md-line="129" id="endpoint-group-2-purpose">[Endpoint Group 2]: [Purpose]<a class="headerlink" href="#endpoint-group-2-purpose" title="Permanent link">&para;</a></h3>
+<h4 data-md-line="131" id="get-endpointid">GET /[endpoint]/{id}<a class="headerlink" href="#get-endpointid" title="Permanent link">&para;</a></h4>
+<p data-md-line="159">[Description of what this endpoint does]</p>
+<p><strong>Response:</strong>
+<div data-md-line="136" class="highlight"><pre data-md-line="136"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[ID]&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;field1&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value1&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;field2&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value2&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;updated_at&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[TIMESTAMP]&quot;</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h4 data-md-line="145" id="put-endpointid">PUT /[endpoint]/{id}<a class="headerlink" href="#put-endpointid" title="Permanent link">&para;</a></h4>
+<p data-md-line="159">[Description of what this endpoint does]</p>
+<p><strong>Request Body:</strong>
+<div data-md-line="150" class="highlight"><pre data-md-line="150"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;field1&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;updated_value1&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;field2&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;updated_value2&quot;</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h4 data-md-line="157" id="delete-endpointid">DELETE /[endpoint]/{id}<a class="headerlink" href="#delete-endpointid" title="Permanent link">&para;</a></h4>
+<p data-md-line="159">[Description of what this endpoint does]</p>
+<p data-md-line="161"><strong>Response:</strong> <code>204 No Content</code></p>
+<h2 data-md-line="163" id="admin-endpoints">Admin Endpoints<a class="headerlink" href="#admin-endpoints" title="Permanent link">&para;</a></h2>
+<p data-md-line="165"><em>Document admin-only endpoints if applicable</em></p>
+<h3 data-md-line="167" id="admin-endpoint-group-purpose">[Admin Endpoint Group]: [Purpose]<a class="headerlink" href="#admin-endpoint-group-purpose" title="Permanent link">&para;</a></h3>
+<h4 data-md-line="169" id="get-adminendpoint">GET /admin/[endpoint]<a class="headerlink" href="#get-adminendpoint" title="Permanent link">&para;</a></h4>
+<p data-md-line="171">[Description - admin only endpoint]</p>
+<p data-md-line="173"><strong>Required Permission:</strong> [Permission Level]</p>
+<p><strong>Response:</strong>
+<div data-md-line="176" class="highlight"><pre data-md-line="176"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;data&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;admin_field1&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value1&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;admin_field2&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;value2&quot;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h2 data-md-line="187" id="error-handling">Error Handling<a class="headerlink" href="#error-handling" title="Permanent link">&para;</a></h2>
+<p data-md-line="189"><em>Define your error response format</em></p>
+<h3 data-md-line="191" id="standard-error-response">Standard Error Response<a class="headerlink" href="#standard-error-response" title="Permanent link">&para;</a></h3>
+<div data-md-line="229" class="highlight"><pre data-md-line="229"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[ERROR_CODE]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;message&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[ERROR_MESSAGE]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;details&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[ADDITIONAL_DETAILS]&quot;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 data-md-line="203" id="http-status-codes">HTTP Status Codes<a class="headerlink" href="#http-status-codes" title="Permanent link">&para;</a></h3>
+<table data-md-line="205">
+<thead>
+<tr>
+<th>Code</th>
+<th>Meaning</th>
+<th>When Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200</td>
+<td>OK</td>
+<td>[When this is returned]</td>
+</tr>
+<tr>
+<td>201</td>
+<td>Created</td>
+<td>[When this is returned]</td>
+</tr>
+<tr>
+<td>400</td>
+<td>Bad Request</td>
+<td>[When this is returned]</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Unauthorized</td>
+<td>[When this is returned]</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Forbidden</td>
+<td>[When this is returned]</td>
+</tr>
+<tr>
+<td>404</td>
+<td>Not Found</td>
+<td>[When this is returned]</td>
+</tr>
+<tr>
+<td>422</td>
+<td>Unprocessable Entity</td>
+<td>[When this is returned]</td>
+</tr>
+<tr>
+<td>500</td>
+<td>Internal Server Error</td>
+<td>[When this is returned]</td>
+</tr>
+</tbody>
+</table>
+<h3 data-md-line="216" id="common-error-examples">Common Error Examples<a class="headerlink" href="#common-error-examples" title="Permanent link">&para;</a></h3>
+<p><strong>401 Unauthorized:</strong>
+<div data-md-line="229" class="highlight"><pre data-md-line="229"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;UNAUTHORIZED&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;message&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Authentication required&quot;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<p><strong>422 Validation Error:</strong>
+<div data-md-line="229" class="highlight"><pre data-md-line="229"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;VALIDATION_ERROR&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;message&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Invalid input data&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;details&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;field_name&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;Validation error message&quot;</span><span class="p">]</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h2 data-md-line="241" id="rate-limiting">Rate Limiting<a class="headerlink" href="#rate-limiting" title="Permanent link">&para;</a></h2>
+<p data-md-line="243"><em>Document your rate limiting policy</em></p>
+<p><strong>Rate Limits:</strong>
+- [User Type]: [X] requests per [time period]
+- [User Type]: [X] requests per [time period]</p>
+<p><strong>Rate Limit Headers:</strong>
+<div data-md-line="250" class="highlight"><pre data-md-line="250"><span></span><code>X-RateLimit-Limit: [LIMIT]
+X-RateLimit-Remaining: [REMAINING]
+X-RateLimit-Reset: [RESET_TIME]
+</code></pre></div></p>
+<h2 data-md-line="256" id="pagination">Pagination<a class="headerlink" href="#pagination" title="Permanent link">&para;</a></h2>
+<p data-md-line="258"><em>Document how pagination works in your API</em></p>
+<p><strong>Request:</strong>
+<div data-md-line="261" class="highlight"><pre data-md-line="261"><span></span><code>GET /endpoint?page=[PAGE_NUMBER]&amp;per_page=[ITEMS_PER_PAGE]
+</code></pre></div></p>
+<p><strong>Response Format:</strong>
+<div data-md-line="266" class="highlight"><pre data-md-line="266"><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;data&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="err">...</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">&quot;pagination&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;current_page&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[CURRENT_PAGE]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;per_page&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[ITEMS_PER_PAGE]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;total&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[TOTAL_ITEMS]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;last_page&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[LAST_PAGE]&quot;</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">&quot;links&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;first&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[FIRST_PAGE_URL]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;last&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[LAST_PAGE_URL]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;prev&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[PREVIOUS_PAGE_URL]&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;next&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;[NEXT_PAGE_URL]&quot;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></p>
+<h2 data-md-line="284" id="filtering-and-sorting">Filtering and Sorting<a class="headerlink" href="#filtering-and-sorting" title="Permanent link">&para;</a></h2>
+<p data-md-line="286"><em>Document filtering and sorting capabilities</em></p>
+<h3 data-md-line="288" id="filtering">Filtering<a class="headerlink" href="#filtering" title="Permanent link">&para;</a></h3>
+<div data-md-line="290" class="highlight"><pre data-md-line="290"><span></span><code>GET /endpoint?filter[field]=value&amp;filter[another_field]=value
+</code></pre></div>
+<h3 data-md-line="294" id="sorting">Sorting<a class="headerlink" href="#sorting" title="Permanent link">&para;</a></h3>
+<div data-md-line="296" class="highlight"><pre data-md-line="296"><span></span><code>GET /endpoint?sort=field_name&amp;order=asc|desc
+</code></pre></div>
+<p><strong>Available Sort Fields:</strong>
+- <code>field1</code> - [Description]
+- <code>field2</code> - [Description]
+- <code>field3</code> - [Description]</p>
+<h2 data-md-line="305" id="webhooks">Webhooks<a class="headerlink" href="#webhooks" title="Permanent link">&para;</a></h2>
+<p data-md-line="307"><em>If your API supports webhooks, document them here</em></p>
+<h3 data-md-line="309" id="webhook-events">Webhook Events<a class="headerlink" href="#webhook-events" title="Permanent link">&para;</a></h3>
+<table data-md-line="311">
+<thead>
+<tr>
+<th>Event</th>
+<th>Description</th>
+<th>Payload</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[event.name]</code></td>
+<td>[When this fires]</td>
+<td>[Payload structure]</td>
+</tr>
+<tr>
+<td><code>[event.name]</code></td>
+<td>[When this fires]</td>
+<td>[Payload structure]</td>
+</tr>
+</tbody>
+</table>
+<h3 data-md-line="316" id="webhook-configuration">Webhook Configuration<a class="headerlink" href="#webhook-configuration" title="Permanent link">&para;</a></h3>
+<p data-md-line="318">[How to set up and configure webhooks]</p>
+<h2 data-md-line="320" id="sdks-and-libraries">SDKs and Libraries<a class="headerlink" href="#sdks-and-libraries" title="Permanent link">&para;</a></h2>
+<p data-md-line="322"><em>Document available SDKs for different programming languages</em></p>
+<h3 data-md-line="324" id="javascriptnodejs">JavaScript/Node.js<a class="headerlink" href="#javascriptnodejs" title="Permanent link">&para;</a></h3>
+<div data-md-line="326" class="highlight"><pre data-md-line="326"><span></span><code><span class="c1">// Installation</span>
+<span class="nx">npm</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nx">your</span><span class="o">-</span><span class="nx">api</span><span class="o">-</span><span class="nx">client</span>
+
+<span class="c1">// Usage</span>
+<span class="k">import</span><span class="w"> </span><span class="nx">ApiClient</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">&#39;your-api-client&#39;</span><span class="p">;</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">client</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">ApiClient</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">baseURL</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;https://api.yourproject.com/v1&#39;</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">apiKey</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;your-api-key&#39;</span>
+<span class="p">});</span>
+
+<span class="c1">// Example usage</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">client</span><span class="p">.</span><span class="nx">endpoint</span><span class="p">.</span><span class="nx">method</span><span class="p">();</span>
+</code></pre></div>
+<h3 data-md-line="342" id="python">Python<a class="headerlink" href="#python" title="Permanent link">&para;</a></h3>
+<div data-md-line="344" class="highlight"><pre data-md-line="344"><span></span><code><span class="c1"># Installation</span>
+<span class="n">pip</span> <span class="n">install</span> <span class="n">your</span><span class="o">-</span><span class="n">api</span><span class="o">-</span><span class="n">client</span>
+
+<span class="c1"># Usage</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">your_api_client</span><span class="w"> </span><span class="kn">import</span> <span class="n">Client</span>
+
+<span class="n">client</span> <span class="o">=</span> <span class="n">Client</span><span class="p">(</span>
+    <span class="n">base_url</span><span class="o">=</span><span class="s1">&#39;https://api.yourproject.com/v1&#39;</span><span class="p">,</span>
+    <span class="n">api_key</span><span class="o">=</span><span class="s1">&#39;your-api-key&#39;</span>
+<span class="p">)</span>
+
+<span class="c1"># Example usage</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">endpoint</span><span class="o">.</span><span class="n">method</span><span class="p">()</span>
+</code></pre></div>
+<h3 data-md-line="360" id="php">PHP<a class="headerlink" href="#php" title="Permanent link">&para;</a></h3>
+<div data-md-line="362" class="highlight"><pre data-md-line="362"><span></span><code><span class="x">// Installation via Composer</span>
+<span class="x">composer require your-org/api-client</span>
+
+<span class="x">// Usage</span>
+<span class="x">use YourOrg\ApiClient\Client;</span>
+
+<span class="x">$client = new Client([</span>
+<span class="x">    &#39;base_url&#39; =&gt; &#39;https://api.yourproject.com/v1&#39;,</span>
+<span class="x">    &#39;api_key&#39; =&gt; &#39;your-api-key&#39;</span>
+<span class="x">]);</span>
+
+<span class="x">// Example usage</span>
+<span class="x">$data = $client-&gt;endpoint()-&gt;method();</span>
+</code></pre></div>
+<h2 data-md-line="378" id="testing">Testing<a class="headerlink" href="#testing" title="Permanent link">&para;</a></h2>
+<p data-md-line="380"><em>Provide testing tools and examples</em></p>
+<h3 data-md-line="382" id="postman-collection">Postman Collection<a class="headerlink" href="#postman-collection" title="Permanent link">&para;</a></h3>
+<p data-md-line="384">[Link to Postman collection if available]</p>
+<h3 data-md-line="386" id="example-curl-commands">Example cURL Commands<a class="headerlink" href="#example-curl-commands" title="Permanent link">&para;</a></h3>
+<p><strong>Basic GET Request:</strong>
+<div data-md-line="389" class="highlight"><pre data-md-line="389"><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>GET<span class="w"> </span>https://api.yourproject.com/v1/endpoint<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;Authorization: Bearer YOUR_TOKEN&quot;</span>
+</code></pre></div></p>
+<p><strong>POST Request with Data:</strong>
+<div data-md-line="395" class="highlight"><pre data-md-line="395"><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>https://api.yourproject.com/v1/endpoint<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;Authorization: Bearer YOUR_TOKEN&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;Content-Type: application/json&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-d<span class="w"> </span><span class="s1">&#39;{&quot;field&quot;: &quot;value&quot;}&#39;</span>
+</code></pre></div></p>
+<h3 data-md-line="402" id="api-testing-tools">API Testing Tools<a class="headerlink" href="#api-testing-tools" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="406"><strong>[Tool Name]</strong>: [Description and link]</li>
+<li data-md-line="406"><strong>[Tool Name]</strong>: [Description and link]</li>
+<li data-md-line="406"><strong>[Tool Name]</strong>: [Description and link]</li>
+</ul>
+<h2 data-md-line="408" id="changelog">Changelog<a class="headerlink" href="#changelog" title="Permanent link">&para;</a></h2>
+<p data-md-line="410"><em>Document API version changes</em></p>
+<h3 data-md-line="417" id="version-xxx-date">Version [X.X.X] - [Date]<a class="headerlink" href="#version-xxx-date" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="419">[Change description]</li>
+<li data-md-line="419">[Change description]</li>
+<li data-md-line="415">[Breaking change description]</li>
+</ul>
+<h3 data-md-line="417" id="version-xxx-date_1">Version [X.X.X] - [Date]<a class="headerlink" href="#version-xxx-date_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="419">[Change description]</li>
+<li data-md-line="419">[Change description]</li>
+</ul>
+<h2 data-md-line="421" id="support">Support<a class="headerlink" href="#support" title="Permanent link">&para;</a></h2>
+<p data-md-line="423"><em>Provide support information</em></p>
+<h3 data-md-line="425" id="getting-help">Getting Help<a class="headerlink" href="#getting-help" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="427"><strong>Documentation</strong>: [Link to additional docs]</li>
+<li data-md-line="428"><strong>Support Email</strong>: [Email address]</li>
+<li data-md-line="429"><strong>Developer Forum</strong>: [Link to forum]</li>
+<li data-md-line="430"><strong>GitHub Issues</strong>: [Link to issues]</li>
+</ul>
+<h3 data-md-line="432" id="response-times">Response Times<a class="headerlink" href="#response-times" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="434"><strong>Critical Issues</strong>: [Response time]</li>
+<li data-md-line="435"><strong>General Questions</strong>: [Response time]</li>
+<li data-md-line="436"><strong>Feature Requests</strong>: [Response time]</li>
+</ul>
+<hr />
+<h2 data-md-line="440" id="instructions-for-completion">Instructions for Completion<a class="headerlink" href="#instructions-for-completion" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="442" id="getting-started">Getting Started<a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="443"><strong>Review your API structure</strong> and identify all endpoints</li>
+<li data-md-line="444"><strong>Replace all placeholders</strong> with your actual API details</li>
+<li data-md-line="445"><strong>Test all examples</strong> to ensure they work correctly</li>
+<li data-md-line="446"><strong>Include authentication details</strong> specific to your API</li>
+</ol>
+<h3 data-md-line="448" id="key-sections-to-complete">Key Sections to Complete<a class="headerlink" href="#key-sections-to-complete" title="Permanent link">&para;</a></h3>
+<ol>
+<li data-md-line="449"><strong>Authentication</strong> - Document your specific auth method</li>
+<li data-md-line="450"><strong>Core Endpoints</strong> - List all main API endpoints with examples</li>
+<li data-md-line="451"><strong>Error Handling</strong> - Define your error response format</li>
+<li data-md-line="452"><strong>Rate Limiting</strong> - Specify your rate limiting policies</li>
+</ol>
+<h3 data-md-line="454" id="maintaining-this-document">Maintaining This Document<a class="headerlink" href="#maintaining-this-document" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="455">Update when API changes are made</li>
+<li data-md-line="456">Test examples regularly to ensure they remain accurate</li>
+<li data-md-line="457">Version your API documentation alongside your API</li>
+<li data-md-line="458">Gather feedback from developers using your API</li>
+</ul>
+<h3 data-md-line="460" id="tips-for-good-api-documentation">Tips for Good API Documentation<a class="headerlink" href="#tips-for-good-api-documentation" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="461">Use real examples that developers can copy and test</li>
+<li data-md-line="462">Include both success and error response examples</li>
+<li data-md-line="463">Document all required and optional parameters</li>
+<li data-md-line="464">Provide clear descriptions of what each endpoint does</li>
+<li data-md-line="465">Include performance considerations and best practices</li>
+</ul>
+<hr />
+<p><a class="md-button" href="../../../index.html">← Back to Documentation</a>
+<a class="md-button md-button--primary" href="../../design-system/design-system/index.html">View Design System →</a></p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="August 13, 2025 09:46:00 UTC">August 13, 2025</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.instant", "navigation.expand", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+        <script src="../../../js/print-site.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+      
+        <script src="../../../assets/js/mermaid-enhancements.js"></script>
+      
+        <script src="../../../assets/js/comment-engine.js"></script>
+      
+        <script src="../../../assets/js/print-site-export.js"></script>
+      
+    
+  </body>
+</html>

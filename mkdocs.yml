@@ -1,0 +1,146 @@
+# Scorchsoft‑branded MkDocs configuration for Velocity Sprint repos
+# Save as mkdocs.yml at the repository root
+
+site_name: "Blue Spectrum"
+site_description: "Documentation for your project"
+site_url: "https://your-domain.com/"
+# repo_name: "your-org/your-repo"
+# repo_url: "https://github.com/your-org/your-repo"
+edit_uri: "edit/main/docs/"
+
+# ─── Theme ────────────────────────────────────────────────────────────────────
+theme:
+  name: material
+  logo: assets/images/scorchsoft-logo-white-500.png
+  palette:
+    # light mode
+    - scheme: default
+      primary: orange              # Scorchsoft brand orange (#FF6600)
+      accent: cyan
+    # dark mode
+    - scheme: slate
+      primary: orange
+      accent: cyan
+  font:
+    text: "Open Sans"
+    code: "Fira Code"
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.instant
+    - navigation.expand
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy            # adds copy‑button to code blocks
+    - content.tabs.link            # deep‑link tab selections
+  icon:
+    repo: fontawesome/brands/github
+
+# ─── Navigation ───────────────────────────────────────────────────────────────
+nav:
+  - Home: index.md
+  - Intent POC: intent-poc/summary.md
+  - Tech Stack Comparison: intent-poc/tech-stack-comparison.md
+  # - Tech Stack Comparison V2: intent-poc/tech-stack-comparison-v2.md
+  # - Tech Stack Comparison V3: intent-poc/tech-stack-comparison-v3.md
+  # - Specification:
+      # - Acceptance Criteria: specification/acceptance-criteria/acceptance-criteria.md
+      # - Architecture: specification/architecture/system-overview.md
+      # - API Reference: specification/api/reference.md
+      # - Design System: specification/design-system/design-system.md
+      # - Risk Management: specification/risk-management/risk-management.md
+  # - Project:
+      # - Quote and Sprint Plan: project/sprint-planning/sprint-planning.md
+      # - Deployment: project/deployment/deployment.md
+  # - Doc Explainers:
+      # - Acceptance Criteria Summary: specification/acceptance-criteria/summary.md
+      # - Architecture Summary: specification/architecture/summary.md
+      # - API Summary: specification/api/summary.md
+      # - Design System Summary: specification/design-system/summary.md
+      # - Sprint Planning Summary: project/sprint-planning/summary.md
+      # - Risk Management Summary: specification/risk-management/summary.md
+      # - Deployment Summary: project/deployment/summary.md
+
+# ─── Plugins ──────────────────────────────────────────────────────────────────
+plugins:
+  - search
+  - awesome-pages                # keeps nav tidy without manual ordering
+  - git-revision-date-localized: # shows "Last updated" with nice format
+      enable_creation_date: false
+      fallback_to_build_date: true
+  - markdownextradata
+  - macros
+  - mike:                        # versioned docs (optional)
+      canonical_version: latest
+  - print-site:
+      add_to_navigation: false
+      print_page_title: 'Print Site'
+      add_print_site_banner: false
+      # Table of contents settings
+      add_table_of_contents: true
+      toc_title: 'Table of Contents'
+      toc_depth: 3
+      # Content settings
+      add_full_urls: false
+      enumerate_headings: true
+      enumerate_figures: true
+      add_cover_page: true
+      cover_page_template: "docs/assets/templates/cover_page.tpl"
+      path_to_pdf: ""
+      include_css: true
+      enabled: true
+  - sourcepos:                   # accurate line numbers for comment system
+      enabled: true
+      convert_sourcepos_to_line: true
+
+# ─── Markdown Extensions ─────────────────────────────────────────────────────
+markdown_extensions:
+  - admonition
+  - abbr
+  - footnotes
+  - tables
+  - attr_list
+  - def_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+  - pymdownx.snippets
+
+# ─── Extra Assets ─────────────────────────────────────────────────────────────
+extra_css:
+  - assets/css/scorchsoft.css     # Scorchsoft branding: Poppins Semibold for headings, brand colors
+  - assets/css/print-site-custom.css  # Custom styling for print/PDF page
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js
+  - assets/js/mermaid-enhancements.js
+  - assets/js/comment-engine.js
+  - assets/js/print-site-export.js
+
+# ─── Extra Config ─────────────────────────────────────────────────────────────
+extra:
+  generator: false                # hide "Made with MkDocs" footer

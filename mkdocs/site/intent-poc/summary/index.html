@@ -1,0 +1,2109 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for your project">
+      
+      
+      
+        <link rel="canonical" href="https://your-domain.com/intent-poc/summary/">
+      
+      
+        <link rel="prev" href="../../index.html">
+      
+      
+        <link rel="next" href="../tech-stack-comparison/index.html">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>Intent POC - Blue Spectrum</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/print-site.css">
+    
+      <link rel="stylesheet" href="../../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../../assets/css/scorchsoft.css">
+    
+      <link rel="stylesheet" href="../../assets/css/print-site-custom.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#intent-document-spectrum-poc-mvp-1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../index.html" title="Blue Spectrum" class="md-header__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Blue Spectrum
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Intent POC
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="orange" data-md-color-accent="cyan"  aria-hidden="true"  type="radio" name="__palette" id="__palette_1">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Intent POC
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../tech-stack-comparison/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tech Stack Comparison
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../index.html" title="Blue Spectrum" class="md-nav__button md-logo" aria-label="Blue Spectrum" data-md-component="logo">
+      
+  <img src="../../assets/images/scorchsoft-logo-white-500.png" alt="logo">
+
+    </a>
+    Blue Spectrum
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Intent POC
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./index.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intent POC
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-product-intent" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Product Intent
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-problem-statement" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Problem Statement
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-desired-outcome" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Desired Outcome
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-user-journey-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. User Journey (MVP-1)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-target-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Target Users
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Scope
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Scope">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#product-scope-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Scope (MVP-1)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#technical-scope-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Technical Scope (MVP-1)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Technical Scope (MVP-1)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#coverage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Coverage
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Coverage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#architectural" class="md-nav__link">
+    <span class="md-ellipsis">
+      Architectural
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backend-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend services
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#administrative-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Administrative panel
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mobile-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mobile Application
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deployments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Deployments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#out-of-scope-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Out of Scope (MVP-1)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-core-concept-pricing-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Core Concept: Pricing Engine
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#81-pricing-governance-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.1 Pricing Governance Model
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-proposed-technical-direction-subject-to-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Proposed Technical Direction (Subject to Validation)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Proposed Technical Direction (Subject to Validation)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-management-microservice" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data Management Microservice
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#frontend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Frontend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#monitoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      Monitoring
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-high-level-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. High-Level Approach
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. High-Level Approach">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#architectural-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Architectural Principles
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Architectural Principles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#test-driven-development-tdd" class="md-nav__link">
+    <span class="md-ellipsis">
+      Test-Driven Development (TDD)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#external-service-abstraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      External Service Abstraction
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-normalisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data Normalisation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#performance-user-experience" class="md-nav__link">
+    <span class="md-ellipsis">
+      Performance &amp; User Experience
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#asynchronous-processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Asynchronous Processing
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#user-input-defaulting-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      User Input &amp; Defaulting Strategy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#explainability-by-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Explainability by Design
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-design-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Design Principles
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-success-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Success Metrics
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      13. Assumptions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-risks-unknowns" class="md-nav__link">
+    <span class="md-ellipsis">
+      14. Risks &amp; Unknowns
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-feedback-learning-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      15. Feedback &amp; Learning Loop
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-key-areas-for-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      16. Key Areas for Validation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-validation-plan-poc" class="md-nav__link">
+    <span class="md-ellipsis">
+      17. Validation Plan (POC)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-early-foundational-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      18. Early Foundational Decisions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-security-data-protection" class="md-nav__link">
+    <span class="md-ellipsis">
+      19. Security &amp; Data Protection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#20-data-strategy-retention" class="md-nav__link">
+    <span class="md-ellipsis">
+      20. Data Strategy &amp; Retention
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#21-supporting-informationresources-required" class="md-nav__link">
+    <span class="md-ellipsis">
+      21. Supporting information/resources required
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-drafted-3rd-party-service-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      22. Drafted 3rd party service list
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Definitions
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tech-stack-comparison/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tech Stack Comparison
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-product-intent" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Product Intent
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-problem-statement" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Problem Statement
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-desired-outcome" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Desired Outcome
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-user-journey-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. User Journey (MVP-1)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-target-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Target Users
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Scope
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Scope">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#product-scope-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Scope (MVP-1)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#technical-scope-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Technical Scope (MVP-1)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Technical Scope (MVP-1)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#coverage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Coverage
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Coverage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#architectural" class="md-nav__link">
+    <span class="md-ellipsis">
+      Architectural
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backend-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend services
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#administrative-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Administrative panel
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mobile-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mobile Application
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deployments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Deployments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#out-of-scope-mvp-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Out of Scope (MVP-1)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-core-concept-pricing-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Core Concept: Pricing Engine
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#81-pricing-governance-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.1 Pricing Governance Model
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-proposed-technical-direction-subject-to-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Proposed Technical Direction (Subject to Validation)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Proposed Technical Direction (Subject to Validation)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Infrastructure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Backend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-management-microservice" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data Management Microservice
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#frontend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Frontend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#monitoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      Monitoring
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-high-level-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. High-Level Approach
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. High-Level Approach">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#architectural-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Architectural Principles
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Architectural Principles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#test-driven-development-tdd" class="md-nav__link">
+    <span class="md-ellipsis">
+      Test-Driven Development (TDD)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#external-service-abstraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      External Service Abstraction
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-normalisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data Normalisation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#performance-user-experience" class="md-nav__link">
+    <span class="md-ellipsis">
+      Performance &amp; User Experience
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#asynchronous-processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Asynchronous Processing
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#user-input-defaulting-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      User Input &amp; Defaulting Strategy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#explainability-by-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Explainability by Design
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-design-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Design Principles
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-success-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Success Metrics
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      13. Assumptions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-risks-unknowns" class="md-nav__link">
+    <span class="md-ellipsis">
+      14. Risks &amp; Unknowns
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-feedback-learning-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      15. Feedback &amp; Learning Loop
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-key-areas-for-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      16. Key Areas for Validation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-validation-plan-poc" class="md-nav__link">
+    <span class="md-ellipsis">
+      17. Validation Plan (POC)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-early-foundational-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      18. Early Foundational Decisions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-security-data-protection" class="md-nav__link">
+    <span class="md-ellipsis">
+      19. Security &amp; Data Protection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#20-data-strategy-retention" class="md-nav__link">
+    <span class="md-ellipsis">
+      20. Data Strategy &amp; Retention
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#21-supporting-informationresources-required" class="md-nav__link">
+    <span class="md-ellipsis">
+      21. Supporting information/resources required
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-drafted-3rd-party-service-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      22. Drafted 3rd party service list
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Definitions
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 data-md-line="1" id="intent-document-spectrum-poc-mvp-1">Intent Document – Spectrum POC (MVP-1)<a class="headerlink" href="#intent-document-spectrum-poc-mvp-1" title="Permanent link">&para;</a></h1>
+<hr />
+<h2 data-md-line="5" id="1-overview">1. Overview<a class="headerlink" href="#1-overview" title="Permanent link">&para;</a></h2>
+<p data-md-line="7"><strong>Purpose</strong><br />
+To define the intended direction of the Spectrum platform, including the problem space, proposed solution, and key areas requiring validation before committing to full development.</p>
+<p data-md-line="10">The primary goal of the POC is to validate the feasibility of generating reliable, explainable pricing outputs from aggregated external data sources.</p>
+<p data-md-line="12">This document is intended to align stakeholders on:
+- What is being proposed<br />
+- Why it matters<br />
+- What needs to be validated during the POC phase  </p>
+<p data-md-line="17"><strong>Audience</strong><br />
+Client, Product Manager, Technical Lead, Developers  </p>
+<p data-md-line="20"><strong>Scope</strong><br />
+Minimum Viable Product (MVP-1)</p>
+<hr />
+<h2 data-md-line="25" id="2-product-intent">2. Product Intent<a class="headerlink" href="#2-product-intent" title="Permanent link">&para;</a></h2>
+<p data-md-line="27">The Spectrum platform is intended to provide a <strong>simple, user-friendly solution</strong> for estimating bulk freight costs.</p>
+<p data-md-line="29">The platform aims to:</p>
+<ul>
+<li data-md-line="31">Simplify complex freight pricing for non-experts  </li>
+<li data-md-line="32">Provide transparency into how pricing is constructed  </li>
+<li data-md-line="33">Offer alternative options to reduce costs  </li>
+<li data-md-line="34">Act as a lead generation and engagement tool  </li>
+</ul>
+<p data-md-line="36">This is not just a quotation tool, but a <strong>pricing intelligence platform</strong> designed to replace fragmented, manual, and opaque processes with a unified experience.</p>
+<p data-md-line="38">While MVP-1 focuses on pricing, Spectrum is intended as the entry point into a broader chartering lifecycle platform, which will expand to include booking, contract management, and voyage execution in future phases.</p>
+<hr />
+<h2 data-md-line="42" id="3-problem-statement">3. Problem Statement<a class="headerlink" href="#3-problem-statement" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="44">Bulk freight pricing is complex and difficult to estimate without specialist knowledge  </li>
+<li data-md-line="45">Existing tools are designed for industry professionals and are not accessible to general users  </li>
+<li data-md-line="46">Pricing data is fragmented across multiple systems and providers  </li>
+<li data-md-line="47">Cost calculations depend on numerous variables (route, cargo, timing, fuel, etc.)  </li>
+<li data-md-line="48">Current processes are manual, opaque, and inefficient  </li>
+<li data-md-line="49">There is no unified, user-friendly platform for obtaining and understanding freight pricing  </li>
+<li data-md-line="50">The client lacks a streamlined digital channel for generating and qualifying leads  </li>
+</ul>
+<hr />
+<h2 data-md-line="54" id="4-desired-outcome">4. Desired Outcome<a class="headerlink" href="#4-desired-outcome" title="Permanent link">&para;</a></h2>
+<p data-md-line="56">A simple, intuitive platform that enables users to:</p>
+<ul>
+<li data-md-line="58">Input minimal shipment details  </li>
+<li data-md-line="59">Receive an instant price estimate  </li>
+<li data-md-line="60">Understand how pricing is constructed  </li>
+<li data-md-line="61">Explore options to reduce costs  </li>
+<li data-md-line="62">Receive a structured quote (PDF via email or WhatsApp)  </li>
+<li data-md-line="63">Initiate communication with the client  </li>
+</ul>
+<p data-md-line="65">The platform should serve both as a <strong>pricing tool</strong> and a <strong>lead generation channel</strong>.</p>
+<p data-md-line="67">All pricing outputs are indicative and intended to support early-stage decision making. They are not binding commercial offers and may be subject to change based on contractual terms, market conditions, and further validation.</p>
+<hr />
+<h2 data-md-line="71" id="5-user-journey-mvp-1">5. User Journey (MVP-1)<a class="headerlink" href="#5-user-journey-mvp-1" title="Permanent link">&para;</a></h2>
+<ol>
+<li data-md-line="73">User accesses the application  </li>
+<li data-md-line="74">User inputs key shipment data (minimal required fields)  </li>
+<li data-md-line="75">System generates an instant price estimate  </li>
+<li data-md-line="76">User receives:<ul>
+<li data-md-line="77">Price estimate  </li>
+<li data-md-line="198">Cost breakdown  </li>
+<li data-md-line="79">Alternative pricing scenarios  </li>
+</ul>
+</li>
+<li data-md-line="80">Quote is delivered via email or WhatsApp (PDF format)  </li>
+<li data-md-line="81">User may:<ul>
+<li data-md-line="82">Accept  </li>
+<li data-md-line="83">Ignore  </li>
+<li data-md-line="84">Provide feedback  </li>
+<li data-md-line="85">Initiate conversation  </li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2 data-md-line="89" id="6-target-users">6. Target Users<a class="headerlink" href="#6-target-users" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="91">Manufacturers / Mills  </li>
+<li data-md-line="92">Traders  </li>
+<li data-md-line="93">Brokers / Agents  </li>
+<li data-md-line="94">Government / Institutional users  </li>
+<li data-md-line="95">Consultants  </li>
+</ul>
+<p data-md-line="97">All users share a common goal:  </p>
+<ul>
+<li data-md-line="99">Quickly determine the cost of moving goods  </li>
+</ul>
+<hr />
+<h2 data-md-line="103" id="7-scope">7. Scope<a class="headerlink" href="#7-scope" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="105" id="product-scope-mvp-1">Product Scope (MVP-1)<a class="headerlink" href="#product-scope-mvp-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="107">Quotation tool interface  </li>
+<li data-md-line="108">Instant pricing engine  </li>
+<li data-md-line="109">PDF quote generation  </li>
+<li data-md-line="110">Email / WhatsApp delivery  </li>
+<li data-md-line="111">Basic lead capture  </li>
+</ul>
+<hr />
+<h3 data-md-line="115" id="technical-scope-mvp-1">Technical Scope (MVP-1)<a class="headerlink" href="#technical-scope-mvp-1" title="Permanent link">&para;</a></h3>
+<p data-md-line="117">Implementation within MVP-1 will prioritise core functionality, with advanced capabilities introduced incrementally where they provide clear value.</p>
+<h4 data-md-line="119" id="coverage">Coverage<a class="headerlink" href="#coverage" title="Permanent link">&para;</a></h4>
+<h5 data-md-line="122" id="architectural">Architectural<a class="headerlink" href="#architectural" title="Permanent link">&para;</a></h5>
+<ul>
+<li data-md-line="124">Initial system architecture to support scalability and future expansion</li>
+<li data-md-line="125">Infrastructure setup and configuration</li>
+<li data-md-line="126">System design supporting future data retention, replayability, and analytical use cases</li>
+<li data-md-line="127">Modular system design to support future expansion (contracts, operations, execution)</li>
+<li data-md-line="128">Code based infrastructure (infrastructure as code) creation, blueprint for infrastructure for predictability and repeatability</li>
+</ul>
+<h5 data-md-line="130" id="backend-services">Backend services<a class="headerlink" href="#backend-services" title="Permanent link">&para;</a></h5>
+<ul>
+<li data-md-line="132">Authentication<ul>
+<li data-md-line="133">Token based API authentication to support mobile application</li>
+<li data-md-line="134">Session based to support Admin Panel</li>
+</ul>
+</li>
+<li data-md-line="135">Pricing engine (multi-variable calculation and modelling)</li>
+<li data-md-line="136">Data normalisation and structured data layer</li>
+<li data-md-line="137">Pricing transparency and explainability mechanisms</li>
+<li data-md-line="138">
+<p data-md-line="138">Background job processing (for asynchronous operations and API coordination)</p>
+</li>
+<li data-md-line="140">
+<p data-md-line="140">Generation of PDF quotes</p>
+</li>
+<li data-md-line="141">
+<p data-md-line="141">External service utilisation &amp; interactions (<a href="#21-drafted-3rd-party-service-list">Draft provider list</a>)</p>
+<ul>
+<li data-md-line="142">External API aggregation and orchestration</li>
+<li data-md-line="143">Core external data integration foundations</li>
+<li data-md-line="144">
+<p data-md-line="144">External services providing data utilised in primarily for quotation formula:</p>
+<ul>
+<li data-md-line="146">Bunker / fuel pricing data<ul>
+<li data-md-line="147">Fuel cost to be used with ship particulars (fuel consumption), to establish cost of fuel per day on voyage</li>
+</ul>
+</li>
+<li data-md-line="148">Port data and restrictions<ul>
+<li data-md-line="149">Whether ports in route viable for product type, ship size</li>
+<li data-md-line="150">Port names/locations for autocomplete (may need to utilise separate geolocation service in combination with this)</li>
+</ul>
+</li>
+<li data-md-line="151">Port costs and tariffs<ul>
+<li data-md-line="152">Establish additional costs to voyage</li>
+</ul>
+</li>
+<li data-md-line="153">Distance tables and routing data<ul>
+<li data-md-line="154">Retrieving possible routes for voyage, as well as total distance for routes</li>
+</ul>
+</li>
+<li data-md-line="155">Vessel particulars data<ul>
+<li data-md-line="156">Establish fuel consumption, average speed, storage capacity, storage locations (covered, uncovered), ideal trip durations (long distance ships, short distance), suitability for route (can handle harsh seas, extreme weather etc)</li>
+</ul>
+</li>
+<li data-md-line="157">Market / hire rate data<ul>
+<li data-md-line="158">Cost of boat per day (used with boat average speed and voyage distance to get total hire cost)</li>
+</ul>
+</li>
+<li data-md-line="159">Cargo / commodity reference data<ul>
+<li data-md-line="160">Cargo density (how much can fit on a ship)</li>
+<li data-md-line="161">Conditions required for product to be transported</li>
+<li data-md-line="162">Regulations around transferring product</li>
+<li data-md-line="163">Autocompletion of types</li>
+</ul>
+</li>
+<li data-md-line="164">Weather and voyage risk data<ul>
+<li data-md-line="165">Whether voyage will be possible at all, whether route may need to be changed according to weather</li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-md-line="167">
+<p data-md-line="167">External communication services (Providers TBC):</p>
+<ul>
+<li data-md-line="169">WhatsApp Message conversation initiation</li>
+<li data-md-line="170">SMS outgoing communications</li>
+<li data-md-line="171">Email outgoing communications</li>
+<li data-md-line="172">Incoming communication routing tbc depending on direction of communication management</li>
+</ul>
+</li>
+<li data-md-line="174">
+<p data-md-line="174">Artificial intelligence services</p>
+<ul>
+<li data-md-line="176">Completions API (OpenAI Drafted)</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h5 data-md-line="329" id="administrative-panel">Administrative panel<a class="headerlink" href="#administrative-panel" title="Permanent link">&para;</a></h5>
+<ul>
+<li data-md-line="180">
+<p data-md-line="180">Authentication</p>
+<ul>
+<li data-md-line="181">Login</li>
+<li data-md-line="182">Logout</li>
+<li data-md-line="183">Reset Password</li>
+</ul>
+</li>
+<li data-md-line="185">
+<p data-md-line="185">Users</p>
+<ul>
+<li data-md-line="194">List view</li>
+<li data-md-line="191">Single view</li>
+</ul>
+</li>
+<li data-md-line="189">
+<p data-md-line="189">Companies</p>
+<ul>
+<li data-md-line="194">List view</li>
+<li data-md-line="191">Single view</li>
+</ul>
+</li>
+<li data-md-line="193">
+<p data-md-line="193">List quotes</p>
+<ul>
+<li data-md-line="194">List view</li>
+<li data-md-line="195">Single view<ul>
+<li data-md-line="196">User inputs</li>
+<li data-md-line="197">Quotation<ul>
+<li data-md-line="198">Cost breakdown</li>
+<li data-md-line="199">Options provided</li>
+</ul>
+</li>
+<li data-md-line="200">Activity log</li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-md-line="202">
+<p data-md-line="202">View &amp; respond to communications (To be explored, if communication platform management not a better option)</p>
+</li>
+</ul>
+<h5 data-md-line="204" id="mobile-application">Mobile Application<a class="headerlink" href="#mobile-application" title="Permanent link">&para;</a></h5>
+<ul>
+<li data-md-line="206">Architectural design foundations</li>
+<li data-md-line="207">Visual design/style foundations</li>
+<li data-md-line="208">Reusable component creation</li>
+<li data-md-line="209">Data management</li>
+<li data-md-line="210">Authentication (Register, Login, Logout, Reset Password)</li>
+<li data-md-line="211">Onboarding</li>
+<li data-md-line="212">API communication</li>
+<li data-md-line="213">Quote form interfaces</li>
+<li data-md-line="214">Form input autocompletions</li>
+<li data-md-line="215">AI recommendations display</li>
+<li data-md-line="216">Map<ul>
+<li data-md-line="217">Embedding of 3d map</li>
+<li data-md-line="218">Display route anotated on map</li>
+</ul>
+</li>
+<li data-md-line="219">Quotation display<ul>
+<li data-md-line="220">Structured data breakdown</li>
+<li data-md-line="221">Graphs to highlight cost categories, scenarios</li>
+</ul>
+</li>
+<li data-md-line="222">In app subscriptions</li>
+<li data-md-line="223">One time app purchase payment</li>
+</ul>
+<h5 data-md-line="226" id="deployments">Deployments<a class="headerlink" href="#deployments" title="Permanent link">&para;</a></h5>
+<ul>
+<li data-md-line="228">Automated deployment pipelines<ul>
+<li data-md-line="229">Application container building</li>
+<li data-md-line="230">Application container installation</li>
+</ul>
+</li>
+<li data-md-line="232">Assistance in creation of app store account</li>
+<li data-md-line="232">Assistance in creation of app store listing</li>
+<li data-md-line="233">Mobile application compiling and release creation</li>
+</ul>
+<hr />
+<h3 data-md-line="237" id="out-of-scope-mvp-1">Out of Scope (MVP-1)<a class="headerlink" href="#out-of-scope-mvp-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="239">Contract execution / booking system  </li>
+<li data-md-line="240">Advanced negotiation workflows</li>
+<li data-md-line="241">Full CRM system</li>
+<li data-md-line="242">KYC automation  </li>
+<li data-md-line="243">Advanced analytics / reporting  </li>
+<li data-md-line="244">Full automation of pricing optimisation  </li>
+</ul>
+<hr />
+<h2 data-md-line="248" id="8-core-concept-pricing-engine">8. Core Concept: Pricing Engine<a class="headerlink" href="#8-core-concept-pricing-engine" title="Permanent link">&para;</a></h2>
+<p data-md-line="250">At the core of the platform is a <strong>multi-variable pricing engine</strong>.</p>
+<p data-md-line="252">The system is intended to:</p>
+<ul>
+<li data-md-line="254">Aggregate data from multiple external APIs  </li>
+<li data-md-line="255">Normalise all inputs into consistent formats  </li>
+<li data-md-line="256">
+<p data-md-line="256">Calculate pricing based on key variables such as:</p>
+<ul>
+<li data-md-line="258">distance  </li>
+<li data-md-line="259">cargo type  </li>
+<li data-md-line="260">time (loading/discharge)  </li>
+<li data-md-line="261">fuel costs  </li>
+<li data-md-line="262">port costs  </li>
+</ul>
+</li>
+</ul>
+<p data-md-line="264">All calculations are expected to resolve into:</p>
+<blockquote data-md-line="266">
+<p data-md-line="266">Time (days) and Volume (tonnage)</p>
+</blockquote>
+<p data-md-line="268">The engine should support:</p>
+<ul>
+<li data-md-line="270">Base pricing estimates  </li>
+<li data-md-line="271">Alternative pricing scenarios to help reduce costs  </li>
+</ul>
+<p data-md-line="273">Initial implementation will prioritise:</p>
+<ul>
+<li data-md-line="275">Simplicity  </li>
+<li data-md-line="276">Speed  </li>
+<li data-md-line="277">Indicative accuracy over precision  </li>
+</ul>
+<p data-md-line="279">The pricing model is expected to evolve over time through data collection and feedback. This evolution is expected to be supported by retained historical data and feedback-driven refinement.</p>
+<p data-md-line="281">Initial outputs are expected to provide indicative pricing within a reasonable tolerance, sufficient to support early-stage decision making rather than final contractual pricing.</p>
+<p data-md-line="283"><strong>Commercial Layer (Post-Calculation)</strong></p>
+<p data-md-line="285">In addition to base pricing, the system will support a commercial adjustment layer, which may include:
+- Risk and contingency adjustments
+- Margin / markup considerations
+- Customer-specific pricing adjustments</p>
+<p data-md-line="290">This layer may be applied programmatically or through human oversight, and is expected to evolve over time.</p>
+<p data-md-line="292">Initial implementation may apply simplified or fixed adjustments, with increasing sophistication introduced in later phases.</p>
+<h2 data-md-line="294" id="81-pricing-governance-model">8.1 Pricing Governance Model<a class="headerlink" href="#81-pricing-governance-model" title="Permanent link">&para;</a></h2>
+<p data-md-line="296">The pricing system is composed of two distinct layers:</p>
+<p>Deterministic Pricing Layer
+- All base pricing calculations are rule-based and reproducible
+- Derived from structured inputs and external data sources
+- Fully auditable and version-controlled</p>
+<p>AI Augmentation Layer
+- Provides recommendations, explanations, and alternative scenarios
+- Does not modify deterministic outputs without explicit user awareness
+- All outputs must be explainable, with clear reasoning and input attribution</p>
+<p data-md-line="308">AI is used strictly as a decision-support tool and not as an autonomous pricing mechanism.  ￼</p>
+<hr />
+<h2 data-md-line="313" id="9-proposed-technical-direction-subject-to-validation">9. Proposed Technical Direction (Subject to Validation)<a class="headerlink" href="#9-proposed-technical-direction-subject-to-validation" title="Permanent link">&para;</a></h2>
+<p data-md-line="315">The following represents an initial technical direction and may evolve based on validation findings.</p>
+<h3 data-md-line="317" id="infrastructure">Infrastructure<a class="headerlink" href="#infrastructure" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="319">Serverless web server (e.g. Nginx)  </li>
+<li data-md-line="320">Serverless application containers  </li>
+<li data-md-line="321">Background job processing container  </li>
+<li data-md-line="322">Relational database service  </li>
+<li data-md-line="323">Cache management system  </li>
+</ul>
+<hr />
+<h3 data-md-line="327" id="backend">Backend<a class="headerlink" href="#backend" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="328">Internal API  </li>
+<li data-md-line="329">Administrative panel  </li>
+<li data-md-line="330">Compute functions  </li>
+</ul>
+<hr />
+<h3 data-md-line="334" id="data-management-microservice">Data Management Microservice<a class="headerlink" href="#data-management-microservice" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="335">Independent service to manage adding data to the data lake</li>
+</ul>
+<hr />
+<h3 data-md-line="339" id="data">Data<a class="headerlink" href="#data" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="340">Relational database (structured operational data)  </li>
+<li data-md-line="341">Object storage (data lake for raw and historical data)  </li>
+<li data-md-line="342">In-memory caching (performance optimisation)  </li>
+</ul>
+<hr />
+<h3 data-md-line="346" id="frontend">Frontend<a class="headerlink" href="#frontend" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="347">Mobile application (Expo / React Native – iOS first)  </li>
+<li data-md-line="348">State management library  </li>
+</ul>
+<hr />
+<h3 data-md-line="352" id="monitoring">Monitoring<a class="headerlink" href="#monitoring" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="353">Error monitoring platform  </li>
+<li data-md-line="354">Service uptime monitoring  </li>
+<li data-md-line="355">External API monitoring  </li>
+</ul>
+<hr />
+<h2 data-md-line="359" id="10-high-level-approach">10. High-Level Approach<a class="headerlink" href="#10-high-level-approach" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="361" id="architectural-principles">Architectural Principles<a class="headerlink" href="#architectural-principles" title="Permanent link">&para;</a></h3>
+<h4 data-md-line="363" id="test-driven-development-tdd">Test-Driven Development (TDD)<a class="headerlink" href="#test-driven-development-tdd" title="Permanent link">&para;</a></h4>
+<p data-md-line="364">Development is intended to follow a test-driven approach:</p>
+<ul>
+<li data-md-line="366">Define acceptance criteria before implementation  </li>
+<li data-md-line="367">Create unit tests prior to development  </li>
+<li data-md-line="368">Validate functionality against expected scenarios  </li>
+</ul>
+<p data-md-line="370">This supports robustness and reduces regression risk.</p>
+<hr />
+<h4 data-md-line="374" id="external-service-abstraction">External Service Abstraction<a class="headerlink" href="#external-service-abstraction" title="Permanent link">&para;</a></h4>
+<p data-md-line="375">Given reliance on multiple external APIs:</p>
+<ul>
+<li data-md-line="377">Integrations will be treated generically rather than platform-specific  </li>
+<li data-md-line="378">Interfaces and abstractions will be used to standardise interactions  </li>
+<li data-md-line="379">Providers can be replaced with minimal disruption  </li>
+</ul>
+<hr />
+<h4 data-md-line="383" id="data-normalisation">Data Normalisation<a class="headerlink" href="#data-normalisation" title="Permanent link">&para;</a></h4>
+<p data-md-line="384">All external data will be:</p>
+<ul>
+<li data-md-line="386">Transformed into a consistent internal structure  </li>
+<li data-md-line="387">Standardised in format and casing  </li>
+<li data-md-line="388">Processed via adapter layers  </li>
+</ul>
+<p data-md-line="390">This ensures predictable behaviour regardless of source.</p>
+<hr />
+<h4 data-md-line="394" id="performance-user-experience">Performance &amp; User Experience<a class="headerlink" href="#performance-user-experience" title="Permanent link">&para;</a></h4>
+<p data-md-line="395">All architectural decisions will prioritise:</p>
+<ul>
+<li data-md-line="397">Fast response times<br />
+  Where real-time aggregation is not feasible, the system may utilise pre-processing, caching, or asynchronous workflows to maintain a responsive user experience.</li>
+<li data-md-line="447">Minimal required user input  </li>
+<li data-md-line="400">A simple and responsive user experience  </li>
+</ul>
+<hr />
+<h4 data-md-line="404" id="asynchronous-processing">Asynchronous Processing<a class="headerlink" href="#asynchronous-processing" title="Permanent link">&para;</a></h4>
+<p data-md-line="405">Due to reliance on external services:</p>
+<ul>
+<li data-md-line="407">Background processing will be used for heavy or multi-step operations  </li>
+<li data-md-line="408">Retry and failure handling strategies will be implemented  </li>
+<li data-md-line="409">Caching may be used where appropriate to improve responsiveness  </li>
+</ul>
+<p data-md-line="411">The system will account for incomplete or unavailable data through fallback logic, default values, or partial estimations where appropriate.</p>
+<p data-md-line="413">The system must remain functional even when external data sources are unavailable.</p>
+<p data-md-line="415">This will be achieved through:
+-   Cached data
+-   Default assumptions
+-   Partial or degraded pricing outputs</p>
+<p data-md-line="420">The system should always return a usable estimate where possible.</p>
+<h4 data-md-line="422" id="user-input-defaulting-strategy">User Input &amp; Defaulting Strategy<a class="headerlink" href="#user-input-defaulting-strategy" title="Permanent link">&para;</a></h4>
+<p data-md-line="423">The system will prioritise minimal required user input to generate a quote.</p>
+<p data-md-line="425">Where inputs are missing or incomplete:
+- Sensible defaults will be applied
+- Assumptions will be clearly communicated to the user
+- Users may optionally refine inputs to improve accuracy</p>
+<p data-md-line="430">This approach balances speed and usability with pricing accuracy. </p>
+<h4 data-md-line="432" id="explainability-by-design">Explainability by Design<a class="headerlink" href="#explainability-by-design" title="Permanent link">&para;</a></h4>
+<p data-md-line="433">All pricing outputs must be explainable and transparent.</p>
+<p>This includes:
+- Clear breakdown of cost components
+- Identification of contributing data sources
+- Disclosure of assumptions and defaults</p>
+<p data-md-line="440">Explainability is a core system requirement and not an optional feature.</p>
+<hr />
+<h2 data-md-line="444" id="11-design-principles">11. Design Principles<a class="headerlink" href="#11-design-principles" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="446">Simplicity over complexity  </li>
+<li data-md-line="447">Minimal required user input  </li>
+<li data-md-line="448">Progressive disclosure of detail  </li>
+<li data-md-line="449">Fast feedback (instant results)  </li>
+<li data-md-line="450">Transparency in pricing  </li>
+<li data-md-line="451">Flexibility for future expansion  </li>
+<li data-md-line="452">User confidence in pricing outputs (qualitative feedback)</li>
+<li data-md-line="453">Trust through explainability</li>
+<li data-md-line="454">Speed over completeness (initially)</li>
+</ul>
+<hr />
+<h2 data-md-line="458" id="12-success-metrics">12. Success Metrics<a class="headerlink" href="#12-success-metrics" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="460">Quote generation completion rate  </li>
+<li data-md-line="461">Time to generate quote  </li>
+<li data-md-line="462">Lead conversion rate (quote to enquiry)  </li>
+<li data-md-line="463">Accuracy compared to real-world pricing  </li>
+<li data-md-line="464">User feedback on pricing usefulness and clarity  </li>
+<li data-md-line="465">Engagement via follow-up channels  </li>
+<li data-md-line="466">User feedback on quote accuracy (e.g. too high / too low signals)</li>
+<li data-md-line="467">Frequency of pricing adjustments based on feedback</li>
+<li data-md-line="518">Engagement with alternative pricing scenarios</li>
+</ul>
+<hr />
+<h2 data-md-line="472" id="13-assumptions">13. Assumptions<a class="headerlink" href="#13-assumptions" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="474">External APIs provide sufficient and reliable data  </li>
+<li data-md-line="475">Users can supply the minimum required inputs  </li>
+<li data-md-line="476">Default values can be used where data is incomplete  </li>
+<li data-md-line="477">Initial pricing can be indicative rather than exact  </li>
+<li data-md-line="478">Users prioritise simplicity over full configurability  </li>
+</ul>
+<hr />
+<h2 data-md-line="482" id="14-risks-unknowns">14. Risks &amp; Unknowns<a class="headerlink" href="#14-risks-unknowns" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="484">External API limitations (data quality, rate limits, cost, reliability)<br />
+  Multiple providers may be evaluated where possible to reduce dependency on any single external source.</li>
+<li data-md-line="486">Complexity of pricing normalisation  </li>
+<li data-md-line="487">Risk of inaccurate estimates affecting trust  </li>
+<li data-md-line="488">Performance challenges with multi-variable calculations  </li>
+<li data-md-line="489">User misunderstanding of indicative vs final pricing </li>
+<li data-md-line="490">Growth of stored data over time and associated storage cost considerations  </li>
+<li data-md-line="491">Complexity of organising and managing large volumes of structured and unstructured data  </li>
+<li>"Pricing results return in &lt; 1.5 seconds for standard routes (95<sup>th</sup> percentile)" - This might not be viable depending on speed of external API responses</li>
+<li data-md-line="493">Risk of over-reliance on default assumptions in early-stage pricing</li>
+<li data-md-line="494">Risk of misalignment between deterministic pricing outputs and real-world negotiated outcomes</li>
+</ul>
+<hr />
+<h2 data-md-line="498" id="15-feedback-learning-loop">15. Feedback &amp; Learning Loop<a class="headerlink" href="#15-feedback-learning-loop" title="Permanent link">&para;</a></h2>
+<p data-md-line="500">The platform is expected to improve over time through feedback:</p>
+<ul>
+<li data-md-line="502">User feedback on pricing accuracy  </li>
+<li data-md-line="503">Comparison against external or real-world quotes  </li>
+<li data-md-line="504">Internal review of discrepancies  </li>
+<li data-md-line="505">Incremental refinement of pricing logic  </li>
+</ul>
+<p data-md-line="507">Future iterations may introduce:</p>
+<ul>
+<li data-md-line="509">Data-driven optimisation  </li>
+<li data-md-line="510">Automated model adjustments  </li>
+<li data-md-line="511">Advanced analytics  </li>
+</ul>
+<p data-md-line="513"><strong>User Feedback Capture</strong></p>
+<p data-md-line="515">The system will capture structured feedback on pricing outputs, including:
+- User indication of pricing accuracy (e.g. too high / too low)
+- Optional qualitative feedback
+- Engagement with alternative pricing options</p>
+<p data-md-line="520">This feedback will be used to:
+- Refine pricing assumptions
+- Identify systematic inaccuracies
+- Improve future pricing models</p>
+<p data-md-line="525">Feedback collection will be designed to be lightweight and require minimal user effort. </p>
+<hr />
+<h2 data-md-line="529" id="16-key-areas-for-validation">16. Key Areas for Validation<a class="headerlink" href="#16-key-areas-for-validation" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="531">Ability of external APIs to provide required data  </li>
+<li data-md-line="532">Data consistency across providers  </li>
+<li data-md-line="533">API performance and rate limits  </li>
+<li data-md-line="534">Cost viability relative to expected margins  </li>
+<li data-md-line="535">Overall feasibility of generating reliable estimates</li>
+<li data-md-line="536">Feasibility of capturing and structuring data for future traceability and analysis</li>
+<li data-md-line="537">Structured data extraction from PDF's where data not available as structured data from API endpoints</li>
+</ul>
+<hr />
+<h2 data-md-line="541" id="17-validation-plan-poc">17. Validation Plan (POC)<a class="headerlink" href="#17-validation-plan-poc" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="543">Integrate a limited number of external APIs  </li>
+<li data-md-line="544">Generate test quotes using known scenarios  </li>
+<li data-md-line="545">Compare results against real-world benchmarks / existing software used for quotations</li>
+<li data-md-line="546">Gather feedback from initial users  </li>
+<li data-md-line="547">Validate:<ul>
+<li data-md-line="548">accuracy  </li>
+<li data-md-line="549">performance  </li>
+<li data-md-line="550">usability</li>
+<li data-md-line="551">interaction</li>
+</ul>
+</li>
+</ul>
+<p data-md-line="554">The POC will focus on validating both technical feasibility and the practical usefulness of generated pricing outputs.</p>
+<hr />
+<h2 data-md-line="558" id="18-early-foundational-decisions">18. Early Foundational Decisions<a class="headerlink" href="#18-early-foundational-decisions" title="Permanent link">&para;</a></h2>
+<p data-md-line="560">The following areas require early alignment due to long-term impact:</p>
+<ul>
+<li data-md-line="562">Data retention policies  </li>
+<li data-md-line="563">Data classification and importance  </li>
+<li data-md-line="564">Hosting strategy (region, compliance)  </li>
+<li data-md-line="565">Security considerations  </li>
+<li data-md-line="566">Extensibility for future integrations  </li>
+</ul>
+<h2 data-md-line="569" id="19-security-data-protection">19. Security &amp; Data Protection<a class="headerlink" href="#19-security-data-protection" title="Permanent link">&para;</a></h2>
+<p data-md-line="571">Suggested wording:</p>
+<p data-md-line="573">Security &amp; Data Protection</p>
+<p data-md-line="575">Security is a foundational consideration for the Spectrum platform, both to protect client and user data and to support trust in the platform’s outputs and communications.</p>
+<p data-md-line="577">Initial security direction includes:
+- Secure authentication and session management for all users
+- Passwords stored using strong one-way hashing algorithms and never stored in plain text
+- Role-based access controls to restrict access to data and administrative functionality
+- Encryption of sensitive data in transit and, where appropriate, at rest (fields/data categories other than password to be encrypted at rest will need to be provided)
+- Secure handling of personal and company information collected during onboarding, quotation, and communication flows
+- Audit logging of key user and administrative actions
+- Secure management of API credentials, tokens, and third-party service secrets
+- Principle of least privilege across infrastructure, services, and internal administration
+- Consideration for data retention, deletion, and privacy obligations in system design</p>
+<hr />
+<h2 data-md-line="590" id="20-data-strategy-retention">20. Data Strategy &amp; Retention<a class="headerlink" href="#20-data-strategy-retention" title="Permanent link">&para;</a></h2>
+<p data-md-line="592">The system will be designed to support structured data retention, traceability, and future analytical capabilities, without requiring full implementation of all components within MVP-1.</p>
+<p data-md-line="594">Key principles:</p>
+<p data-md-line="596"><strong>Foundations for Data Retention</strong></p>
+<ul>
+<li data-md-line="598">System designed to enable storage of key inputs and outputs involved in pricing calculations</li>
+<li data-md-line="599">Includes consideration for external API responses, transformed datasets, and generated quotations</li>
+</ul>
+<p data-md-line="601"><strong>Traceability &amp; Auditability</strong></p>
+<ul>
+<li data-md-line="603">Ability to trace pricing outputs back to contributing inputs and logic</li>
+<li data-md-line="604">Supports review, validation, and comparison of historical quotes</li>
+</ul>
+<p data-md-line="606"><strong>Extensible Data Architecture</strong></p>
+<ul>
+<li data-md-line="608">Data structures designed to support future versioning of pricing logic, formulas, and datasets</li>
+<li data-md-line="609">Avoidance of tightly coupled or non-replayable calculations</li>
+</ul>
+<p data-md-line="611"><strong>Data Importance &amp; Classification</strong></p>
+<ul>
+<li data-md-line="613">Categorisation of data based on importance and usage</li>
+<li data-md-line="614">Enables future retention policies, storage strategies, and cost management</li>
+</ul>
+<p data-md-line="616"><strong>Data Lake Readiness</strong></p>
+<ul>
+<li data-md-line="618">Architecture designed to support introduction of a data lake for raw and historical data</li>
+<li data-md-line="619">Initial implementation may include selective storage of high-value datasets rather than full ingestion of all available data.</li>
+</ul>
+<h2 data-md-line="621" id="21-supporting-informationresources-required">21. Supporting information/resources required<a class="headerlink" href="#21-supporting-informationresources-required" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="623">External API's<ul>
+<li data-md-line="624">Developer Login</li>
+<li data-md-line="625">API Key</li>
+<li data-md-line="626">Documentation</li>
+<li data-md-line="627">Postman collection (not necessity but helpful)</li>
+<li data-md-line="628">Preferences of which services (already provided)</li>
+<li data-md-line="629">Terms of service to ensure use case does not breach</li>
+</ul>
+</li>
+<li data-md-line="630">Existing quotation process<ul>
+<li data-md-line="631">Existing reference resources</li>
+<li data-md-line="632">Access to existing software</li>
+<li data-md-line="633">Any other relevant documentation not already provided</li>
+</ul>
+</li>
+<li data-md-line="634">Infrastructure<ul>
+<li data-md-line="635">Countries we are to target (regulations and serving locations)</li>
+<li data-md-line="636">Login for cloud provider of choice</li>
+</ul>
+</li>
+<li data-md-line="637">App deployment<ul>
+<li data-md-line="638">Apple Appstoreconnect account login for project</li>
+</ul>
+</li>
+<li data-md-line="639">Quotation<ul>
+<li data-md-line="640">Any draft formulas</li>
+</ul>
+</li>
+<li data-md-line="641">Data<ul>
+<li data-md-line="642">Data importance labeling</li>
+<li data-md-line="643">Retention periods</li>
+</ul>
+</li>
+</ul>
+<h2 data-md-line="646" id="22-drafted-3rd-party-service-list">22. Drafted 3<sup>rd</sup> party service list<a class="headerlink" href="#22-drafted-3rd-party-service-list" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="648">Distance / Routing - Netpas</li>
+<li data-md-line="649">Bunkers/Fuel - Tideform</li>
+<li data-md-line="650">Vessel Data - Lloyds / Baltic 99</li>
+<li data-md-line="651">Vessel Hire - Baltic Exchange / AXS Marine</li>
+<li data-md-line="652">Weather - Coach</li>
+<li data-md-line="653">Port costs - HarborLab</li>
+<li data-md-line="654">Maps - Google 3D maps</li>
+<li data-md-line="655">AI - OpenAI</li>
+<li data-md-line="656">Communications - Whatsapp API / Twilio / Zoho CRM</li>
+<li data-md-line="657">Document signing - Docusign</li>
+</ul>
+<hr />
+<h2 data-md-line="662" id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link">&para;</a></h2>
+<p data-md-line="664"><strong>MVP (Minimum Viable Product)</strong><br />
+The initial version of the product containing only core functionality required for validation.</p>
+<p data-md-line="667"><strong>POC (Proof of Concept)</strong><br />
+A limited implementation used to validate feasibility and assumptions.</p>
+<p data-md-line="670"><strong>API (Application Programming Interface)</strong><br />
+A service that allows the system to retrieve or send data to external platforms.</p>
+<p data-md-line="673"><strong>Deterministic Pricing</strong><br />
+A pricing approach based on fixed, rule-based calculations that produce consistent outputs for identical inputs.</p>
+<p data-md-line="676"><strong>AI (Artificial Intelligence)</strong><br />
+Technology used to provide recommendations, explanations, or insights without altering deterministic calculations.</p>
+<p data-md-line="679"><strong>Data Lake</strong><br />
+A storage system for raw and structured data used for analysis and future processing.</p>
+<hr />
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="March 24, 2026 15:26:53 UTC">March 24, 2026</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.instant", "navigation.expand", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+        <script src="../../js/print-site.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+      
+        <script src="../../assets/js/mermaid-enhancements.js"></script>
+      
+        <script src="../../assets/js/comment-engine.js"></script>
+      
+        <script src="../../assets/js/print-site-export.js"></script>
+      
+    
+  </body>
+</html>
