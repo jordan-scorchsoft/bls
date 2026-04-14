@@ -42,8 +42,6 @@ nav:
   - Home: index.md
   - Intent POC: intent-poc/summary.md
   - Tech Stack Comparison: intent-poc/tech-stack-comparison.md
-  # - Tech Stack Comparison V2: intent-poc/tech-stack-comparison-v2.md
-  # - Tech Stack Comparison V3: intent-poc/tech-stack-comparison-v3.md
   # - Specification:
       # - Acceptance Criteria: specification/acceptance-criteria/acceptance-criteria.md
       # - Architecture: specification/architecture/system-overview.md
