@@ -24,18 +24,18 @@ Minimum Viable Product (MVP-1)
 
 ## 2. Product Intent
 
-The Spectrum platform is intended to provide a **simple, user-friendly solution** for estimating bulk freight costs.
+The Spectrum platform is intended to provide a **pricing intelligence and decision-support platform** primarily for commercial users (traders, operators, brokers) in assisting and facilitating the estimation process of bulk freight costs.
 
 The platform aims to:
 
-- Simplify complex freight pricing for non-experts  
+- Provide speed, transparency, and decision support for commercially experienced users  
 - Provide transparency into how pricing is constructed  
 - Offer alternative options to reduce costs  
-- Act as a lead generation and engagement tool  
+- Initiate commercial engagement and transaction flow (e.g. Request Firm Offer)  
 
 This is not just a quotation tool, but a **pricing intelligence platform** designed to replace fragmented, manual, and opaque processes with a unified experience.
 
-While MVP-1 focuses on pricing, Spectrum is intended as the entry point into a broader chartering lifecycle platform, which will expand to include booking, contract management, and voyage execution in future phases.
+While MVP-1 focuses on pricing, Spectrum is intended as the entry point into a broader chartering lifecycle platform, as outlined in the SRS roadmap, which will expand to include booking, contract management, voyage execution, and other services per the roadmap in the SRS requirements in future phases.
 
 ---
 
@@ -55,10 +55,13 @@ While MVP-1 focuses on pricing, Spectrum is intended as the entry point into a b
 
 A simple, intuitive platform that enables users to:
 
-- Input minimal shipment details  
-- Receive an instant price estimate  
+- Input shipment details  
+- Receive an instant price estimate with contextual pricing output, including:
+    - Market range / benchmark comparison
+    - Positioning vs market (low / mid / high)
+    - Confidence level
 - Understand how pricing is constructed  
-- Explore options to reduce costs  
+- Access alternative pricing opinions, that explore options to reduce costs  
 - Receive a structured quote (PDF via email or WhatsApp)  
 - Initiate communication with the client  
 
@@ -66,23 +69,47 @@ The platform should serve both as a **pricing tool** and a **lead generation cha
 
 All pricing outputs are indicative and intended to support early-stage decision making. They are not binding commercial offers and may be subject to change based on contractual terms, market conditions, and further validation.
 
+**Indicative Pricing vs Firm Offer**
+
+All pricing generated in MVP-1 is indicative and intended for decision support. Users may request a **Firm Offer**, which represents:
+
+- A validated commercial proposal  
+- Subject to vetting, terms, and availability  
+
+The system should clearly communicate this distinction in both UI and outputs.
+
 ---
 
 ## 5. User Journey (MVP-1)
 
 1. User accesses the application  
-2. User inputs key shipment data (minimal required fields)  
+2. User inputs key shipment data (required fields). User has option to input accessorial options.  
 3. System generates an instant price estimate  
 4. User receives:
     - Price estimate  
     - Cost breakdown  
     - Alternative pricing scenarios  
-5. Quote is delivered via email or WhatsApp (PDF format)  
+5. Full freight indication is delivered via email or WhatsApp (PDF format) with pricing alternatives and price breakdown.  
 6. User may:
-    - Accept  
-    - Ignore  
+    - Request Firm Offer (primary action — transition from indication to execution)
+    - Save Quote
+    - Share (e.g. WhatsApp / PDF)
     - Provide feedback  
     - Initiate conversation  
+    - Ignore  
+
+**Quote Lifecycle (MVP-1)**
+
+Each quote progresses through defined states:
+
+- Draft (input stage)
+- Generated (pricing output created)
+- Shared (sent via WhatsApp / PDF)
+- Feedback Received (optional)
+- Firm Offer Requested (user initiated)
+- Closed / Expired
+
+This lifecycle supports tracking, auditability, and future workflow expansion.
 
 ---
 
@@ -105,16 +132,30 @@ All users share a common goal:
 ### Product Scope (MVP-1)
 
 - Quotation tool interface  
-- Instant pricing engine  
+- Instant pricing engine, with alternative and accessorial pricing options  
 - PDF quote generation  
 - Email / WhatsApp delivery  
 - Basic lead capture  
+- Request Firm Offer (conversion action) — primary commercial action, even if initially routed via WhatsApp / manual handling  
+
+**Records / Tracking (Light CRM Foundations)**
+
+For MVP-1, a lightweight internal record and tracking capability is required, without implementing a full CRM system. The purpose is to allow internal users to review and manage commercial activity generated through the platform.
+
+Minimum requirements:
+
+- Customers / companies
+- Quotes and quote status
+- Message history (email / WhatsApp)
+- Documents and key structured data points
+
+This should live within the main application stack (e.g. relational database + file/object storage) and be accessible through a simple admin/internal review interface for search, filtering, and review.
 
 ---
 
 ### Technical Scope (MVP-1)
 
-Implementation within MVP-1 will prioritise core functionality, with advanced capabilities introduced incrementally where they provide clear value.
+Implementation within MVP-1 will prioritise core functionality, with advanced capabilities introduced incrementally where they provide clear value. The MVP-1 scope is intentionally limited to core pricing functionality, with future modules and capabilities aligned to the broader roadmap defined in the SRS.
 
 #### Coverage
 
@@ -137,7 +178,7 @@ Implementation within MVP-1 will prioritise core functionality, with advanced ca
 - Pricing transparency and explainability mechanisms
 - Background job processing (for asynchronous operations and API coordination)
 
-- Generation of PDF quotes
+- Generation of PDF quotes with full terms and conditions, alternative pricing, accessorial add-ons (if any), theme of transparency
 - External service utilisation & interactions ([Draft provider list](#21-drafted-3rd-party-service-list))
     - External API aggregation and orchestration
     - Core external data integration foundations
@@ -163,6 +204,9 @@ Implementation within MVP-1 will prioritise core functionality, with advanced ca
             - Autocompletion of types
         - Weather and voyage risk data
             - Whether voyage will be possible at all, whether route may need to be changed according to weather
+        - Risk premiums
+        - Mark-ups
+        - Other associated voyage costs (TBC)
 
     - External communication services (Providers TBC):
 
@@ -190,21 +234,41 @@ Implementation within MVP-1 will prioritise core functionality, with advanced ca
     - List view
     - Single view
 
+- Reference data management (TBC)
+    - List of cargoes
+    - List of load and discharge ports
+
 - List quotes
     - List view
     - Single view
         - User inputs
         - Quotation
-            - Cost breakdown
+            - Detailed cost breakdown and sources used (to support review of indications before offering firm — human in the loop)
+            - Route displayed on a map
             - Options provided
         - Activity log
+
+- Internal Pricing Review / Audit View
+
+    Each generated quote must have an internal review record available for administrative and pricing oversight purposes.
+
+    Minimum internal review record should include:
+
+    - Full deterministic calculation / cost breakdown
+    - All inputs and assumptions used
+    - Data source attribution (API / manual / defaulted)
+    - Timestamps and internal notes
+
+    This internal view supports pricing validation, dispute review, commercial oversight, future model refinement, and auditability/explainability. This review capability is internal-facing and does not need to be exposed to end users in MVP-1.
 
 - View & respond to communications (To be explored, if communication platform management not a better option)
 
 ##### Mobile Application
 
+MVP-1 is intended to be a production-ready mobile application suitable for deployment via the Apple App Store, enabling real users to generate pricing outputs and initiate commercial engagement.
+
 - Architectural design foundations
-- Visual design/style foundations
+- Visual design/style foundations (graphics are a key focus)
 - Reusable component creation
 - Data management
 - Authentication (Register, Login, Logout, Reset Password)
@@ -221,6 +285,18 @@ Implementation within MVP-1 will prioritise core functionality, with advanced ca
     - Graphs to highlight cost categories, scenarios
 - In app subscriptions
 - One time app purchase payment
+- Light in-app notification capability for system messages and announcements (e.g. "New features coming soon", "Check this out"). Implemented as a simple banner or message on login/dashboard — full notification system not required for MVP-1.
+
+**Product Behaviour Rules (MVP-1)**
+
+To ensure consistent system behaviour and avoid ambiguity during development:
+
+- A quote reference is generated only when a pricing output is produced (not when a user starts input)
+- Each regenerated quote (after material changes) creates a new quote instance
+- Users may revisit previously generated quotes via quote history
+- Quotes may be saved automatically and/or manually for later reference
+- User actions (save, share, request offer, feedback) must be tracked
+- Communication (e.g. WhatsApp initiation) is triggered only after explicit user action
 
 
 ##### Deployments
@@ -251,7 +327,7 @@ At the core of the platform is a **multi-variable pricing engine**.
 
 The system is intended to:
 
-- Aggregate data from multiple external APIs  
+- Aggregate data from multiple external APIs, and PDF documents, Excel spreadsheets for tariffs and other voyage costs / mark-up etc.  
 - Normalise all inputs into consistent formats  
 - Calculate pricing based on key variables such as:
 
@@ -260,10 +336,11 @@ The system is intended to:
     - time (loading/discharge)  
     - fuel costs  
     - port costs  
+    - other voyage costs, risk premium, mark-up  
 
 All calculations are expected to resolve into:
 
-> Time (days) and Volume (tonnage)
+> Time (days) and Volume (tonnage), and dollar per revenue ton, or lumpsum costs, or a percentage of a variable
 
 The engine should support:
 
@@ -274,7 +351,7 @@ Initial implementation will prioritise:
 
 - Simplicity  
 - Speed  
-- Indicative accuracy over precision  
+- Commercially useful accuracy over precision  
 
 The pricing model is expected to evolve over time through data collection and feedback. This evolution is expected to be supported by retained historical data and feedback-driven refinement.
 
@@ -424,7 +501,7 @@ The system will prioritise minimal required user input to generate a quote.
 
 Where inputs are missing or incomplete:
 - Sensible defaults will be applied
-- Assumptions will be clearly communicated to the user
+- All defaults and assumptions must be clearly communicated to the user
 - Users may optionally refine inputs to improve accuracy
 
 This approach balances speed and usability with pricing accuracy. 
@@ -436,6 +513,9 @@ This includes:
 - Clear breakdown of cost components
 - Identification of contributing data sources
 - Disclosure of assumptions and defaults
+- Market benchmark comparison
+- Pricing position vs market
+- Confidence level
 
 Explainability is a core system requirement and not an optional feature.
 
@@ -452,20 +532,144 @@ Explainability is a core system requirement and not an optional feature.
 - User confidence in pricing outputs (qualitative feedback)
 -	Trust through explainability
 -	Speed over completeness (initially)
+- Clear next actions (e.g. Request Firm Offer)
+
+### 11.1 UX / Interaction Principles (MVP-1)
+
+The UX for MVP-1 should prioritise clarity, speed, and commercial action, ensuring the product functions not just as a pricing tool, but as a decision-support and engagement platform.
+
+**Core User Flow**
+
+The primary user journey should follow a clear and consistent structure:
+
+> Input → Generate Quote → Review → Action
+
+**Action Hierarchy (Critical)**
+
+The interface should guide users toward the intended commercial outcome.
+
+- **Primary Action:** Request Firm Offer (transition from indication → execution)
+- **Secondary Actions:** Save Quote, Share (e.g. WhatsApp / PDF)
+- **Tertiary Actions:** Provide Feedback
+
+All screens should reinforce this hierarchy visually and functionally.
+
+**Save, History & Return**
+
+Users must be able to:
+
+- Save quotes (automatically and/or manually)
+- Access a basic quote history
+- Revisit and compare previous quotes
+
+This supports real-world usage where users evaluate multiple scenarios before acting.
+
+**Navigation Behaviour**
+
+- Back (←) = return to previous step
+- Close (✕) = exit flow
+- User inputs should be preserved where possible
+
+**Progressive Input Design**
+
+The input process should be structured in steps rather than a single long form.
+
+**Trust & Output Design**
+
+The quote output must communicate not just a price, but confidence and context. In addition to pricing, the UI should support:
+
+- Market comparison / reference points
+- Price positioning (e.g. low / mid / high vs market)
+- Confidence indicators
+- Clear assumptions and disclaimers
+
+**Feedback (Structured, Optional)**
+
+Feedback should be simple, structured, and optional. Recommended format:
+
+- Price perception: Too Low / About Right / Too High
+- Actionability: Yes / Maybe / No
+
+**System Feedback (Loading / Processing States)**
+
+System states should reinforce speed and reliability. Example:
+
+- "Generating your quote…"
+- "Analysing routes and market data…"
+
+**Design Philosophy**
+
+- Clarity over complexity
+- Speed over perfection
+- Action over exploration
+- Trust over automation
+
+### 11.2 UI / Visual Design Principles (MVP-1)
+
+The UI should reflect a modern, professional, and high-trust commercial platform, aligned with the expectations of chartering, trading, and logistics professionals. The goal is not visual complexity, but clarity, confidence, and usability.
+
+**Visual Tone**
+
+The interface should feel clean, minimal, professional (not playful or consumer-like), data-focused, and high-trust (financial / trading environment).
+
+**Information Hierarchy**
+
+Screens should clearly prioritise:
+
+- Primary output (price / key result)
+- Supporting context (market, breakdown, assumptions)
+- Actions (Request Firm Offer, Save, Share)
+
+Users should immediately understand: "What is the number?" and "What should I do next?"
+
+**Component Consistency**
+
+Use consistent UI patterns across the app: buttons (primary / secondary clearly differentiated), input fields (standardised layout and labelling), cards / sections for grouping information, icons used sparingly and consistently. Consistency is more important than creativity.
+
+**Data Presentation**
+
+Pricing and data should be easy to scan, clearly structured, and visually separated (sections, spacing, grouping).
+
+**Typography & Readability**
+
+Numbers (pricing) should be prominent and easy to identify.
+
+**Use of Colour**
+
+Colour should be functional, not decorative. Examples: highlight primary actions, indicate status (e.g. alerts, changes), support market positioning (e.g. low / mid / high).
+
+**Responsive & Mobile-First Design**
+
+The UI should be designed with mobile-first considerations.
+
+**Loading & System States**
+
+Visual feedback should be clear and minimal.
+
+**Design Philosophy**
+
+- Professional over flashy
+- Clarity over density
+- Confidence over complexity
 
 ---
 
 ## 12. Success Metrics
 
-- Quote generation completion rate  
-- Time to generate quote  
-- Lead conversion rate (quote to enquiry)  
-- Accuracy compared to real-world pricing  
-- User feedback on pricing usefulness and clarity  
-- Engagement via follow-up channels  
-- User feedback on quote accuracy (e.g. too high / too low signals)
+- Quote generation completion rate
+- Time to generate quote
+- Quote to firm-offer request conversion rate
+- Quote-to-engagement rate (e.g. user initiates follow-up action such as WhatsApp or request for further discussion)
+- Accuracy compared to real-world pricing (where available)
+- User feedback on pricing accuracy (e.g. too high / about right / too low)
+- User feedback on pricing clarity and usefulness
+- Engagement via follow-up channels
 - Frequency of pricing adjustments based on feedback
 - Engagement with alternative pricing scenarios
+- Repeat usage (users generating multiple quotes over time)
+- Tracking and naming data properly (Ontology ready) - TBC as to how this will be measured as a metric
+- Dashboard working (Verbose definition to be defined)
+- CRM-light working (Verbose definition to be defined)
 
 ---
 
@@ -564,6 +768,7 @@ The following areas require early alignment due to long-term impact:
 - Hosting strategy (region, compliance)  
 - Security considerations  
 - Extensibility for future integrations  
+- Architectural and data design decisions should consider alignment with the broader SRS roadmap to support future expansion into execution, operations, and advanced services.
 
 
 ## 19. Security & Data Protection
@@ -584,6 +789,7 @@ Initial security direction includes:
 - Secure management of API credentials, tokens, and third-party service secrets
 - Principle of least privilege across infrastructure, services, and internal administration
 - Consideration for data retention, deletion, and privacy obligations in system design
+- Provision for privacy notice, proprietary warnings, terms of service acceptance, data handling disclosures and other regulatory requirements (wording to remain open for legal input/refinement and changes)
 
 ---
 
@@ -591,12 +797,22 @@ Initial security direction includes:
 
 The system will be designed to support structured data retention, traceability, and future analytical capabilities, without requiring full implementation of all components within MVP-1.
 
+This section begins to formalise the data architecture (structure) and strategy for the platform. Data format should be **Ontology ready**, and records must be retained in a structured way to support future analytical, model refinement, and cross-reference use cases.
+
 Key principles:
 
 **Foundations for Data Retention**
 
 - System designed to enable storage of key inputs and outputs involved in pricing calculations
 - Includes consideration for external API responses, transformed datasets, and generated quotations
+- Explicit capture of:
+    - User inputs
+    - Pricing outputs
+    - Assumptions used
+    - User actions (save, share, request offer)
+    - Feedback signals
+
+This is critical for future pricing refinement and analytics.
 
 **Traceability & Auditability**
 
@@ -617,6 +833,27 @@ Key principles:
 
 - Architecture designed to support introduction of a data lake for raw and historical data
 - Initial implementation may include selective storage of high-value datasets rather than full ingestion of all available data.
+
+**Data Ownership & Proprietary Value**
+
+All data generated through the platform, including:
+
+- User inputs
+- Pricing outputs
+- Assumptions
+- User behaviour and feedback
+
+should be treated as proprietary platform data. This data will form the foundation for pricing model refinement, analytics, and future competitive advantage. System design should ensure this data is structured, retained appropriately, and accessible for analysis.
+
+**Pricing Variance Tracking (Future)**
+
+Over time, the platform should support tracking of pricing performance by comparing:
+
+- Budget / indicative quote values
+- Actual executed freight rates
+- Variance between estimated and realised outcomes
+
+This will enable continuous pricing model refinement, performance benchmarking, and improved user trust and transparency. Not required for MVP-1, but should be considered in data structure and architecture design from the outset.
 
 ## 21. Supporting information/resources required
 
@@ -662,21 +899,21 @@ Key principles:
 ## Definitions
 
 **MVP (Minimum Viable Product)**  
-The initial version of the product containing only core functionality required for validation.
+The first production-ready version of the application, containing core functionality required to generate and deliver pricing outputs (indications), validate user adoption, and support real-world commercial engagement.
 
 **POC (Proof of Concept)**  
-A limited implementation used to validate feasibility and assumptions.
+A limited implementation used to validate technical feasibility, core assumptions, and key components prior to full MVP development.
 
 **API (Application Programming Interface)**  
-A service that allows the system to retrieve or send data to external platforms.
+A structured interface that enables the system to retrieve and exchange data with external services or platforms.
 
 **Deterministic Pricing**  
-A pricing approach based on fixed, rule-based calculations that produce consistent outputs for identical inputs.
+A rule-based pricing approach where outputs are calculated using defined inputs, formulas, and assumptions, producing consistent and explainable results for identical inputs.
 
 **AI (Artificial Intelligence)**  
 Technology used to provide recommendations, explanations, or insights without altering deterministic calculations.
 
 **Data Lake**  
-A storage system for raw and structured data used for analysis and future processing.
+A centralised storage system for raw and structured data, used for analysis, model improvement, and future platform capabilities.
 
 ---
