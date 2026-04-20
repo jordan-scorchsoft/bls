@@ -40,7 +40,9 @@ theme:
 # ─── Navigation ───────────────────────────────────────────────────────────────
 nav:
   - Home: index.md
-  - Intent POC: intent-poc/summary.md
+  - Intent POC V1: intent-poc/summary-v1.md
+  - Intent POC V2: intent-poc/summary-v2.md
+  - Intent POC V3: intent-poc/summary.md
   - Tech Stack Comparison: intent-poc/tech-stack-comparison.md
   # - Specification:
       # - Acceptance Criteria: specification/acceptance-criteria/acceptance-criteria.md

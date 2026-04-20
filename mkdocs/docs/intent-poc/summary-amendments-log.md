@@ -625,6 +625,14 @@ This document records every feedback comment applied to `summary.md`, showing th
 
 ---
 
+### A38. Structured cost categories (supersedes A15 / A23)
+
+**Context:** Jordan queried the vague "other associated costs" wording. Client (RRP) clarified that these sit within structured categories, not a catch-all: Voyage Base Costs, Voyage Risk & Adjustment Layer, Other Associated Voyage Costs (insurance, CEV, ILOHC, ballast bonus, emissions, freight tax, despatch), Commercial Layer, and Optional / Accessorials. Data sources are a mix of APIs, internal datasets, and spreadsheets including `C-9Tariff2019.xls` (yellow tabs) for breakbulk.
+
+**Change:** Replaced the earlier vague bullets from A15 and A23 with the structured category list. Full list now lives in §8 (Pricing Engine) only; §7 (Technical Scope) carries a cross-reference to avoid duplication.
+
+---
+
 ## Items Deferred to Discussion Doc
 
 The following comments have not been applied to `summary.md` directly and instead live in [`summary-open-items.md`](summary-open-items.md). Each is listed with the reason it was deferred.
@@ -634,11 +642,9 @@ The following comments have not been applied to `summary.md` directly and instea
 | D1 | ~178 | Admin Panel is for RatePort access only | Needs confirmation of internal-only scope and future expansion plan |
 | D2 | ~202 | WhatsApp / comms provider choice | Build-affecting decision — which platform (Twilio, Zoho, direct WhatsApp API) before wording can be finalised |
 | D3 | ~215 / ~308 | AI scope and governance (Jordan to review) | Explicit request to discuss AI use-cases and draft governance wording jointly |
-| D4 | ~244 | "Full automation of pricing optimisation" definition | Comment explicitly says "we need to define this better" |
 | D5 | ~290 | Commercial layer — programmatic vs human application | Comment asks to "clarify this a bit more" — needs policy decision |
 | D6 | ~315 | Snowflake wording | Requires Jordan/Scorchsoft to supply intended role and fit alongside existing data architecture |
 | D7 | 486 / 488 | Risk examples (normalisation, multi-variable performance) | Examples need to be provided by domain team |
-| D8 | ~478 | "Full configurability" meaning | Comment asks what this means — needs rewording decision |
 | D9 | ~529 | Key Areas for Validation review | Comment says "let's review this on the call" |
 | D10 | ~537 | PDF structured data extraction | Comment says "let's review and clarify if needed" |
 | D11 | ~621 | Product rules clarification (partially addressed) | "Can users edit quotes after generation?" remains open |

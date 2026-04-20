@@ -62,6 +62,7 @@ A simple, intuitive platform that enables users to:
     - Confidence level
 - Understand how pricing is constructed  
 - Access alternative pricing opinions, that explore options to reduce costs  
+- Accessorial pricing options — such as cargo insurance, brokerage commissions, part cargo option, Rightship ratings (min 3 star), vessel flag requirements, laycan 7 days (shipping window) etc.  
 - Receive a structured quote (PDF via email or WhatsApp)  
 - Initiate communication with the client  
 
@@ -179,7 +180,7 @@ Implementation within MVP-1 will prioritise core functionality, with advanced ca
 - Background job processing (for asynchronous operations and API coordination)
 
 - Generation of PDF quotes with full terms and conditions, alternative pricing, accessorial add-ons (if any), theme of transparency
-- External service utilisation & interactions ([Draft provider list](#21-drafted-3rd-party-service-list))
+- External service utilisation & interactions ([Draft provider list](#22-drafted-3rd-party-service-list))
     - External API aggregation and orchestration
     - Core external data integration foundations
     - External services providing data utilised in primarily for quotation formula:
@@ -204,22 +205,30 @@ Implementation within MVP-1 will prioritise core functionality, with advanced ca
             - Autocompletion of types
         - Weather and voyage risk data
             - Whether voyage will be possible at all, whether route may need to be changed according to weather
-        - Risk premiums
-        - Mark-ups
-        - Other associated voyage costs (TBC)
 
-    - External communication services (Providers TBC):
+        External data above feeds into the structured cost categories defined in Section 8 (Pricing Engine). Data sources are a mix of external APIs, internal structured datasets, and spreadsheet-based inputs — including the provided tariff examples for breakbulk quotes.
 
-        - WhatsApp Message conversation initiation
-        - SMS outgoing communications
-        - Email outgoing communications
-        - Incoming communication routing tbc depending on direction of communication management
+    - External communication services:
+
+        - WhatsApp messaging (primary commercial communication channel)
+        - Email (account, password, system communications)
+        - SMS (lightweight backup for users without WhatsApp)
+        - Incoming communication routing (approach dependent on provider)
+
+        **Provider direction (subject to R&D validation):**
+
+        Two options are being explored:
+
+        - **Twilio** — more flexible, supports WhatsApp + SMS + Email via unified API. Requires custom admin interface for message management. Higher build effort but greater long-term control and extensibility.
+        - **Zoho** — faster to implement, provides built-in CRM-like inbox and contact management. Less custom build but more constrained in flexibility and customisation.
+
+        Final provider selection to be confirmed during R&D based on simplest MVP implementation with clean admin handling.
 
     - Artificial intelligence services
 
         - Completions API (OpenAI Drafted)
 
-##### Administrative panel
+##### Administrative panel (For RatePort Staff & Administrators)
 
 - Authentication
     - Login
@@ -234,9 +243,10 @@ Implementation within MVP-1 will prioritise core functionality, with advanced ca
     - List view
     - Single view
 
-- Reference data management (TBC)
-    - List of cargoes
-    - List of load and discharge ports
+- Reference data management
+    - Ports — reviewable reference lists with internal update capability
+    - Cargoes — internal ability to add, update, and maintain plug values and structured assumptions (e.g. stow factors, IMDG code)
+    - Breakbulk tariff / plug data — editable internally
 
 - List quotes
     - List view
@@ -292,9 +302,11 @@ MVP-1 is intended to be a production-ready mobile application suitable for deplo
 To ensure consistent system behaviour and avoid ambiguity during development:
 
 - A quote reference is generated only when a pricing output is produced (not when a user starts input)
-- Each regenerated quote (after material changes) creates a new quote instance
-- Users may revisit previously generated quotes via quote history
+- Each regenerated quote (after material changes) creates a new quote instance with clear linkage to the original. Prior quote data must not be overwritten without an audit trail.
+- Users may revisit previously generated quotes via quote history and use previous quotes as templates for new quotes
 - Quotes may be saved automatically and/or manually for later reference
+- Quote versioning approach (versioned updates vs new linked instances) to be confirmed during R&D, with traceability as the guiding principle
+- Quote expiry / validity logic should be defined (affects pricing logs, auditability, and future subscription model)
 - User actions (save, share, request offer, feedback) must be tracked
 - Communication (e.g. WhatsApp initiation) is triggered only after explicit user action
 
@@ -317,7 +329,7 @@ To ensure consistent system behaviour and avoid ambiguity during development:
 - Full CRM system
 - KYC automation  
 - Advanced analytics / reporting  
-- Full automation of pricing optimisation  
+- Full automation of pricing optimisation (Automatic changes of pricing algorithms, data sources, this to begin with will be fixed algorithms and data sources (changeable but not by itself))
 
 ---
 
@@ -325,18 +337,27 @@ To ensure consistent system behaviour and avoid ambiguity during development:
 
 At the core of the platform is a **multi-variable pricing engine**.
 
+The system must support multiple cargo handling logic types, including:
+
+- **Bulk cargo** — tonnage-based pricing
+- **Breakbulk / project cargo** — dimension-based inputs, which may include:
+    - Revenue tons
+    - Heaviest lift
+    - Dimensions (L/W/H)
+
+Pricing logic must accommodate both volume-based and piece-based calculation models. For breakbulk pricing, the provided tariff examples (e.g. USC 09 tariff) plus markup should be used for pricing output.
+
 The system is intended to:
 
 - Aggregate data from multiple external APIs, and PDF documents, Excel spreadsheets for tariffs and other voyage costs / mark-up etc.  
 - Normalise all inputs into consistent formats  
-- Calculate pricing based on key variables such as:
+- Calculate pricing across structured cost categories:
 
-    - distance  
-    - cargo type  
-    - time (loading/discharge)  
-    - fuel costs  
-    - port costs  
-    - other voyage costs, risk premium, mark-up  
+    - **Voyage Base Costs (Deterministic Core):** distance / routing, vessel hire, bunker / fuel, port costs (load/discharge, canals), vessel particulars, cargo characteristics, core user inputs
+    - **Voyage Risk & Adjustment Layer:** weather / routing risk (% of sea time), delay / congestion risk (additional port days), route deviation / war risk / piracy / ECA zones
+    - **Other Associated Voyage Costs:** vessel insurance (lumpsum); miscellaneous operational costs (e.g. CEV, ILOHC); ballast bonus (distance/fuel/hire or lumpsum); emissions (linked to fuel consumption); freight tax (lumpsum or tax on cargo size); despatch (lump sum)
+    - **Commercial Layer (Post-Calculation):** risk premium (% of total voyage cost), margin / markup (% of total voyage cost), customer-specific adjustments (based on cargo size / profile)
+    - **Optional / Accessorials:** cargo & handling (per ton or per piece), commission (% of total freight), cargo insurance (% of cargo tonnage / value)
 
 All calculations are expected to resolve into:
 
@@ -382,7 +403,24 @@ AI Augmentation Layer
 - Does not modify deterministic outputs without explicit user awareness
 - All outputs must be explainable, with clear reasoning and input attribution
 
-AI is used strictly as a decision-support tool and not as an autonomous pricing mechanism.  ￼
+AI is used strictly as a decision-support tool and not as an autonomous pricing mechanism.
+
+**AI Scope (MVP-1)**
+
+For MVP-1, AI usage is assistive and bounded. Intended use cases:
+
+- Pricing recommendations and alternative scenario generation
+- Explanation and summarisation of pricing outputs
+- Supporting user decision-making with contextual insight
+
+AI will not autonomously set, modify, or override deterministic pricing outputs.
+
+**AI Guardrails (MVP-1)**
+
+- AI outputs must be clearly labelled as AI-generated
+- Predefined response structures and rules will be applied where possible
+- AI responses may vary for non-factual outputs; full deterministic control of AI-generated language is not feasible
+- Detailed AI governance policy to be developed during R&D and maintained as a living document
 
 
 ---
@@ -393,11 +431,13 @@ The following represents an initial technical direction and may evolve based on 
 
 ### Infrastructure
 
-- Serverless web server (e.g. Nginx)  
-- Serverless application containers  
+- (TBC) Serverless web server (e.g. Nginx)  
+- (TBC) Serverless application containers  
 - Background job processing container  
 - Relational database service  
 - Cache management system  
+
+Serverless drafted due to unlimited scaling ability, ability to fine tune and optimise to the application needs. A physical server can also be used if that was preference, or multiple physical servers to support scaling.
 
 ---
 
@@ -408,8 +448,8 @@ The following represents an initial technical direction and may evolve based on 
 
 ---
 
-### Data Management Microservice
-- Independent service to manage adding data to the data lake
+### Data Management (Snowflake Platform)
+- Snowflake adopted as the data platform foundation (see §9.1)
 
 ---
 
@@ -429,7 +469,32 @@ The following represents an initial technical direction and may evolve based on 
 ### Monitoring
 - Error monitoring platform  
 - Service uptime monitoring  
-- External API monitoring  
+- External API monitoring
+
+## 9.1 Snowflake Data Platform
+
+Snowflake is adopted as the data platform foundation for Spectrum, with specific capabilities phased in. Rather than an all-or-nothing adoption, the platform will utilise Snowflake where it provides clear value from the outset and expand usage as the product matures.
+
+**MVP-1 Scope (Intended, subject to R&D validation)**
+
+The following Snowflake capabilities are intended for MVP-1, pending R&D validation:
+
+- **Data lake + storage layer** — unified data platform and management layer, utilising cloud platform storage (e.g. S3) for actual storage. Replaces the need for a separate custom data management microservice.
+- **Data ingestion + transformation** — pulling in, normalising, sanitising, and transforming external API data via Snowflake pipelines (Snowpipe, SQL / Snowpark). Provides a consistent internal data layer.
+- **Historical data / audit storage** — storing time-based data, audit trails, and pricing history. Snowflake's time travel and versioning capabilities support traceability and auditability requirements.
+
+**Subject to R&D (Explore post-MVP or during R&D)**
+
+The following capabilities are of interest but require further validation before commitment:
+
+- **Precomputing calculations** (e.g. pricing via scheduled jobs / incremental pipelines)
+- **Snowflake Marketplace** — access to shared datasets and data provider integrations
+- **Snowflake Cortex AI** — utilising LLMs (OpenAI, Anthropic, etc.) to analyse and query data inside the Snowflake platform. Strongest when data lives within Snowflake; not a full replacement for general-purpose AI APIs.
+
+**Opex Consideration**
+
+Snowflake operates on a consumption-based pricing model (compute + storage). At MVP scale costs are expected to be modest but are ongoing and usage-dependent. This should be factored into commercial viability analysis.
+
 
 ---
 
@@ -668,8 +733,8 @@ Visual feedback should be clear and minimal.
 - Engagement with alternative pricing scenarios
 - Repeat usage (users generating multiple quotes over time)
 - Tracking and naming data properly (Ontology ready) - TBC as to how this will be measured as a metric
-- Dashboard working (Verbose definition to be defined)
-- CRM-light working (Verbose definition to be defined)
+- Dashboard working (Fully functional, error free, quantified by UAT)
+- CRM-light working (Fully functional, error free, quantified by UAT)
 
 ---
 
@@ -679,7 +744,7 @@ Visual feedback should be clear and minimal.
 - Users can supply the minimum required inputs  
 - Default values can be used where data is incomplete  
 - Initial pricing can be indicative rather than exact  
-- Users prioritise simplicity over full configurability  
+- Users prioritise simplicity
 
 ---
 
@@ -738,7 +803,12 @@ Feedback collection will be designed to be lightweight and require minimal user 
 - Cost viability relative to expected margins  
 - Overall feasibility of generating reliable estimates
 - Feasibility of capturing and structuring data for future traceability and analysis
-- Structured data extraction from PDF's where data not available as structured data from API endpoints
+- Structured spreadsheet data extraction where relevant (e.g. tariff data from provided examples)
+- PDF data extraction — deferred unless R&D confirms external APIs / structured data sources are insufficient for required data points
+- Cost of external API usage per quote
+- Cost vs value of each data source (identification of high-cost vs low-value data inputs)
+
+This is required to ensure long-term commercial viability of the pricing engine.
 
 ---
 
@@ -780,6 +850,7 @@ Security & Data Protection
 Security is a foundational consideration for the Spectrum platform, both to protect client and user data and to support trust in the platform’s outputs and communications.
 
 Initial security direction includes:
+
 - Secure authentication and session management for all users
 - Passwords stored using strong one-way hashing algorithms and never stored in plain text
 - Role-based access controls to restrict access to data and administrative functionality
