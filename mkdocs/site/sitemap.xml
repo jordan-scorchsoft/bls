@@ -2,110 +2,114 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://your-domain.com/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
+    </url>
+    <url>
+         <loc>https://your-domain.com/intent-poc/research-and-development/</loc>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/intent-poc/summary-amendments-log/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/intent-poc/summary-open-items/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/intent-poc/summary-v1/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/intent-poc/summary-v2/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/intent-poc/summary-v3-amendments-log/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/intent-poc/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/intent-poc/tech-stack-comparison/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/project/deployment/deployment/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/project/deployment/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/project/sprint-planning/sprint-planning/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/project/sprint-planning/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/acceptance-criteria/acceptance-criteria/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/acceptance-criteria/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/api/reference/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/api/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/architecture/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/architecture/system-overview/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/design-system/design-system/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/design-system/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/getting-started/getting-started/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/getting-started/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/risk-management/risk-management/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/risk-management/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/sprint-planning/sprint-planning/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/specification/sprint-planning/summary/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
     <url>
          <loc>https://your-domain.com/supporting-docs/</loc>
-         <lastmod>2026-04-20</lastmod>
+         <lastmod>2026-04-23</lastmod>
     </url>
 </urlset>

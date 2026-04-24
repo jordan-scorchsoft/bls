@@ -301,6 +301,25 @@
   
 
       
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../intent-poc/research-and-development/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Research and Development Plan
+
+      </a>
+    </li>
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -443,6 +462,28 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../intent-poc/research-and-development/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Research and Development Plan
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -507,6 +548,15 @@
   <a href="#intent-poc-tech-stack-comparison" class="md-nav__link">
     <span class="md-ellipsis">
       5 Tech Stack Comparison
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#intent-poc-research-and-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      6 Research and Development Plan
     </span>
   </a>
   
@@ -2565,8 +2615,7 @@ Minimum Viable Product (MVP-1)</p>
 - Risk and contingency adjustments
 - Margin / markup considerations
 - Customer-specific pricing adjustments</p>
-<p>This layer may be applied programmatically or through human oversight, and is expected to evolve over time.</p>
-<p>Initial implementation may apply simplified or fixed adjustments, with increasing sophistication introduced in later phases.</p>
+<p>In MVP-1, commercial adjustments will be configured and reviewed by internal users via the admin panel before a firm offer is made. This layer is expected to evolve over time, with increasing sophistication introduced in later phases.</p>
 <h2 id="intent-poc-summary-81-pricing-governance-model">8.1 Pricing Governance Model<a class="headerlink" href="#intent-poc-summary-81-pricing-governance-model" title="Permanent link">&para;</a></h2>
 <p>The pricing system is composed of two distinct layers:</p>
 <p>Deterministic Pricing Layer
@@ -3465,7 +3514,318 @@ A centralised storage system for raw and structured data, used for analysis, mod
 <li>clean mobile UX</li>
 <li>strong future flexibility without overengineering</li>
 </ul>
-<p>It is not the most theoretically specialized stack for every future phase, but it is the stack most likely to deliver the MVP <strong>fastest, cleanly, and with the fewest unnecessary delivery risks</strong>.</p></section></div><style>.print-site-enumerate-headings #index > h1:before { content: '1 ' }
+<p>It is not the most theoretically specialized stack for every future phase, but it is the stack most likely to deliver the MVP <strong>fastest, cleanly, and with the fewest unnecessary delivery risks</strong>.</p></section><section class="print-page" id="intent-poc-research-and-development" heading-number="6"><h1 id="intent-poc-research-and-development-research-development">Research &amp; Development<a class="headerlink" href="#intent-poc-research-and-development-research-development" title="Permanent link">&para;</a></h1>
+<p><strong>Purpose</strong>: This document is to detail areas of research, specifically for areas that affect foundations, big early decisions, project direction.</p>
+<p><strong>Scope</strong>:</p>
+<p>To only spend time where truly necessary to:</p>
+<ul>
+<li>Ensure fundamental requirements can be met</li>
+<li>Answer important questions</li>
+<li>Remove doubt</li>
+<li>Validate viability / alignment</li>
+<li>Flag critical blockers / technical viability issues</li>
+<li>Assess external sources for appropriateness, reliability, quality, cost</li>
+</ul>
+<p><strong>Goal</strong>:
+Goal is to execute MVP 1 timely, on - under budget, with review of any red flags for future MVP 2, 3 and 4 as per SRS.</p>
+<p><strong>Time limit</strong>:
+All tasks involved will be quoted in output units, and broken down in sprints which can be given timeframes</p>
+<h2 id="intent-poc-research-and-development-quotation-fundamentals">Quotation Fundamentals<a class="headerlink" href="#intent-poc-research-and-development-quotation-fundamentals" title="Permanent link">&para;</a></h2>
+<h3 id="intent-poc-research-and-development-priority">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority" title="Permanent link">&para;</a></h3>
+<p>Pre-MVP1 - We can focus purely on a draft plan and minimal validation of concepts</p>
+<h3 id="intent-poc-research-and-development-administrative-pricing-controls">Administrative pricing controls<a class="headerlink" href="#intent-poc-research-and-development-administrative-pricing-controls" title="Permanent link">&para;</a></h3>
+<p>To assess means of controlling pricing inputs and assumptions, the ability to make alterations to the cost components when needed, potential ability to switch data sources.</p>
+<h4 id="intent-poc-research-and-development-desired-outcome">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome" title="Permanent link">&para;</a></h4>
+<p>To break down what elements of the quotation process will be technically viable to make changes to without code level changes.</p>
+<h3 id="intent-poc-research-and-development-pricing-audits">Pricing audits<a class="headerlink" href="#intent-poc-research-and-development-pricing-audits" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-desired-outcome_1">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_1" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Extablish how we will store traceable historic quotes and the pricing components/variables used to generate these</li>
+<li>How we will present price breakdowns with their components</li>
+</ul>
+<h3 id="intent-poc-research-and-development-current-process-analysis">Current process analysis<a class="headerlink" href="#intent-poc-research-and-development-current-process-analysis" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-requirements-for-research">Requirements for research:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research" title="Permanent link">&para;</a></h4>
+<ul>
+<li>A copy of any existing software (and licence if terms don't permit sharing)</li>
+<li>Login credentials for web services</li>
+<li>Spreadsheets &amp; PDF's that have not already been provided</li>
+</ul>
+<p>To investigate in more depth the current process of obtaining a quote to get a deeper understanding and feel of the overall process, as well as to see the shortcomings of it, potential areas to improve</p>
+<h5 id="intent-poc-research-and-development-desired-outcome_2">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_2" title="Permanent link">&para;</a></h5>
+<p>High level of understanding around existing process</p>
+<h3 id="intent-poc-research-and-development-quotation-formula-draft">Quotation formula draft<a class="headerlink" href="#intent-poc-research-and-development-quotation-formula-draft" title="Permanent link">&para;</a></h3>
+<h5 id="intent-poc-research-and-development-desired-outcome_3">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_3" title="Permanent link">&para;</a></h5>
+<p>To plan, lay out, demonstrate and validate the core quotation formula to validate proof of concept for core engine utilising data obtained from external services, spreadsheet data, plugs.</p>
+<h2 id="intent-poc-research-and-development-snowflake">Snowflake<a class="headerlink" href="#intent-poc-research-and-development-snowflake" title="Permanent link">&para;</a></h2>
+<h3 id="intent-poc-research-and-development-priority_1">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Pre MVP 1 - Data lake storage and management, data ingestion/caching/serving, marketplace usage for external sources</li>
+<li>Optional/During/Post Pre MVP - Precomputing calculations &amp; Cortex AI adoption</li>
+</ul>
+<h3 id="intent-poc-research-and-development-requirements-for-research_1">Requirements for research:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>An account</li>
+<li>Billing activated</li>
+<li>Login credentials</li>
+<li>Services we will be investigating to be enabled or to provide us a role that enables us to do so (we can't do anything that requires signing terms and conditions on your behalf)</li>
+</ul>
+<h3 id="intent-poc-research-and-development-viability-checks">Viability checks<a class="headerlink" href="#intent-poc-research-and-development-viability-checks" title="Permanent link">&para;</a></h3>
+<p>To assert the viability of the proposed features, ensuring that they will be beneficial to the project, over custom built solutions and add value. Services that we believe at this stage look promising:</p>
+<ul>
+<li><strong>Data lake + storage layer</strong> — unified data platform and management layer, utilising cloud platform storage (e.g. S3) for actual storage. Replaces the need for a separate custom data management microservice.</li>
+<li><strong>Data ingestion + transformation</strong> — pulling in, normalising, sanitising, and transforming external API data via Snowflake pipelines (Snowpipe, SQL / Snowpark). Provides a consistent internal data layer.</li>
+<li><strong>Historical data / audit storage</strong> — storing time-based data, audit trails, and pricing history. Snowflake's time travel and versioning capabilities support traceability and auditability requirements.</li>
+<li><strong>Snowflake Marketplace</strong> — access to shared datasets and data provider integrations</li>
+</ul>
+<p>To investigate the potential of the following services, that we consider may be helpful but not as important as items in the first section. More exploratory than validation:</p>
+<ul>
+<li><strong>Precomputing calculations</strong> (e.g. pricing via scheduled jobs / incremental pipelines)</li>
+<li><strong>Snowflake Cortex AI</strong> — utilising LLMs (OpenAI, Anthropic, etc.) to analyse and query data inside the Snowflake platform. Strongest when data lives within Snowflake; not a full replacement for general-purpose AI APIs.</li>
+</ul>
+<h3 id="intent-poc-research-and-development-implementation-specifics">Implementation specifics<a class="headerlink" href="#intent-poc-research-and-development-implementation-specifics" title="Permanent link">&para;</a></h3>
+<p>To investigate how we would integrate snowflake with the internal backend service and how interactions would be managed</p>
+<h3 id="intent-poc-research-and-development-cost-assessment">Cost assessment<a class="headerlink" href="#intent-poc-research-and-development-cost-assessment" title="Permanent link">&para;</a></h3>
+<p>To obtain ballpark estimate projection of costings to utilise select services provided by Snowflake</p>
+<h4 id="intent-poc-research-and-development-desired-outcome_4">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_4" title="Permanent link">&para;</a></h4>
+<p>To recommend or not recommend adopting highlighted Snowflake products based on:</p>
+<ul>
+<li>Value added</li>
+<li>Cost</li>
+<li>Risks</li>
+<li>Best for purpose</li>
+</ul>
+<h2 id="intent-poc-research-and-development-infrastructure-validation">Infrastructure validation<a class="headerlink" href="#intent-poc-research-and-development-infrastructure-validation" title="Permanent link">&para;</a></h2>
+<h3 id="intent-poc-research-and-development-requirements-for-research_2">Requirements for research:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research_2" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Any preferences around service providers</li>
+<li>Initial and potential countries/regions to be served</li>
+</ul>
+<p>To assess compatibility of draft system architecture</p>
+<p>To create an architectural diagram of system components</p>
+<p>Specifically looking to validate each component:</p>
+<ul>
+<li>Is well purposed for all use cases</li>
+<li>Enables scalability</li>
+<li>Will provide a long term solution</li>
+<li>Is cost effective</li>
+<li>Will ensure fast responses</li>
+<li>Is well maintained and supported</li>
+</ul>
+<p>Assessing server architecture:</p>
+<ul>
+<li>Single virtual server</li>
+<li>Autoscaling virtual server replicas</li>
+<li>Serverless</li>
+</ul>
+<p>Desired outcome: To have a concrete architectural specification to proceed with building</p>
+<h2 id="intent-poc-research-and-development-external-services-data-sources">External services &amp; Data sources<a class="headerlink" href="#intent-poc-research-and-development-external-services-data-sources" title="Permanent link">&para;</a></h2>
+<h4 id="intent-poc-research-and-development-priority_2">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority_2" title="Permanent link">&para;</a></h4>
+<p>Essential for MVP-1 - Viability of sources and permitted usage could shape foundations</p>
+<h3 id="intent-poc-research-and-development-requirements-for-research_3">Requirements for research:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research_3" title="Permanent link">&para;</a></h3>
+<p>Samples of any files to be ingested in the process</p>
+<h3 id="intent-poc-research-and-development-csv-data-and-optionally-pdf-data">CSV data (and optionally PDF data)<a class="headerlink" href="#intent-poc-research-and-development-csv-data-and-optionally-pdf-data" title="Permanent link">&para;</a></h3>
+<p>To assess provided CSV's for:</p>
+<ul>
+<li>Consistency</li>
+<li>Data types</li>
+<li>Potential import issues</li>
+<li>Establish means of import<ul>
+<li>Manual upload</li>
+<li>Automated file pulling (from ftp server or api)</li>
+</ul>
+</li>
+<li>Whether CSV's are generated to a schedule</li>
+</ul>
+<p>Desired outcome: Advise viability of using provided spreadsheets as data sources</p>
+<h3 id="intent-poc-research-and-development-data-services">Data services<a class="headerlink" href="#intent-poc-research-and-development-data-services" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-requirements-for-research-for-each-provider">Requirements for research for each provider:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research-for-each-provider" title="Permanent link">&para;</a></h4>
+<ul>
+<li>An account</li>
+<li>Billing activated (may not be needed as some provide free developer access)</li>
+<li>Login credentials (An api key would be suffice, but would be good for assessing the platform)</li>
+<li>An API key or account credentials with the ability to create a key</li>
+<li>Services we will be investigating to be enabled or to provide us a role that enables us to do so (we can't do anything that requires signing terms and conditions on your behalf)</li>
+</ul>
+<h4 id="intent-poc-research-and-development-for-each-external-data-service-we-will-be-assessing-the-following">For each external data service we will be assessing the following:<a class="headerlink" href="#intent-poc-research-and-development-for-each-external-data-service-we-will-be-assessing-the-following" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Technology used<ul>
+<li>Modern like REST or GraphQL preferable</li>
+</ul>
+</li>
+<li>Cost per call<ul>
+<li>How this is measured will depend on the cost model, ie token based or inclusive monthly subscription</li>
+</ul>
+</li>
+<li>Speed of response<ul>
+<li>less than 1.5s ok, less than 1s good, less than 0.5s ideal</li>
+</ul>
+</li>
+<li>Data quality<ul>
+<li>Predicatable structure</li>
+<li>Well typed (ie integer types for numbers to be used in calculations)</li>
+<li>No special characters or evidence of scraped data</li>
+<li>Quality from human perspective</li>
+<li>Ontology readiness</li>
+</ul>
+</li>
+<li>Data inclusiveness<ul>
+<li>Whether a single source can provide most of all of what we need for that area</li>
+<li>Whether we would have to do any post processing to get the data we need</li>
+</ul>
+</li>
+<li>Documentation Quality<ul>
+<li>Whether there is a large volume of documentation</li>
+<li>Whether all endpoints have:<ul>
+<li>Documented parameters</li>
+<li>Example request bodies and parameters</li>
+<li>Example responses</li>
+</ul>
+</li>
+<li>Documentation appears to be maintained</li>
+</ul>
+</li>
+<li>SDK's/Ready made integrations for our propose architecture (may not make a difference if we use snowflake to ingest, but we can also check for compatibility with Snowflake)</li>
+<li>Uptime guarantees and any warranties provided</li>
+<li>Platform (Admin panel)<ul>
+<li>Usage stats</li>
+<li>Billing stats</li>
+<li>Support system</li>
+</ul>
+</li>
+<li>Terms of service alignment with use case<ul>
+<li>Allows for caching</li>
+<li>For commercial use case (Not research only)</li>
+</ul>
+</li>
+</ul>
+<h4 id="intent-poc-research-and-development-quote-price-component-external-service-providers-to-review">Quote price component external service providers to review<a class="headerlink" href="#intent-poc-research-and-development-quote-price-component-external-service-providers-to-review" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Distance / Routing - Netpas</li>
+<li>Bunkers/Fuel - Tideform</li>
+<li>Vessel Data - Lloyds / Baltic 99</li>
+<li>Vessel Hire - Baltic Exchange / AXS Marine</li>
+<li>Weather - Coach</li>
+<li>Port costs - HarborLab</li>
+</ul>
+<h4 id="intent-poc-research-and-development-desired-outcome_5">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_5" title="Permanent link">&para;</a></h4>
+<p>To confirm that the provider is fit for purpose, outputting a details of findings for each source and to make recommendations on usage</p>
+<h3 id="intent-poc-research-and-development-visual-map-provider">Visual Map Provider<a class="headerlink" href="#intent-poc-research-and-development-visual-map-provider" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-priority_3">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority_3" title="Permanent link">&para;</a></h4>
+<p>Non essential for MVP-1 - Can quote generalistically for a maps implementation, though to note that 3d maps may have additional complications that a 2d map would not such as user device requirements to handle. Maps, markers and routes are common map service features, though the exact visual customisations can have viability aspects.</p>
+<h4 id="intent-poc-research-and-development-requirements-for-research_4">Requirements for research:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research_4" title="Permanent link">&para;</a></h4>
+<ul>
+<li>An account</li>
+<li>Billing activated (google services often have a free tier but still require payment info)</li>
+<li>An API key or account credentials with the ability to create a key (key must have permission to use specific service if google)</li>
+</ul>
+<p>Provider:
+- Photorealistic 3D Maps</p>
+<p>To validate:</p>
+<ul>
+<li>Visual map provider is supported worldwide and does not only support specific countries or regions</li>
+<li>Cost per map render</li>
+<li>Performance in regards to rendering 3d visuals as can be resource intensive</li>
+<li>Ability to embed visual maps in React Native Application</li>
+<li>Map visual annotation abilities<ul>
+<li>Markers</li>
+<li>Routes</li>
+<li>Locations</li>
+</ul>
+</li>
+</ul>
+<h4 id="intent-poc-research-and-development-desired-outcome_6">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_6" title="Permanent link">&para;</a></h4>
+<p>To confirm that the provider is fit for purpose and can enable us to implement visual map based features optimally</p>
+<h3 id="intent-poc-research-and-development-external-data-caching-strategies">External data caching strategies<a class="headerlink" href="#intent-poc-research-and-development-external-data-caching-strategies" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-priority_4">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority_4" title="Permanent link">&para;</a></h4>
+<p>Pre MVP-1 - Foundational decisions</p>
+<ul>
+<li>Whether caching is viable for a data category/type<ul>
+<li>Freshness requirement</li>
+<li>TOS alignment with caching for service </li>
+</ul>
+</li>
+<li>Frequency of caching recommended</li>
+<li>Storage method of caching for data type<ul>
+<li>Database</li>
+<li>In memory</li>
+</ul>
+</li>
+</ul>
+<h4 id="intent-poc-research-and-development-desired-outcome_7">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_7" title="Permanent link">&para;</a></h4>
+<p>To assign a caching strategy for each data category / component</p>
+<h3 id="intent-poc-research-and-development-data-availability-external-service-disruption-handling">Data availability / external service disruption handling<a class="headerlink" href="#intent-poc-research-and-development-data-availability-external-service-disruption-handling" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-priority_5">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority_5" title="Permanent link">&para;</a></h4>
+<p>Could be skipped, assumptions made and clarifications made as we go along</p>
+<p>Define fallback behaviour for each source/data category
+    - Whether fallback plugs appropriate
+    - Staleness policy limit
+    - Define critical sources where quote should not be completed when not available</p>
+<h4 id="intent-poc-research-and-development-desired-outcome_8">Desired Outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_8" title="Permanent link">&para;</a></h4>
+<p>For each data source / cost component externally sourced to detail a fallback procedure for service unavailability</p>
+<h3 id="intent-poc-research-and-development-autocomplete-source-proposalsselection">Autocomplete source proposals/selection<a class="headerlink" href="#intent-poc-research-and-development-autocomplete-source-proposalsselection" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-requirements-for-research_5">Requirements for research:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research_5" title="Permanent link">&para;</a></h4>
+<h4 id="intent-poc-research-and-development-priority_6">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority_6" title="Permanent link">&para;</a></h4>
+<p>Not essential for MVP-1 - we can work this out as we go along</p>
+<p>Any sources of preference, whether plugs would be preferred for any input type</p>
+<h4 id="intent-poc-research-and-development-desired-outcome_9">Desired Outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_9" title="Permanent link">&para;</a></h4>
+<p>To establish sources for autocomplete inputs by
+    - External API Sources
+    - Plugs/Fixed Values
+    - Flexible Plugs changeable by administrators</p>
+<h3 id="intent-poc-research-and-development-ai-completions">AI completions<a class="headerlink" href="#intent-poc-research-and-development-ai-completions" title="Permanent link">&para;</a></h3>
+<h4 id="intent-poc-research-and-development-priorit">Priorit<a class="headerlink" href="#intent-poc-research-and-development-priorit" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Essential for MVP - Providing cost of proposed first mode (cost per call)</li>
+<li>Apart from costing: Not essential for MVP-1 - can be skipped if desired and proceed with OpenAI, experimenting with models during development</li>
+</ul>
+<h4 id="intent-poc-research-and-development-requirements-for-research_6">Requirements for research:<a class="headerlink" href="#intent-poc-research-and-development-requirements-for-research_6" title="Permanent link">&para;</a></h4>
+<ul>
+<li>An account</li>
+<li>Billing activated</li>
+<li>Login credentials (An api key would be suffice, but would be good for assessing the platform)</li>
+<li>An API key or account credentials with the ability to create a key</li>
+<li>Services we will be investigating to be enabled or to provide us a role that enables us to do so (we can't do anything that requires signing terms and conditions on your behalf)</li>
+</ul>
+<h4 id="intent-poc-research-and-development-provider-choice">Provider choice<a class="headerlink" href="#intent-poc-research-and-development-provider-choice" title="Permanent link">&para;</a></h4>
+<p>With OpenAI drafted as the AI provider of choice (this can still be used if we co down the Snowflake Cortex route), which seems a safe choice, we can investigate:</p>
+<ul>
+<li>Which model would best serve our purpose</li>
+<li>Any limitations around data processing and outputs (volume, formats)</li>
+<li>Cost per call of proposed model(s)</li>
+<li>Multiple test runs providing quote data and requesting optimisation suggestions, recording outputs and assessing guardrail effectiveness, output consistency and quality</li>
+</ul>
+<p>We can explore other AI providers such as Anthropic or Google if needed</p>
+<h4 id="intent-poc-research-and-development-viability-of-pricing-provided-directly-by-ai">Viability of pricing provided directly by AI<a class="headerlink" href="#intent-poc-research-and-development-viability-of-pricing-provided-directly-by-ai" title="Permanent link">&para;</a></h4>
+<p>To investigate the reliability, accuracy of allowing AI to provide cost components or full quotes rather than acting only in an advisory role</p>
+<h4 id="intent-poc-research-and-development-desired-outcome_10">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_10" title="Permanent link">&para;</a></h4>
+<p>Recommendation of provider and model for AI, prompt and response samples</p>
+<h2 id="intent-poc-research-and-development-cost-assessments-capex-opex">Cost assessments (CAPEX &amp; OPEX)<a class="headerlink" href="#intent-poc-research-and-development-cost-assessments-capex-opex" title="Permanent link">&para;</a></h2>
+<h4 id="intent-poc-research-and-development-priority_7">Priority<a class="headerlink" href="#intent-poc-research-and-development-priority_7" title="Permanent link">&para;</a></h4>
+<p>Pre MVP-1</p>
+<ul>
+<li>Forcast month by month cost of infrastructure (Will be a ballpark as very hard to predict without actual implementation and real usage to sample)</li>
+<li>
+<p>For external services:</p>
+<ul>
+<li>Costs per call/use for external service (quote data providers, AI service provider)</li>
+<li>Fixed costs</li>
+<li>Monthly costs</li>
+</ul>
+</li>
+<li>
+<p>Obtain potential average cost per quotation based on syncronous external service utilisation costs</p>
+<ul>
+<li>This might be something we do live API calls for just to benchmark the worst cost, but we will be caching so this will heavily reduce costs</li>
+<li>We can forecast costs in scenarios where we will be pulling and caching on a schedule</li>
+</ul>
+</li>
+</ul>
+<p>The above would be our goals, but noting in some areas like infrastructures it won't be possible to give exact figures, just guidance.</p>
+<p>Development costs will be provided in the sprint breakdown quote separately.</p>
+<h3 id="intent-poc-research-and-development-desired-outcome_11">Desired outcome:<a class="headerlink" href="#intent-poc-research-and-development-desired-outcome_11" title="Permanent link">&para;</a></h3>
+<p>To provide estimated costs for architechture, external services, estimated cost per quote</p>
+<hr />
+<p><a class="md-button" href="#intent-poc-research-and-development-risk-management.md">← Back to Risk Management</a> </p></section></div><style>.print-site-enumerate-headings #index > h1:before { content: '1 ' }
 
                 .print-site-enumerate-headings #index h2:before { content: '1.' counter(counter-index-2) ' ' }
                 .print-site-enumerate-headings #index h2 {  counter-reset: counter-index-3 ;  counter-increment: counter-index-2 }
@@ -3504,6 +3864,14 @@ A centralised storage system for raw and structured data, used for analysis, mod
             
                 .print-site-enumerate-headings #intent-poc-tech-stack-comparison h3:before { content: '5.' counter(counter-intent-poc-tech-stack-comparison-2) '.' counter(counter-intent-poc-tech-stack-comparison-3) ' ' }
                 .print-site-enumerate-headings #intent-poc-tech-stack-comparison h3 {  counter-increment: counter-intent-poc-tech-stack-comparison-3 }
+            
+.print-site-enumerate-headings #intent-poc-research-and-development > h1:before { content: '6 ' }
+
+                .print-site-enumerate-headings #intent-poc-research-and-development h2:before { content: '6.' counter(counter-intent-poc-research-and-development-2) ' ' }
+                .print-site-enumerate-headings #intent-poc-research-and-development h2 {  counter-reset: counter-intent-poc-research-and-development-3 ;  counter-increment: counter-intent-poc-research-and-development-2 }
+            
+                .print-site-enumerate-headings #intent-poc-research-and-development h3:before { content: '6.' counter(counter-intent-poc-research-and-development-2) '.' counter(counter-intent-poc-research-and-development-3) ' ' }
+                .print-site-enumerate-headings #intent-poc-research-and-development h3 {  counter-increment: counter-intent-poc-research-and-development-3 }
             </style>
 
 

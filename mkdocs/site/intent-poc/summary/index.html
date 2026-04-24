@@ -301,6 +301,25 @@
   
 
       
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../research-and-development/index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Research and Development Plan
+
+      </a>
+    </li>
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -977,6 +996,28 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../research-and-development/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Research and Development Plan
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1559,7 +1600,7 @@ Minimum Viable Product (MVP-1)</p>
 <li data-md-line="59">Receive an instant price estimate with contextual pricing output, including:<ul>
 <li data-md-line="60">Market range / benchmark comparison</li>
 <li data-md-line="61">Positioning vs market (low / mid / high)</li>
-<li data-md-line="583">Confidence level</li>
+<li data-md-line="581">Confidence level</li>
 </ul>
 </li>
 <li data-md-line="63">Understand how pricing is constructed  </li>
@@ -1782,7 +1823,7 @@ Minimum Viable Product (MVP-1)</p>
 <ul>
 <li data-md-line="252">List view</li>
 <li data-md-line="253">Single view<ul>
-<li data-md-line="912">User inputs</li>
+<li data-md-line="910">User inputs</li>
 <li data-md-line="255">Quotation<ul>
 <li data-md-line="256">Detailed cost breakdown and sources used (to support review of indications before offering firm — human in the loop)</li>
 <li data-md-line="257">Route displayed on a map</li>
@@ -1846,7 +1887,7 @@ Minimum Viable Product (MVP-1)</p>
 <li data-md-line="307">Quotes may be saved automatically and/or manually for later reference</li>
 <li data-md-line="308">Quote versioning approach (versioned updates vs new linked instances) to be confirmed during R&amp;D, with traceability as the guiding principle</li>
 <li data-md-line="309">Quote expiry / validity logic should be defined (affects pricing logs, auditability, and future subscription model)</li>
-<li data-md-line="883">User actions (save, share, request offer, feedback) must be tracked</li>
+<li data-md-line="881">User actions (save, share, request offer, feedback) must be tracked</li>
 <li data-md-line="311">Communication (e.g. WhatsApp initiation) is triggered only after explicit user action</li>
 </ul>
 <h5 data-md-line="314" id="deployments">Deployments<a class="headerlink" href="#deployments" title="Permanent link">&para;</a></h5>
@@ -1921,10 +1962,9 @@ Minimum Viable Product (MVP-1)</p>
 - Risk and contingency adjustments
 - Margin / markup considerations
 - Customer-specific pricing adjustments</p>
-<p data-md-line="388">This layer may be applied programmatically or through human oversight, and is expected to evolve over time.</p>
-<p data-md-line="390">Initial implementation may apply simplified or fixed adjustments, with increasing sophistication introduced in later phases.</p>
-<h2 data-md-line="392" id="81-pricing-governance-model">8.1 Pricing Governance Model<a class="headerlink" href="#81-pricing-governance-model" title="Permanent link">&para;</a></h2>
-<p data-md-line="394">The pricing system is composed of two distinct layers:</p>
+<p data-md-line="388">In MVP-1, commercial adjustments will be configured and reviewed by internal users via the admin panel before a firm offer is made. This layer is expected to evolve over time, with increasing sophistication introduced in later phases.</p>
+<h2 data-md-line="390" id="81-pricing-governance-model">8.1 Pricing Governance Model<a class="headerlink" href="#81-pricing-governance-model" title="Permanent link">&para;</a></h2>
+<p data-md-line="392">The pricing system is composed of two distinct layers:</p>
 <p>Deterministic Pricing Layer
 - All base pricing calculations are rule-based and reproducible
 - Derived from structured inputs and external data sources
@@ -1933,145 +1973,145 @@ Minimum Viable Product (MVP-1)</p>
 - Provides recommendations, explanations, and alternative scenarios
 - Does not modify deterministic outputs without explicit user awareness
 - All outputs must be explainable, with clear reasoning and input attribution</p>
-<p data-md-line="406">AI is used strictly as a decision-support tool and not as an autonomous pricing mechanism.</p>
-<p data-md-line="408"><strong>AI Scope (MVP-1)</strong></p>
-<p data-md-line="410">For MVP-1, AI usage is assistive and bounded. Intended use cases:</p>
+<p data-md-line="404">AI is used strictly as a decision-support tool and not as an autonomous pricing mechanism.</p>
+<p data-md-line="406"><strong>AI Scope (MVP-1)</strong></p>
+<p data-md-line="408">For MVP-1, AI usage is assistive and bounded. Intended use cases:</p>
 <ul>
-<li data-md-line="412">Pricing recommendations and alternative scenario generation</li>
-<li data-md-line="413">Explanation and summarisation of pricing outputs</li>
-<li data-md-line="414">Supporting user decision-making with contextual insight</li>
+<li data-md-line="410">Pricing recommendations and alternative scenario generation</li>
+<li data-md-line="411">Explanation and summarisation of pricing outputs</li>
+<li data-md-line="412">Supporting user decision-making with contextual insight</li>
 </ul>
-<p data-md-line="416">AI will not autonomously set, modify, or override deterministic pricing outputs.</p>
-<p data-md-line="418"><strong>AI Guardrails (MVP-1)</strong></p>
+<p data-md-line="414">AI will not autonomously set, modify, or override deterministic pricing outputs.</p>
+<p data-md-line="416"><strong>AI Guardrails (MVP-1)</strong></p>
 <ul>
-<li data-md-line="420">AI outputs must be clearly labelled as AI-generated</li>
-<li data-md-line="421">Predefined response structures and rules will be applied where possible</li>
-<li data-md-line="422">AI responses may vary for non-factual outputs; full deterministic control of AI-generated language is not feasible</li>
-<li data-md-line="423">Detailed AI governance policy to be developed during R&amp;D and maintained as a living document</li>
-</ul>
-<hr />
-<h2 data-md-line="428" id="9-proposed-technical-direction-subject-to-validation">9. Proposed Technical Direction (Subject to Validation)<a class="headerlink" href="#9-proposed-technical-direction-subject-to-validation" title="Permanent link">&para;</a></h2>
-<p data-md-line="430">The following represents an initial technical direction and may evolve based on validation findings.</p>
-<h3 data-md-line="432" id="infrastructure">Infrastructure<a class="headerlink" href="#infrastructure" title="Permanent link">&para;</a></h3>
-<ul>
-<li data-md-line="434">(TBC) Serverless web server (e.g. Nginx)  </li>
-<li data-md-line="435">(TBC) Serverless application containers  </li>
-<li data-md-line="436">Background job processing container  </li>
-<li data-md-line="437">Relational database service  </li>
-<li data-md-line="438">Cache management system  </li>
-</ul>
-<p data-md-line="440">Serverless drafted due to unlimited scaling ability, ability to fine tune and optimise to the application needs. A physical server can also be used if that was preference, or multiple physical servers to support scaling.</p>
-<hr />
-<h3 data-md-line="444" id="backend">Backend<a class="headerlink" href="#backend" title="Permanent link">&para;</a></h3>
-<ul>
-<li data-md-line="445">Internal API  </li>
-<li data-md-line="446">Administrative panel  </li>
-<li data-md-line="447">Compute functions  </li>
+<li data-md-line="418">AI outputs must be clearly labelled as AI-generated</li>
+<li data-md-line="419">Predefined response structures and rules will be applied where possible</li>
+<li data-md-line="420">AI responses may vary for non-factual outputs; full deterministic control of AI-generated language is not feasible</li>
+<li data-md-line="421">Detailed AI governance policy to be developed during R&amp;D and maintained as a living document</li>
 </ul>
 <hr />
-<h3 data-md-line="451" id="data-management-snowflake-platform">Data Management (Snowflake Platform)<a class="headerlink" href="#data-management-snowflake-platform" title="Permanent link">&para;</a></h3>
+<h2 data-md-line="426" id="9-proposed-technical-direction-subject-to-validation">9. Proposed Technical Direction (Subject to Validation)<a class="headerlink" href="#9-proposed-technical-direction-subject-to-validation" title="Permanent link">&para;</a></h2>
+<p data-md-line="428">The following represents an initial technical direction and may evolve based on validation findings.</p>
+<h3 data-md-line="430" id="infrastructure">Infrastructure<a class="headerlink" href="#infrastructure" title="Permanent link">&para;</a></h3>
 <ul>
-<li data-md-line="452">Snowflake adopted as the data platform foundation (see §9.1)</li>
+<li data-md-line="432">(TBC) Serverless web server (e.g. Nginx)  </li>
+<li data-md-line="433">(TBC) Serverless application containers  </li>
+<li data-md-line="434">Background job processing container  </li>
+<li data-md-line="435">Relational database service  </li>
+<li data-md-line="436">Cache management system  </li>
+</ul>
+<p data-md-line="438">Serverless drafted due to unlimited scaling ability, ability to fine tune and optimise to the application needs. A physical server can also be used if that was preference, or multiple physical servers to support scaling.</p>
+<hr />
+<h3 data-md-line="442" id="backend">Backend<a class="headerlink" href="#backend" title="Permanent link">&para;</a></h3>
+<ul>
+<li data-md-line="443">Internal API  </li>
+<li data-md-line="444">Administrative panel  </li>
+<li data-md-line="445">Compute functions  </li>
 </ul>
 <hr />
-<h3 data-md-line="456" id="data">Data<a class="headerlink" href="#data" title="Permanent link">&para;</a></h3>
+<h3 data-md-line="449" id="data-management-snowflake-platform">Data Management (Snowflake Platform)<a class="headerlink" href="#data-management-snowflake-platform" title="Permanent link">&para;</a></h3>
 <ul>
-<li data-md-line="457">Relational database (structured operational data)  </li>
-<li data-md-line="458">Object storage (data lake for raw and historical data)  </li>
-<li data-md-line="459">In-memory caching (performance optimisation)  </li>
+<li data-md-line="450">Snowflake adopted as the data platform foundation (see §9.1)</li>
 </ul>
 <hr />
-<h3 data-md-line="463" id="frontend">Frontend<a class="headerlink" href="#frontend" title="Permanent link">&para;</a></h3>
+<h3 data-md-line="454" id="data">Data<a class="headerlink" href="#data" title="Permanent link">&para;</a></h3>
 <ul>
-<li data-md-line="464">Mobile application (Expo / React Native – iOS first)  </li>
-<li data-md-line="465">State management library  </li>
+<li data-md-line="455">Relational database (structured operational data)  </li>
+<li data-md-line="456">Object storage (data lake for raw and historical data)  </li>
+<li data-md-line="457">In-memory caching (performance optimisation)  </li>
 </ul>
 <hr />
-<h3 data-md-line="469" id="monitoring">Monitoring<a class="headerlink" href="#monitoring" title="Permanent link">&para;</a></h3>
+<h3 data-md-line="461" id="frontend">Frontend<a class="headerlink" href="#frontend" title="Permanent link">&para;</a></h3>
 <ul>
-<li data-md-line="470">Error monitoring platform  </li>
-<li data-md-line="471">Service uptime monitoring  </li>
-<li data-md-line="472">External API monitoring</li>
-</ul>
-<h2 data-md-line="474" id="91-snowflake-data-platform">9.1 Snowflake Data Platform<a class="headerlink" href="#91-snowflake-data-platform" title="Permanent link">&para;</a></h2>
-<p data-md-line="476">Snowflake is adopted as the data platform foundation for Spectrum, with specific capabilities phased in. Rather than an all-or-nothing adoption, the platform will utilise Snowflake where it provides clear value from the outset and expand usage as the product matures.</p>
-<p data-md-line="478"><strong>MVP-1 Scope (Intended, subject to R&amp;D validation)</strong></p>
-<p data-md-line="480">The following Snowflake capabilities are intended for MVP-1, pending R&amp;D validation:</p>
-<ul>
-<li data-md-line="482"><strong>Data lake + storage layer</strong> — unified data platform and management layer, utilising cloud platform storage (e.g. S3) for actual storage. Replaces the need for a separate custom data management microservice.</li>
-<li data-md-line="483"><strong>Data ingestion + transformation</strong> — pulling in, normalising, sanitising, and transforming external API data via Snowflake pipelines (Snowpipe, SQL / Snowpark). Provides a consistent internal data layer.</li>
-<li data-md-line="484"><strong>Historical data / audit storage</strong> — storing time-based data, audit trails, and pricing history. Snowflake's time travel and versioning capabilities support traceability and auditability requirements.</li>
-</ul>
-<p data-md-line="486"><strong>Subject to R&amp;D (Explore post-MVP or during R&amp;D)</strong></p>
-<p data-md-line="488">The following capabilities are of interest but require further validation before commitment:</p>
-<ul>
-<li data-md-line="490"><strong>Precomputing calculations</strong> (e.g. pricing via scheduled jobs / incremental pipelines)</li>
-<li data-md-line="491"><strong>Snowflake Marketplace</strong> — access to shared datasets and data provider integrations</li>
-<li data-md-line="492"><strong>Snowflake Cortex AI</strong> — utilising LLMs (OpenAI, Anthropic, etc.) to analyse and query data inside the Snowflake platform. Strongest when data lives within Snowflake; not a full replacement for general-purpose AI APIs.</li>
-</ul>
-<p data-md-line="494"><strong>Opex Consideration</strong></p>
-<p data-md-line="496">Snowflake operates on a consumption-based pricing model (compute + storage). At MVP scale costs are expected to be modest but are ongoing and usage-dependent. This should be factored into commercial viability analysis.</p>
-<hr />
-<h2 data-md-line="501" id="10-high-level-approach">10. High-Level Approach<a class="headerlink" href="#10-high-level-approach" title="Permanent link">&para;</a></h2>
-<h3 data-md-line="503" id="architectural-principles">Architectural Principles<a class="headerlink" href="#architectural-principles" title="Permanent link">&para;</a></h3>
-<h4 data-md-line="505" id="test-driven-development-tdd">Test-Driven Development (TDD)<a class="headerlink" href="#test-driven-development-tdd" title="Permanent link">&para;</a></h4>
-<p data-md-line="506">Development is intended to follow a test-driven approach:</p>
-<ul>
-<li data-md-line="508">Define acceptance criteria before implementation  </li>
-<li data-md-line="509">Create unit tests prior to development  </li>
-<li data-md-line="510">Validate functionality against expected scenarios  </li>
-</ul>
-<p data-md-line="512">This supports robustness and reduces regression risk.</p>
-<hr />
-<h4 data-md-line="516" id="external-service-abstraction">External Service Abstraction<a class="headerlink" href="#external-service-abstraction" title="Permanent link">&para;</a></h4>
-<p data-md-line="517">Given reliance on multiple external APIs:</p>
-<ul>
-<li data-md-line="519">Integrations will be treated generically rather than platform-specific  </li>
-<li data-md-line="520">Interfaces and abstractions will be used to standardise interactions  </li>
-<li data-md-line="521">Providers can be replaced with minimal disruption  </li>
+<li data-md-line="462">Mobile application (Expo / React Native – iOS first)  </li>
+<li data-md-line="463">State management library  </li>
 </ul>
 <hr />
-<h4 data-md-line="525" id="data-normalisation">Data Normalisation<a class="headerlink" href="#data-normalisation" title="Permanent link">&para;</a></h4>
-<p data-md-line="526">All external data will be:</p>
+<h3 data-md-line="467" id="monitoring">Monitoring<a class="headerlink" href="#monitoring" title="Permanent link">&para;</a></h3>
 <ul>
-<li data-md-line="528">Transformed into a consistent internal structure  </li>
-<li data-md-line="529">Standardised in format and casing  </li>
-<li data-md-line="530">Processed via adapter layers  </li>
+<li data-md-line="468">Error monitoring platform  </li>
+<li data-md-line="469">Service uptime monitoring  </li>
+<li data-md-line="470">External API monitoring</li>
 </ul>
-<p data-md-line="532">This ensures predictable behaviour regardless of source.</p>
-<hr />
-<h4 data-md-line="536" id="performance-user-experience">Performance &amp; User Experience<a class="headerlink" href="#performance-user-experience" title="Permanent link">&para;</a></h4>
-<p data-md-line="537">All architectural decisions will prioritise:</p>
+<h2 data-md-line="472" id="91-snowflake-data-platform">9.1 Snowflake Data Platform<a class="headerlink" href="#91-snowflake-data-platform" title="Permanent link">&para;</a></h2>
+<p data-md-line="474">Snowflake is adopted as the data platform foundation for Spectrum, with specific capabilities phased in. Rather than an all-or-nothing adoption, the platform will utilise Snowflake where it provides clear value from the outset and expand usage as the product matures.</p>
+<p data-md-line="476"><strong>MVP-1 Scope (Intended, subject to R&amp;D validation)</strong></p>
+<p data-md-line="478">The following Snowflake capabilities are intended for MVP-1, pending R&amp;D validation:</p>
 <ul>
-<li data-md-line="539">Fast response times<br />
+<li data-md-line="480"><strong>Data lake + storage layer</strong> — unified data platform and management layer, utilising cloud platform storage (e.g. S3) for actual storage. Replaces the need for a separate custom data management microservice.</li>
+<li data-md-line="481"><strong>Data ingestion + transformation</strong> — pulling in, normalising, sanitising, and transforming external API data via Snowflake pipelines (Snowpipe, SQL / Snowpark). Provides a consistent internal data layer.</li>
+<li data-md-line="482"><strong>Historical data / audit storage</strong> — storing time-based data, audit trails, and pricing history. Snowflake's time travel and versioning capabilities support traceability and auditability requirements.</li>
+</ul>
+<p data-md-line="484"><strong>Subject to R&amp;D (Explore post-MVP or during R&amp;D)</strong></p>
+<p data-md-line="486">The following capabilities are of interest but require further validation before commitment:</p>
+<ul>
+<li data-md-line="488"><strong>Precomputing calculations</strong> (e.g. pricing via scheduled jobs / incremental pipelines)</li>
+<li data-md-line="489"><strong>Snowflake Marketplace</strong> — access to shared datasets and data provider integrations</li>
+<li data-md-line="490"><strong>Snowflake Cortex AI</strong> — utilising LLMs (OpenAI, Anthropic, etc.) to analyse and query data inside the Snowflake platform. Strongest when data lives within Snowflake; not a full replacement for general-purpose AI APIs.</li>
+</ul>
+<p data-md-line="492"><strong>Opex Consideration</strong></p>
+<p data-md-line="494">Snowflake operates on a consumption-based pricing model (compute + storage). At MVP scale costs are expected to be modest but are ongoing and usage-dependent. This should be factored into commercial viability analysis.</p>
+<hr />
+<h2 data-md-line="499" id="10-high-level-approach">10. High-Level Approach<a class="headerlink" href="#10-high-level-approach" title="Permanent link">&para;</a></h2>
+<h3 data-md-line="501" id="architectural-principles">Architectural Principles<a class="headerlink" href="#architectural-principles" title="Permanent link">&para;</a></h3>
+<h4 data-md-line="503" id="test-driven-development-tdd">Test-Driven Development (TDD)<a class="headerlink" href="#test-driven-development-tdd" title="Permanent link">&para;</a></h4>
+<p data-md-line="504">Development is intended to follow a test-driven approach:</p>
+<ul>
+<li data-md-line="506">Define acceptance criteria before implementation  </li>
+<li data-md-line="507">Create unit tests prior to development  </li>
+<li data-md-line="508">Validate functionality against expected scenarios  </li>
+</ul>
+<p data-md-line="510">This supports robustness and reduces regression risk.</p>
+<hr />
+<h4 data-md-line="514" id="external-service-abstraction">External Service Abstraction<a class="headerlink" href="#external-service-abstraction" title="Permanent link">&para;</a></h4>
+<p data-md-line="515">Given reliance on multiple external APIs:</p>
+<ul>
+<li data-md-line="517">Integrations will be treated generically rather than platform-specific  </li>
+<li data-md-line="518">Interfaces and abstractions will be used to standardise interactions  </li>
+<li data-md-line="519">Providers can be replaced with minimal disruption  </li>
+</ul>
+<hr />
+<h4 data-md-line="523" id="data-normalisation">Data Normalisation<a class="headerlink" href="#data-normalisation" title="Permanent link">&para;</a></h4>
+<p data-md-line="524">All external data will be:</p>
+<ul>
+<li data-md-line="526">Transformed into a consistent internal structure  </li>
+<li data-md-line="527">Standardised in format and casing  </li>
+<li data-md-line="528">Processed via adapter layers  </li>
+</ul>
+<p data-md-line="530">This ensures predictable behaviour regardless of source.</p>
+<hr />
+<h4 data-md-line="534" id="performance-user-experience">Performance &amp; User Experience<a class="headerlink" href="#performance-user-experience" title="Permanent link">&para;</a></h4>
+<p data-md-line="535">All architectural decisions will prioritise:</p>
+<ul>
+<li data-md-line="537">Fast response times<br />
   Where real-time aggregation is not feasible, the system may utilise pre-processing, caching, or asynchronous workflows to maintain a responsive user experience.</li>
-<li data-md-line="592">Minimal required user input  </li>
-<li data-md-line="542">A simple and responsive user experience  </li>
+<li data-md-line="590">Minimal required user input  </li>
+<li data-md-line="540">A simple and responsive user experience  </li>
 </ul>
 <hr />
-<h4 data-md-line="546" id="asynchronous-processing">Asynchronous Processing<a class="headerlink" href="#asynchronous-processing" title="Permanent link">&para;</a></h4>
-<p data-md-line="547">Due to reliance on external services:</p>
+<h4 data-md-line="544" id="asynchronous-processing">Asynchronous Processing<a class="headerlink" href="#asynchronous-processing" title="Permanent link">&para;</a></h4>
+<p data-md-line="545">Due to reliance on external services:</p>
 <ul>
-<li data-md-line="549">Background processing will be used for heavy or multi-step operations  </li>
-<li data-md-line="550">Retry and failure handling strategies will be implemented  </li>
-<li data-md-line="551">Caching may be used where appropriate to improve responsiveness  </li>
+<li data-md-line="547">Background processing will be used for heavy or multi-step operations  </li>
+<li data-md-line="548">Retry and failure handling strategies will be implemented  </li>
+<li data-md-line="549">Caching may be used where appropriate to improve responsiveness  </li>
 </ul>
-<p data-md-line="553">The system will account for incomplete or unavailable data through fallback logic, default values, or partial estimations where appropriate.</p>
-<p data-md-line="555">The system must remain functional even when external data sources are unavailable.</p>
-<p data-md-line="557">This will be achieved through:
+<p data-md-line="551">The system will account for incomplete or unavailable data through fallback logic, default values, or partial estimations where appropriate.</p>
+<p data-md-line="553">The system must remain functional even when external data sources are unavailable.</p>
+<p data-md-line="555">This will be achieved through:
 -   Cached data
 -   Default assumptions
 -   Partial or degraded pricing outputs</p>
-<p data-md-line="562">The system should always return a usable estimate where possible.</p>
-<h4 data-md-line="564" id="user-input-defaulting-strategy">User Input &amp; Defaulting Strategy<a class="headerlink" href="#user-input-defaulting-strategy" title="Permanent link">&para;</a></h4>
-<p data-md-line="565">The system will prioritise minimal required user input to generate a quote.</p>
-<p data-md-line="567">Where inputs are missing or incomplete:
+<p data-md-line="560">The system should always return a usable estimate where possible.</p>
+<h4 data-md-line="562" id="user-input-defaulting-strategy">User Input &amp; Defaulting Strategy<a class="headerlink" href="#user-input-defaulting-strategy" title="Permanent link">&para;</a></h4>
+<p data-md-line="563">The system will prioritise minimal required user input to generate a quote.</p>
+<p data-md-line="565">Where inputs are missing or incomplete:
 - Sensible defaults will be applied
 - All defaults and assumptions must be clearly communicated to the user
 - Users may optionally refine inputs to improve accuracy</p>
-<p data-md-line="572">This approach balances speed and usability with pricing accuracy. </p>
-<h4 data-md-line="574" id="explainability-by-design">Explainability by Design<a class="headerlink" href="#explainability-by-design" title="Permanent link">&para;</a></h4>
-<p data-md-line="575">All pricing outputs must be explainable and transparent.</p>
+<p data-md-line="570">This approach balances speed and usability with pricing accuracy. </p>
+<h4 data-md-line="572" id="explainability-by-design">Explainability by Design<a class="headerlink" href="#explainability-by-design" title="Permanent link">&para;</a></h4>
+<p data-md-line="573">All pricing outputs must be explainable and transparent.</p>
 <p>This includes:
 - Clear breakdown of cost components
 - Identification of contributing data sources
@@ -2079,353 +2119,353 @@ Minimum Viable Product (MVP-1)</p>
 - Market benchmark comparison
 - Pricing position vs market
 - Confidence level</p>
-<p data-md-line="585">Explainability is a core system requirement and not an optional feature.</p>
+<p data-md-line="583">Explainability is a core system requirement and not an optional feature.</p>
 <hr />
-<h2 data-md-line="589" id="11-design-principles">11. Design Principles<a class="headerlink" href="#11-design-principles" title="Permanent link">&para;</a></h2>
+<h2 data-md-line="587" id="11-design-principles">11. Design Principles<a class="headerlink" href="#11-design-principles" title="Permanent link">&para;</a></h2>
 <ul>
-<li data-md-line="591">Simplicity over complexity  </li>
-<li data-md-line="592">Minimal required user input  </li>
-<li data-md-line="593">Progressive disclosure of detail  </li>
-<li data-md-line="594">Fast feedback (instant results)  </li>
-<li data-md-line="595">Transparency in pricing  </li>
-<li data-md-line="596">Flexibility for future expansion  </li>
-<li data-md-line="597">User confidence in pricing outputs (qualitative feedback)</li>
-<li data-md-line="598">Trust through explainability</li>
-<li data-md-line="599">Speed over completeness (initially)</li>
-<li data-md-line="600">Clear next actions (e.g. Request Firm Offer)</li>
+<li data-md-line="589">Simplicity over complexity  </li>
+<li data-md-line="590">Minimal required user input  </li>
+<li data-md-line="591">Progressive disclosure of detail  </li>
+<li data-md-line="592">Fast feedback (instant results)  </li>
+<li data-md-line="593">Transparency in pricing  </li>
+<li data-md-line="594">Flexibility for future expansion  </li>
+<li data-md-line="595">User confidence in pricing outputs (qualitative feedback)</li>
+<li data-md-line="596">Trust through explainability</li>
+<li data-md-line="597">Speed over completeness (initially)</li>
+<li data-md-line="598">Clear next actions (e.g. Request Firm Offer)</li>
 </ul>
-<h3 data-md-line="602" id="111-ux-interaction-principles-mvp-1">11.1 UX / Interaction Principles (MVP-1)<a class="headerlink" href="#111-ux-interaction-principles-mvp-1" title="Permanent link">&para;</a></h3>
-<p data-md-line="604">The UX for MVP-1 should prioritise clarity, speed, and commercial action, ensuring the product functions not just as a pricing tool, but as a decision-support and engagement platform.</p>
-<p data-md-line="606"><strong>Core User Flow</strong></p>
-<p data-md-line="608">The primary user journey should follow a clear and consistent structure:</p>
-<blockquote data-md-line="610">
-<p data-md-line="610">Input → Generate Quote → Review → Action</p>
+<h3 data-md-line="600" id="111-ux-interaction-principles-mvp-1">11.1 UX / Interaction Principles (MVP-1)<a class="headerlink" href="#111-ux-interaction-principles-mvp-1" title="Permanent link">&para;</a></h3>
+<p data-md-line="602">The UX for MVP-1 should prioritise clarity, speed, and commercial action, ensuring the product functions not just as a pricing tool, but as a decision-support and engagement platform.</p>
+<p data-md-line="604"><strong>Core User Flow</strong></p>
+<p data-md-line="606">The primary user journey should follow a clear and consistent structure:</p>
+<blockquote data-md-line="608">
+<p data-md-line="608">Input → Generate Quote → Review → Action</p>
 </blockquote>
-<p data-md-line="612"><strong>Action Hierarchy (Critical)</strong></p>
-<p data-md-line="614">The interface should guide users toward the intended commercial outcome.</p>
+<p data-md-line="610"><strong>Action Hierarchy (Critical)</strong></p>
+<p data-md-line="612">The interface should guide users toward the intended commercial outcome.</p>
 <ul>
-<li data-md-line="616"><strong>Primary Action:</strong> Request Firm Offer (transition from indication → execution)</li>
-<li data-md-line="617"><strong>Secondary Actions:</strong> Save Quote, Share (e.g. WhatsApp / PDF)</li>
-<li data-md-line="618"><strong>Tertiary Actions:</strong> Provide Feedback</li>
+<li data-md-line="614"><strong>Primary Action:</strong> Request Firm Offer (transition from indication → execution)</li>
+<li data-md-line="615"><strong>Secondary Actions:</strong> Save Quote, Share (e.g. WhatsApp / PDF)</li>
+<li data-md-line="616"><strong>Tertiary Actions:</strong> Provide Feedback</li>
 </ul>
-<p data-md-line="620">All screens should reinforce this hierarchy visually and functionally.</p>
-<p data-md-line="622"><strong>Save, History &amp; Return</strong></p>
-<p data-md-line="624">Users must be able to:</p>
+<p data-md-line="618">All screens should reinforce this hierarchy visually and functionally.</p>
+<p data-md-line="620"><strong>Save, History &amp; Return</strong></p>
+<p data-md-line="622">Users must be able to:</p>
 <ul>
-<li data-md-line="626">Save quotes (automatically and/or manually)</li>
-<li data-md-line="627">Access a basic quote history</li>
-<li data-md-line="628">Revisit and compare previous quotes</li>
+<li data-md-line="624">Save quotes (automatically and/or manually)</li>
+<li data-md-line="625">Access a basic quote history</li>
+<li data-md-line="626">Revisit and compare previous quotes</li>
 </ul>
-<p data-md-line="630">This supports real-world usage where users evaluate multiple scenarios before acting.</p>
-<p data-md-line="632"><strong>Navigation Behaviour</strong></p>
+<p data-md-line="628">This supports real-world usage where users evaluate multiple scenarios before acting.</p>
+<p data-md-line="630"><strong>Navigation Behaviour</strong></p>
 <ul>
-<li data-md-line="634">Back (←) = return to previous step</li>
-<li data-md-line="635">Close (✕) = exit flow</li>
-<li data-md-line="636">User inputs should be preserved where possible</li>
+<li data-md-line="632">Back (←) = return to previous step</li>
+<li data-md-line="633">Close (✕) = exit flow</li>
+<li data-md-line="634">User inputs should be preserved where possible</li>
 </ul>
-<p data-md-line="638"><strong>Progressive Input Design</strong></p>
-<p data-md-line="640">The input process should be structured in steps rather than a single long form.</p>
-<p data-md-line="642"><strong>Trust &amp; Output Design</strong></p>
-<p data-md-line="644">The quote output must communicate not just a price, but confidence and context. In addition to pricing, the UI should support:</p>
+<p data-md-line="636"><strong>Progressive Input Design</strong></p>
+<p data-md-line="638">The input process should be structured in steps rather than a single long form.</p>
+<p data-md-line="640"><strong>Trust &amp; Output Design</strong></p>
+<p data-md-line="642">The quote output must communicate not just a price, but confidence and context. In addition to pricing, the UI should support:</p>
 <ul>
-<li data-md-line="646">Market comparison / reference points</li>
-<li data-md-line="647">Price positioning (e.g. low / mid / high vs market)</li>
-<li data-md-line="648">Confidence indicators</li>
-<li data-md-line="649">Clear assumptions and disclaimers</li>
+<li data-md-line="644">Market comparison / reference points</li>
+<li data-md-line="645">Price positioning (e.g. low / mid / high vs market)</li>
+<li data-md-line="646">Confidence indicators</li>
+<li data-md-line="647">Clear assumptions and disclaimers</li>
 </ul>
-<p data-md-line="651"><strong>Feedback (Structured, Optional)</strong></p>
-<p data-md-line="653">Feedback should be simple, structured, and optional. Recommended format:</p>
+<p data-md-line="649"><strong>Feedback (Structured, Optional)</strong></p>
+<p data-md-line="651">Feedback should be simple, structured, and optional. Recommended format:</p>
 <ul>
-<li data-md-line="655">Price perception: Too Low / About Right / Too High</li>
-<li data-md-line="656">Actionability: Yes / Maybe / No</li>
+<li data-md-line="653">Price perception: Too Low / About Right / Too High</li>
+<li data-md-line="654">Actionability: Yes / Maybe / No</li>
 </ul>
-<p data-md-line="658"><strong>System Feedback (Loading / Processing States)</strong></p>
-<p data-md-line="660">System states should reinforce speed and reliability. Example:</p>
+<p data-md-line="656"><strong>System Feedback (Loading / Processing States)</strong></p>
+<p data-md-line="658">System states should reinforce speed and reliability. Example:</p>
 <ul>
 <li>"Generating your quote…"</li>
 <li>"Analysing routes and market data…"</li>
 </ul>
-<p data-md-line="714"><strong>Design Philosophy</strong></p>
+<p data-md-line="712"><strong>Design Philosophy</strong></p>
 <ul>
-<li data-md-line="667">Clarity over complexity</li>
-<li data-md-line="668">Speed over perfection</li>
-<li data-md-line="669">Action over exploration</li>
-<li data-md-line="670">Trust over automation</li>
+<li data-md-line="665">Clarity over complexity</li>
+<li data-md-line="666">Speed over perfection</li>
+<li data-md-line="667">Action over exploration</li>
+<li data-md-line="668">Trust over automation</li>
 </ul>
-<h3 data-md-line="672" id="112-ui-visual-design-principles-mvp-1">11.2 UI / Visual Design Principles (MVP-1)<a class="headerlink" href="#112-ui-visual-design-principles-mvp-1" title="Permanent link">&para;</a></h3>
-<p data-md-line="674">The UI should reflect a modern, professional, and high-trust commercial platform, aligned with the expectations of chartering, trading, and logistics professionals. The goal is not visual complexity, but clarity, confidence, and usability.</p>
-<p data-md-line="676"><strong>Visual Tone</strong></p>
-<p data-md-line="678">The interface should feel clean, minimal, professional (not playful or consumer-like), data-focused, and high-trust (financial / trading environment).</p>
-<p data-md-line="680"><strong>Information Hierarchy</strong></p>
-<p data-md-line="682">Screens should clearly prioritise:</p>
+<h3 data-md-line="670" id="112-ui-visual-design-principles-mvp-1">11.2 UI / Visual Design Principles (MVP-1)<a class="headerlink" href="#112-ui-visual-design-principles-mvp-1" title="Permanent link">&para;</a></h3>
+<p data-md-line="672">The UI should reflect a modern, professional, and high-trust commercial platform, aligned with the expectations of chartering, trading, and logistics professionals. The goal is not visual complexity, but clarity, confidence, and usability.</p>
+<p data-md-line="674"><strong>Visual Tone</strong></p>
+<p data-md-line="676">The interface should feel clean, minimal, professional (not playful or consumer-like), data-focused, and high-trust (financial / trading environment).</p>
+<p data-md-line="678"><strong>Information Hierarchy</strong></p>
+<p data-md-line="680">Screens should clearly prioritise:</p>
 <ul>
-<li data-md-line="684">Primary output (price / key result)</li>
-<li data-md-line="685">Supporting context (market, breakdown, assumptions)</li>
-<li data-md-line="686">Actions (Request Firm Offer, Save, Share)</li>
+<li data-md-line="682">Primary output (price / key result)</li>
+<li data-md-line="683">Supporting context (market, breakdown, assumptions)</li>
+<li data-md-line="684">Actions (Request Firm Offer, Save, Share)</li>
 </ul>
-<p data-md-line="688">Users should immediately understand: "What is the number?" and "What should I do next?"</p>
-<p data-md-line="690"><strong>Component Consistency</strong></p>
-<p data-md-line="692">Use consistent UI patterns across the app: buttons (primary / secondary clearly differentiated), input fields (standardised layout and labelling), cards / sections for grouping information, icons used sparingly and consistently. Consistency is more important than creativity.</p>
-<p data-md-line="694"><strong>Data Presentation</strong></p>
-<p data-md-line="696">Pricing and data should be easy to scan, clearly structured, and visually separated (sections, spacing, grouping).</p>
-<p data-md-line="698"><strong>Typography &amp; Readability</strong></p>
-<p data-md-line="700">Numbers (pricing) should be prominent and easy to identify.</p>
-<p data-md-line="702"><strong>Use of Colour</strong></p>
-<p data-md-line="704">Colour should be functional, not decorative. Examples: highlight primary actions, indicate status (e.g. alerts, changes), support market positioning (e.g. low / mid / high).</p>
-<p data-md-line="706"><strong>Responsive &amp; Mobile-First Design</strong></p>
-<p data-md-line="708">The UI should be designed with mobile-first considerations.</p>
-<p data-md-line="710"><strong>Loading &amp; System States</strong></p>
-<p data-md-line="712">Visual feedback should be clear and minimal.</p>
-<p data-md-line="714"><strong>Design Philosophy</strong></p>
+<p data-md-line="686">Users should immediately understand: "What is the number?" and "What should I do next?"</p>
+<p data-md-line="688"><strong>Component Consistency</strong></p>
+<p data-md-line="690">Use consistent UI patterns across the app: buttons (primary / secondary clearly differentiated), input fields (standardised layout and labelling), cards / sections for grouping information, icons used sparingly and consistently. Consistency is more important than creativity.</p>
+<p data-md-line="692"><strong>Data Presentation</strong></p>
+<p data-md-line="694">Pricing and data should be easy to scan, clearly structured, and visually separated (sections, spacing, grouping).</p>
+<p data-md-line="696"><strong>Typography &amp; Readability</strong></p>
+<p data-md-line="698">Numbers (pricing) should be prominent and easy to identify.</p>
+<p data-md-line="700"><strong>Use of Colour</strong></p>
+<p data-md-line="702">Colour should be functional, not decorative. Examples: highlight primary actions, indicate status (e.g. alerts, changes), support market positioning (e.g. low / mid / high).</p>
+<p data-md-line="704"><strong>Responsive &amp; Mobile-First Design</strong></p>
+<p data-md-line="706">The UI should be designed with mobile-first considerations.</p>
+<p data-md-line="708"><strong>Loading &amp; System States</strong></p>
+<p data-md-line="710">Visual feedback should be clear and minimal.</p>
+<p data-md-line="712"><strong>Design Philosophy</strong></p>
 <ul>
-<li data-md-line="716">Professional over flashy</li>
-<li data-md-line="717">Clarity over density</li>
-<li data-md-line="718">Confidence over complexity</li>
-</ul>
-<hr />
-<h2 data-md-line="722" id="12-success-metrics">12. Success Metrics<a class="headerlink" href="#12-success-metrics" title="Permanent link">&para;</a></h2>
-<ul>
-<li data-md-line="724">Quote generation completion rate</li>
-<li data-md-line="725">Time to generate quote</li>
-<li data-md-line="726">Quote to firm-offer request conversion rate</li>
-<li data-md-line="727">Quote-to-engagement rate (e.g. user initiates follow-up action such as WhatsApp or request for further discussion)</li>
-<li data-md-line="728">Accuracy compared to real-world pricing (where available)</li>
-<li data-md-line="771">User feedback on pricing accuracy (e.g. too high / about right / too low)</li>
-<li data-md-line="730">User feedback on pricing clarity and usefulness</li>
-<li data-md-line="731">Engagement via follow-up channels</li>
-<li data-md-line="732">Frequency of pricing adjustments based on feedback</li>
-<li data-md-line="787">Engagement with alternative pricing scenarios</li>
-<li data-md-line="734">Repeat usage (users generating multiple quotes over time)</li>
-<li data-md-line="735">Tracking and naming data properly (Ontology ready) - TBC as to how this will be measured as a metric</li>
-<li data-md-line="736">Dashboard working (Fully functional, error free, quantified by UAT)</li>
-<li data-md-line="737">CRM-light working (Fully functional, error free, quantified by UAT)</li>
+<li data-md-line="714">Professional over flashy</li>
+<li data-md-line="715">Clarity over density</li>
+<li data-md-line="716">Confidence over complexity</li>
 </ul>
 <hr />
-<h2 data-md-line="741" id="13-assumptions">13. Assumptions<a class="headerlink" href="#13-assumptions" title="Permanent link">&para;</a></h2>
+<h2 data-md-line="720" id="12-success-metrics">12. Success Metrics<a class="headerlink" href="#12-success-metrics" title="Permanent link">&para;</a></h2>
 <ul>
-<li data-md-line="743">External APIs provide sufficient and reliable data  </li>
-<li data-md-line="744">Users can supply the minimum required inputs  </li>
-<li data-md-line="745">Default values can be used where data is incomplete  </li>
-<li data-md-line="746">Initial pricing can be indicative rather than exact  </li>
-<li data-md-line="747">Users prioritise simplicity</li>
+<li data-md-line="722">Quote generation completion rate</li>
+<li data-md-line="723">Time to generate quote</li>
+<li data-md-line="724">Quote to firm-offer request conversion rate</li>
+<li data-md-line="725">Quote-to-engagement rate (e.g. user initiates follow-up action such as WhatsApp or request for further discussion)</li>
+<li data-md-line="726">Accuracy compared to real-world pricing (where available)</li>
+<li data-md-line="769">User feedback on pricing accuracy (e.g. too high / about right / too low)</li>
+<li data-md-line="728">User feedback on pricing clarity and usefulness</li>
+<li data-md-line="729">Engagement via follow-up channels</li>
+<li data-md-line="730">Frequency of pricing adjustments based on feedback</li>
+<li data-md-line="785">Engagement with alternative pricing scenarios</li>
+<li data-md-line="732">Repeat usage (users generating multiple quotes over time)</li>
+<li data-md-line="733">Tracking and naming data properly (Ontology ready) - TBC as to how this will be measured as a metric</li>
+<li data-md-line="734">Dashboard working (Fully functional, error free, quantified by UAT)</li>
+<li data-md-line="735">CRM-light working (Fully functional, error free, quantified by UAT)</li>
 </ul>
 <hr />
-<h2 data-md-line="751" id="14-risks-unknowns">14. Risks &amp; Unknowns<a class="headerlink" href="#14-risks-unknowns" title="Permanent link">&para;</a></h2>
+<h2 data-md-line="739" id="13-assumptions">13. Assumptions<a class="headerlink" href="#13-assumptions" title="Permanent link">&para;</a></h2>
 <ul>
-<li data-md-line="753">External API limitations (data quality, rate limits, cost, reliability)<br />
+<li data-md-line="741">External APIs provide sufficient and reliable data  </li>
+<li data-md-line="742">Users can supply the minimum required inputs  </li>
+<li data-md-line="743">Default values can be used where data is incomplete  </li>
+<li data-md-line="744">Initial pricing can be indicative rather than exact  </li>
+<li data-md-line="745">Users prioritise simplicity</li>
+</ul>
+<hr />
+<h2 data-md-line="749" id="14-risks-unknowns">14. Risks &amp; Unknowns<a class="headerlink" href="#14-risks-unknowns" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="751">External API limitations (data quality, rate limits, cost, reliability)<br />
   Multiple providers may be evaluated where possible to reduce dependency on any single external source.</li>
-<li data-md-line="755">Complexity of pricing normalisation  </li>
-<li data-md-line="756">Risk of inaccurate estimates affecting trust  </li>
-<li data-md-line="757">Performance challenges with multi-variable calculations  </li>
-<li data-md-line="758">User misunderstanding of indicative vs final pricing </li>
-<li data-md-line="759">Growth of stored data over time and associated storage cost considerations  </li>
-<li data-md-line="760">Complexity of organising and managing large volumes of structured and unstructured data  </li>
+<li data-md-line="753">Complexity of pricing normalisation  </li>
+<li data-md-line="754">Risk of inaccurate estimates affecting trust  </li>
+<li data-md-line="755">Performance challenges with multi-variable calculations  </li>
+<li data-md-line="756">User misunderstanding of indicative vs final pricing </li>
+<li data-md-line="757">Growth of stored data over time and associated storage cost considerations  </li>
+<li data-md-line="758">Complexity of organising and managing large volumes of structured and unstructured data  </li>
 <li>"Pricing results return in &lt; 1.5 seconds for standard routes (95<sup>th</sup> percentile)" - This might not be viable depending on speed of external API responses</li>
-<li data-md-line="762">Risk of over-reliance on default assumptions in early-stage pricing</li>
-<li data-md-line="763">Risk of misalignment between deterministic pricing outputs and real-world negotiated outcomes</li>
+<li data-md-line="760">Risk of over-reliance on default assumptions in early-stage pricing</li>
+<li data-md-line="761">Risk of misalignment between deterministic pricing outputs and real-world negotiated outcomes</li>
 </ul>
 <hr />
-<h2 data-md-line="767" id="15-feedback-learning-loop">15. Feedback &amp; Learning Loop<a class="headerlink" href="#15-feedback-learning-loop" title="Permanent link">&para;</a></h2>
-<p data-md-line="769">The platform is expected to improve over time through feedback:</p>
+<h2 data-md-line="765" id="15-feedback-learning-loop">15. Feedback &amp; Learning Loop<a class="headerlink" href="#15-feedback-learning-loop" title="Permanent link">&para;</a></h2>
+<p data-md-line="767">The platform is expected to improve over time through feedback:</p>
 <ul>
-<li data-md-line="771">User feedback on pricing accuracy  </li>
-<li data-md-line="772">Comparison against external or real-world quotes  </li>
-<li data-md-line="773">Internal review of discrepancies  </li>
-<li data-md-line="774">Incremental refinement of pricing logic  </li>
+<li data-md-line="769">User feedback on pricing accuracy  </li>
+<li data-md-line="770">Comparison against external or real-world quotes  </li>
+<li data-md-line="771">Internal review of discrepancies  </li>
+<li data-md-line="772">Incremental refinement of pricing logic  </li>
 </ul>
-<p data-md-line="776">Future iterations may introduce:</p>
+<p data-md-line="774">Future iterations may introduce:</p>
 <ul>
-<li data-md-line="778">Data-driven optimisation  </li>
-<li data-md-line="779">Automated model adjustments  </li>
-<li data-md-line="780">Advanced analytics  </li>
+<li data-md-line="776">Data-driven optimisation  </li>
+<li data-md-line="777">Automated model adjustments  </li>
+<li data-md-line="778">Advanced analytics  </li>
 </ul>
-<p data-md-line="782"><strong>User Feedback Capture</strong></p>
-<p data-md-line="784">The system will capture structured feedback on pricing outputs, including:
+<p data-md-line="780"><strong>User Feedback Capture</strong></p>
+<p data-md-line="782">The system will capture structured feedback on pricing outputs, including:
 - User indication of pricing accuracy (e.g. too high / too low)
 - Optional qualitative feedback
 - Engagement with alternative pricing options</p>
-<p data-md-line="789">This feedback will be used to:
+<p data-md-line="787">This feedback will be used to:
 - Refine pricing assumptions
 - Identify systematic inaccuracies
 - Improve future pricing models</p>
-<p data-md-line="794">Feedback collection will be designed to be lightweight and require minimal user effort. </p>
+<p data-md-line="792">Feedback collection will be designed to be lightweight and require minimal user effort. </p>
 <hr />
-<h2 data-md-line="798" id="16-key-areas-for-validation">16. Key Areas for Validation<a class="headerlink" href="#16-key-areas-for-validation" title="Permanent link">&para;</a></h2>
+<h2 data-md-line="796" id="16-key-areas-for-validation">16. Key Areas for Validation<a class="headerlink" href="#16-key-areas-for-validation" title="Permanent link">&para;</a></h2>
 <ul>
-<li data-md-line="800">Ability of external APIs to provide required data  </li>
-<li data-md-line="801">Data consistency across providers  </li>
-<li data-md-line="802">API performance and rate limits  </li>
-<li data-md-line="803">Cost viability relative to expected margins  </li>
-<li data-md-line="804">Overall feasibility of generating reliable estimates</li>
-<li data-md-line="805">Feasibility of capturing and structuring data for future traceability and analysis</li>
-<li data-md-line="806">Structured spreadsheet data extraction where relevant (e.g. tariff data from provided examples)</li>
-<li data-md-line="807">PDF data extraction — deferred unless R&amp;D confirms external APIs / structured data sources are insufficient for required data points</li>
-<li data-md-line="808">Cost of external API usage per quote</li>
-<li data-md-line="809">Cost vs value of each data source (identification of high-cost vs low-value data inputs)</li>
+<li data-md-line="798">Ability of external APIs to provide required data  </li>
+<li data-md-line="799">Data consistency across providers  </li>
+<li data-md-line="800">API performance and rate limits  </li>
+<li data-md-line="801">Cost viability relative to expected margins  </li>
+<li data-md-line="802">Overall feasibility of generating reliable estimates</li>
+<li data-md-line="803">Feasibility of capturing and structuring data for future traceability and analysis</li>
+<li data-md-line="804">Structured spreadsheet data extraction where relevant (e.g. tariff data from provided examples)</li>
+<li data-md-line="805">PDF data extraction — deferred unless R&amp;D confirms external APIs / structured data sources are insufficient for required data points</li>
+<li data-md-line="806">Cost of external API usage per quote</li>
+<li data-md-line="807">Cost vs value of each data source (identification of high-cost vs low-value data inputs)</li>
 </ul>
-<p data-md-line="811">This is required to ensure long-term commercial viability of the pricing engine.</p>
+<p data-md-line="809">This is required to ensure long-term commercial viability of the pricing engine.</p>
 <hr />
-<h2 data-md-line="815" id="17-validation-plan-poc">17. Validation Plan (POC)<a class="headerlink" href="#17-validation-plan-poc" title="Permanent link">&para;</a></h2>
+<h2 data-md-line="813" id="17-validation-plan-poc">17. Validation Plan (POC)<a class="headerlink" href="#17-validation-plan-poc" title="Permanent link">&para;</a></h2>
 <ul>
-<li data-md-line="817">Integrate a limited number of external APIs  </li>
-<li data-md-line="818">Generate test quotes using known scenarios  </li>
-<li data-md-line="819">Compare results against real-world benchmarks / existing software used for quotations</li>
-<li data-md-line="820">Gather feedback from initial users  </li>
-<li data-md-line="821">Validate:<ul>
-<li data-md-line="822">accuracy  </li>
-<li data-md-line="823">performance  </li>
-<li data-md-line="824">usability</li>
-<li data-md-line="825">interaction</li>
+<li data-md-line="815">Integrate a limited number of external APIs  </li>
+<li data-md-line="816">Generate test quotes using known scenarios  </li>
+<li data-md-line="817">Compare results against real-world benchmarks / existing software used for quotations</li>
+<li data-md-line="818">Gather feedback from initial users  </li>
+<li data-md-line="819">Validate:<ul>
+<li data-md-line="820">accuracy  </li>
+<li data-md-line="821">performance  </li>
+<li data-md-line="822">usability</li>
+<li data-md-line="823">interaction</li>
 </ul>
 </li>
 </ul>
-<p data-md-line="828">The POC will focus on validating both technical feasibility and the practical usefulness of generated pricing outputs.</p>
+<p data-md-line="826">The POC will focus on validating both technical feasibility and the practical usefulness of generated pricing outputs.</p>
 <hr />
-<h2 data-md-line="832" id="18-early-foundational-decisions">18. Early Foundational Decisions<a class="headerlink" href="#18-early-foundational-decisions" title="Permanent link">&para;</a></h2>
-<p data-md-line="834">The following areas require early alignment due to long-term impact:</p>
+<h2 data-md-line="830" id="18-early-foundational-decisions">18. Early Foundational Decisions<a class="headerlink" href="#18-early-foundational-decisions" title="Permanent link">&para;</a></h2>
+<p data-md-line="832">The following areas require early alignment due to long-term impact:</p>
 <ul>
-<li data-md-line="836">Data retention policies  </li>
-<li data-md-line="837">Data classification and importance  </li>
-<li data-md-line="838">Hosting strategy (region, compliance)  </li>
-<li data-md-line="839">Security considerations  </li>
-<li data-md-line="840">Extensibility for future integrations  </li>
-<li data-md-line="841">Architectural and data design decisions should consider alignment with the broader SRS roadmap to support future expansion into execution, operations, and advanced services.</li>
+<li data-md-line="834">Data retention policies  </li>
+<li data-md-line="835">Data classification and importance  </li>
+<li data-md-line="836">Hosting strategy (region, compliance)  </li>
+<li data-md-line="837">Security considerations  </li>
+<li data-md-line="838">Extensibility for future integrations  </li>
+<li data-md-line="839">Architectural and data design decisions should consider alignment with the broader SRS roadmap to support future expansion into execution, operations, and advanced services.</li>
 </ul>
-<h2 data-md-line="844" id="19-security-data-protection">19. Security &amp; Data Protection<a class="headerlink" href="#19-security-data-protection" title="Permanent link">&para;</a></h2>
-<p data-md-line="846">Suggested wording:</p>
-<p data-md-line="848">Security &amp; Data Protection</p>
-<p data-md-line="850">Security is a foundational consideration for the Spectrum platform, both to protect client and user data and to support trust in the platform’s outputs and communications.</p>
-<p data-md-line="852">Initial security direction includes:</p>
+<h2 data-md-line="842" id="19-security-data-protection">19. Security &amp; Data Protection<a class="headerlink" href="#19-security-data-protection" title="Permanent link">&para;</a></h2>
+<p data-md-line="844">Suggested wording:</p>
+<p data-md-line="846">Security &amp; Data Protection</p>
+<p data-md-line="848">Security is a foundational consideration for the Spectrum platform, both to protect client and user data and to support trust in the platform’s outputs and communications.</p>
+<p data-md-line="850">Initial security direction includes:</p>
 <ul>
-<li data-md-line="854">Secure authentication and session management for all users</li>
-<li data-md-line="855">Passwords stored using strong one-way hashing algorithms and never stored in plain text</li>
-<li data-md-line="856">Role-based access controls to restrict access to data and administrative functionality</li>
-<li data-md-line="857">Encryption of sensitive data in transit and, where appropriate, at rest (fields/data categories other than password to be encrypted at rest will need to be provided)</li>
-<li data-md-line="858">Secure handling of personal and company information collected during onboarding, quotation, and communication flows</li>
-<li data-md-line="859">Audit logging of key user and administrative actions</li>
-<li data-md-line="860">Secure management of API credentials, tokens, and third-party service secrets</li>
-<li data-md-line="861">Principle of least privilege across infrastructure, services, and internal administration</li>
-<li data-md-line="862">Consideration for data retention, deletion, and privacy obligations in system design</li>
-<li data-md-line="863">Provision for privacy notice, proprietary warnings, terms of service acceptance, data handling disclosures and other regulatory requirements (wording to remain open for legal input/refinement and changes)</li>
-</ul>
-<hr />
-<h2 data-md-line="867" id="20-data-strategy-retention">20. Data Strategy &amp; Retention<a class="headerlink" href="#20-data-strategy-retention" title="Permanent link">&para;</a></h2>
-<p data-md-line="869">The system will be designed to support structured data retention, traceability, and future analytical capabilities, without requiring full implementation of all components within MVP-1.</p>
-<p data-md-line="871">This section begins to formalise the data architecture (structure) and strategy for the platform. Data format should be <strong>Ontology ready</strong>, and records must be retained in a structured way to support future analytical, model refinement, and cross-reference use cases.</p>
-<p data-md-line="873">Key principles:</p>
-<p data-md-line="875"><strong>Foundations for Data Retention</strong></p>
-<ul>
-<li data-md-line="877">System designed to enable storage of key inputs and outputs involved in pricing calculations</li>
-<li data-md-line="878">Includes consideration for external API responses, transformed datasets, and generated quotations</li>
-<li data-md-line="879">Explicit capture of:<ul>
-<li data-md-line="912">User inputs</li>
-<li data-md-line="913">Pricing outputs</li>
-<li data-md-line="882">Assumptions used</li>
-<li data-md-line="883">User actions (save, share, request offer)</li>
-<li data-md-line="884">Feedback signals</li>
-</ul>
-</li>
-</ul>
-<p data-md-line="886">This is critical for future pricing refinement and analytics.</p>
-<p data-md-line="888"><strong>Traceability &amp; Auditability</strong></p>
-<ul>
-<li data-md-line="890">Ability to trace pricing outputs back to contributing inputs and logic</li>
-<li data-md-line="891">Supports review, validation, and comparison of historical quotes</li>
-</ul>
-<p data-md-line="893"><strong>Extensible Data Architecture</strong></p>
-<ul>
-<li data-md-line="895">Data structures designed to support future versioning of pricing logic, formulas, and datasets</li>
-<li data-md-line="896">Avoidance of tightly coupled or non-replayable calculations</li>
-</ul>
-<p data-md-line="898"><strong>Data Importance &amp; Classification</strong></p>
-<ul>
-<li data-md-line="900">Categorisation of data based on importance and usage</li>
-<li data-md-line="901">Enables future retention policies, storage strategies, and cost management</li>
-</ul>
-<p data-md-line="903"><strong>Data Lake Readiness</strong></p>
-<ul>
-<li data-md-line="905">Architecture designed to support introduction of a data lake for raw and historical data</li>
-<li data-md-line="906">Initial implementation may include selective storage of high-value datasets rather than full ingestion of all available data.</li>
-</ul>
-<p data-md-line="908"><strong>Data Ownership &amp; Proprietary Value</strong></p>
-<p data-md-line="910">All data generated through the platform, including:</p>
-<ul>
-<li data-md-line="912">User inputs</li>
-<li data-md-line="913">Pricing outputs</li>
-<li data-md-line="914">Assumptions</li>
-<li data-md-line="915">User behaviour and feedback</li>
-</ul>
-<p data-md-line="917">should be treated as proprietary platform data. This data will form the foundation for pricing model refinement, analytics, and future competitive advantage. System design should ensure this data is structured, retained appropriately, and accessible for analysis.</p>
-<p data-md-line="919"><strong>Pricing Variance Tracking (Future)</strong></p>
-<p data-md-line="921">Over time, the platform should support tracking of pricing performance by comparing:</p>
-<ul>
-<li data-md-line="923">Budget / indicative quote values</li>
-<li data-md-line="924">Actual executed freight rates</li>
-<li data-md-line="925">Variance between estimated and realised outcomes</li>
-</ul>
-<p data-md-line="927">This will enable continuous pricing model refinement, performance benchmarking, and improved user trust and transparency. Not required for MVP-1, but should be considered in data structure and architecture design from the outset.</p>
-<h2 data-md-line="929" id="21-supporting-informationresources-required">21. Supporting information/resources required<a class="headerlink" href="#21-supporting-informationresources-required" title="Permanent link">&para;</a></h2>
-<ul>
-<li data-md-line="931">External API's<ul>
-<li data-md-line="932">Developer Login</li>
-<li data-md-line="933">API Key</li>
-<li data-md-line="934">Documentation</li>
-<li data-md-line="935">Postman collection (not necessity but helpful)</li>
-<li data-md-line="936">Preferences of which services (already provided)</li>
-<li data-md-line="937">Terms of service to ensure use case does not breach</li>
-</ul>
-</li>
-<li data-md-line="938">Existing quotation process<ul>
-<li data-md-line="939">Existing reference resources</li>
-<li data-md-line="940">Access to existing software</li>
-<li data-md-line="941">Any other relevant documentation not already provided</li>
-</ul>
-</li>
-<li data-md-line="942">Infrastructure<ul>
-<li data-md-line="943">Countries we are to target (regulations and serving locations)</li>
-<li data-md-line="944">Login for cloud provider of choice</li>
-</ul>
-</li>
-<li data-md-line="945">App deployment<ul>
-<li data-md-line="946">Apple Appstoreconnect account login for project</li>
-</ul>
-</li>
-<li data-md-line="947">Quotation<ul>
-<li data-md-line="948">Any draft formulas</li>
-</ul>
-</li>
-<li data-md-line="949">Data<ul>
-<li data-md-line="950">Data importance labeling</li>
-<li data-md-line="951">Retention periods</li>
-</ul>
-</li>
-</ul>
-<h2 data-md-line="954" id="22-drafted-3rd-party-service-list">22. Drafted 3<sup>rd</sup> party service list<a class="headerlink" href="#22-drafted-3rd-party-service-list" title="Permanent link">&para;</a></h2>
-<ul>
-<li data-md-line="956">Distance / Routing - Netpas</li>
-<li data-md-line="957">Bunkers/Fuel - Tideform</li>
-<li data-md-line="958">Vessel Data - Lloyds / Baltic 99</li>
-<li data-md-line="959">Vessel Hire - Baltic Exchange / AXS Marine</li>
-<li data-md-line="960">Weather - Coach</li>
-<li data-md-line="961">Port costs - HarborLab</li>
-<li data-md-line="962">Maps - Google 3D maps</li>
-<li data-md-line="963">AI - OpenAI</li>
-<li data-md-line="964">Communications - Whatsapp API / Twilio / Zoho CRM</li>
-<li data-md-line="965">Document signing - Docusign</li>
+<li data-md-line="852">Secure authentication and session management for all users</li>
+<li data-md-line="853">Passwords stored using strong one-way hashing algorithms and never stored in plain text</li>
+<li data-md-line="854">Role-based access controls to restrict access to data and administrative functionality</li>
+<li data-md-line="855">Encryption of sensitive data in transit and, where appropriate, at rest (fields/data categories other than password to be encrypted at rest will need to be provided)</li>
+<li data-md-line="856">Secure handling of personal and company information collected during onboarding, quotation, and communication flows</li>
+<li data-md-line="857">Audit logging of key user and administrative actions</li>
+<li data-md-line="858">Secure management of API credentials, tokens, and third-party service secrets</li>
+<li data-md-line="859">Principle of least privilege across infrastructure, services, and internal administration</li>
+<li data-md-line="860">Consideration for data retention, deletion, and privacy obligations in system design</li>
+<li data-md-line="861">Provision for privacy notice, proprietary warnings, terms of service acceptance, data handling disclosures and other regulatory requirements (wording to remain open for legal input/refinement and changes)</li>
 </ul>
 <hr />
-<h2 data-md-line="970" id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link">&para;</a></h2>
-<p data-md-line="972"><strong>MVP (Minimum Viable Product)</strong><br />
+<h2 data-md-line="865" id="20-data-strategy-retention">20. Data Strategy &amp; Retention<a class="headerlink" href="#20-data-strategy-retention" title="Permanent link">&para;</a></h2>
+<p data-md-line="867">The system will be designed to support structured data retention, traceability, and future analytical capabilities, without requiring full implementation of all components within MVP-1.</p>
+<p data-md-line="869">This section begins to formalise the data architecture (structure) and strategy for the platform. Data format should be <strong>Ontology ready</strong>, and records must be retained in a structured way to support future analytical, model refinement, and cross-reference use cases.</p>
+<p data-md-line="871">Key principles:</p>
+<p data-md-line="873"><strong>Foundations for Data Retention</strong></p>
+<ul>
+<li data-md-line="875">System designed to enable storage of key inputs and outputs involved in pricing calculations</li>
+<li data-md-line="876">Includes consideration for external API responses, transformed datasets, and generated quotations</li>
+<li data-md-line="877">Explicit capture of:<ul>
+<li data-md-line="910">User inputs</li>
+<li data-md-line="911">Pricing outputs</li>
+<li data-md-line="880">Assumptions used</li>
+<li data-md-line="881">User actions (save, share, request offer)</li>
+<li data-md-line="882">Feedback signals</li>
+</ul>
+</li>
+</ul>
+<p data-md-line="884">This is critical for future pricing refinement and analytics.</p>
+<p data-md-line="886"><strong>Traceability &amp; Auditability</strong></p>
+<ul>
+<li data-md-line="888">Ability to trace pricing outputs back to contributing inputs and logic</li>
+<li data-md-line="889">Supports review, validation, and comparison of historical quotes</li>
+</ul>
+<p data-md-line="891"><strong>Extensible Data Architecture</strong></p>
+<ul>
+<li data-md-line="893">Data structures designed to support future versioning of pricing logic, formulas, and datasets</li>
+<li data-md-line="894">Avoidance of tightly coupled or non-replayable calculations</li>
+</ul>
+<p data-md-line="896"><strong>Data Importance &amp; Classification</strong></p>
+<ul>
+<li data-md-line="898">Categorisation of data based on importance and usage</li>
+<li data-md-line="899">Enables future retention policies, storage strategies, and cost management</li>
+</ul>
+<p data-md-line="901"><strong>Data Lake Readiness</strong></p>
+<ul>
+<li data-md-line="903">Architecture designed to support introduction of a data lake for raw and historical data</li>
+<li data-md-line="904">Initial implementation may include selective storage of high-value datasets rather than full ingestion of all available data.</li>
+</ul>
+<p data-md-line="906"><strong>Data Ownership &amp; Proprietary Value</strong></p>
+<p data-md-line="908">All data generated through the platform, including:</p>
+<ul>
+<li data-md-line="910">User inputs</li>
+<li data-md-line="911">Pricing outputs</li>
+<li data-md-line="912">Assumptions</li>
+<li data-md-line="913">User behaviour and feedback</li>
+</ul>
+<p data-md-line="915">should be treated as proprietary platform data. This data will form the foundation for pricing model refinement, analytics, and future competitive advantage. System design should ensure this data is structured, retained appropriately, and accessible for analysis.</p>
+<p data-md-line="917"><strong>Pricing Variance Tracking (Future)</strong></p>
+<p data-md-line="919">Over time, the platform should support tracking of pricing performance by comparing:</p>
+<ul>
+<li data-md-line="921">Budget / indicative quote values</li>
+<li data-md-line="922">Actual executed freight rates</li>
+<li data-md-line="923">Variance between estimated and realised outcomes</li>
+</ul>
+<p data-md-line="925">This will enable continuous pricing model refinement, performance benchmarking, and improved user trust and transparency. Not required for MVP-1, but should be considered in data structure and architecture design from the outset.</p>
+<h2 data-md-line="927" id="21-supporting-informationresources-required">21. Supporting information/resources required<a class="headerlink" href="#21-supporting-informationresources-required" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="929">External API's<ul>
+<li data-md-line="930">Developer Login</li>
+<li data-md-line="931">API Key</li>
+<li data-md-line="932">Documentation</li>
+<li data-md-line="933">Postman collection (not necessity but helpful)</li>
+<li data-md-line="934">Preferences of which services (already provided)</li>
+<li data-md-line="935">Terms of service to ensure use case does not breach</li>
+</ul>
+</li>
+<li data-md-line="936">Existing quotation process<ul>
+<li data-md-line="937">Existing reference resources</li>
+<li data-md-line="938">Access to existing software</li>
+<li data-md-line="939">Any other relevant documentation not already provided</li>
+</ul>
+</li>
+<li data-md-line="940">Infrastructure<ul>
+<li data-md-line="941">Countries we are to target (regulations and serving locations)</li>
+<li data-md-line="942">Login for cloud provider of choice</li>
+</ul>
+</li>
+<li data-md-line="943">App deployment<ul>
+<li data-md-line="944">Apple Appstoreconnect account login for project</li>
+</ul>
+</li>
+<li data-md-line="945">Quotation<ul>
+<li data-md-line="946">Any draft formulas</li>
+</ul>
+</li>
+<li data-md-line="947">Data<ul>
+<li data-md-line="948">Data importance labeling</li>
+<li data-md-line="949">Retention periods</li>
+</ul>
+</li>
+</ul>
+<h2 data-md-line="952" id="22-drafted-3rd-party-service-list">22. Drafted 3<sup>rd</sup> party service list<a class="headerlink" href="#22-drafted-3rd-party-service-list" title="Permanent link">&para;</a></h2>
+<ul>
+<li data-md-line="954">Distance / Routing - Netpas</li>
+<li data-md-line="955">Bunkers/Fuel - Tideform</li>
+<li data-md-line="956">Vessel Data - Lloyds / Baltic 99</li>
+<li data-md-line="957">Vessel Hire - Baltic Exchange / AXS Marine</li>
+<li data-md-line="958">Weather - Coach</li>
+<li data-md-line="959">Port costs - HarborLab</li>
+<li data-md-line="960">Maps - Google 3D maps</li>
+<li data-md-line="961">AI - OpenAI</li>
+<li data-md-line="962">Communications - Whatsapp API / Twilio / Zoho CRM</li>
+<li data-md-line="963">Document signing - Docusign</li>
+</ul>
+<hr />
+<h2 data-md-line="968" id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link">&para;</a></h2>
+<p data-md-line="970"><strong>MVP (Minimum Viable Product)</strong><br />
 The first production-ready version of the application, containing core functionality required to generate and deliver pricing outputs (indications), validate user adoption, and support real-world commercial engagement.</p>
-<p data-md-line="975"><strong>POC (Proof of Concept)</strong><br />
+<p data-md-line="973"><strong>POC (Proof of Concept)</strong><br />
 A limited implementation used to validate technical feasibility, core assumptions, and key components prior to full MVP development.</p>
-<p data-md-line="978"><strong>API (Application Programming Interface)</strong><br />
+<p data-md-line="976"><strong>API (Application Programming Interface)</strong><br />
 A structured interface that enables the system to retrieve and exchange data with external services or platforms.</p>
-<p data-md-line="981"><strong>Deterministic Pricing</strong><br />
+<p data-md-line="979"><strong>Deterministic Pricing</strong><br />
 A rule-based pricing approach where outputs are calculated using defined inputs, formulas, and assumptions, producing consistent and explainable results for identical inputs.</p>
-<p data-md-line="984"><strong>AI (Artificial Intelligence)</strong><br />
+<p data-md-line="982"><strong>AI (Artificial Intelligence)</strong><br />
 Technology used to provide recommendations, explanations, or insights without altering deterministic calculations.</p>
-<p data-md-line="987"><strong>Data Lake</strong><br />
+<p data-md-line="985"><strong>Data Lake</strong><br />
 A centralised storage system for raw and structured data, used for analysis, model improvement, and future platform capabilities.</p>
 <hr />
 
@@ -2448,7 +2488,7 @@ A centralised storage system for raw and structured data, used for analysis, mod
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="April 15, 2026 11:11:39 UTC">April 15, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="April 20, 2026 10:14:08 UTC">April 20, 2026</span>
   </span>
 
     

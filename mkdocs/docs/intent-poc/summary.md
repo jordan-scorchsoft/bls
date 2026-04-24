@@ -385,9 +385,7 @@ In addition to base pricing, the system will support a commercial adjustment lay
 - Margin / markup considerations
 - Customer-specific pricing adjustments
 
-This layer may be applied programmatically or through human oversight, and is expected to evolve over time.
-
-Initial implementation may apply simplified or fixed adjustments, with increasing sophistication introduced in later phases.
+In MVP-1, commercial adjustments will be configured and reviewed by internal users via the admin panel before a firm offer is made. This layer is expected to evolve over time, with increasing sophistication introduced in later phases.
 
 ## 8.1 Pricing Governance Model
 
